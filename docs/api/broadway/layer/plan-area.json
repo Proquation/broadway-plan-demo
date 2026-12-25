@@ -1,0 +1,39 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Broadway Plan area",
+    "source": "Vine St to Clark Dr, 1st Ave to 16th Ave: public-streets centreline intersections"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.157407,
+       49.270852
+      ],
+      [
+       -123.077359,
+       49.269665
+      ],
+      [
+       -123.077716,
+       49.256242
+      ],
+      [
+       -123.157913,
+       49.257358
+      ],
+      [
+       -123.157407,
+       49.270852
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

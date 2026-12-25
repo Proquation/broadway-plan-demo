@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="static-shim.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Massing to numbers: one Broadway block</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#F4F6F5; --panel:#FFFFFF; --ink:#1F2A33; --ink2:#5B6670; --rule:#DCE1DE; --ground:#E6EAE7; --lot:#FBFCFB;
+  --res:#F7D046; --ret:#5B8DB8; --sel:#C2185B; --warn:#9A3412; --warnbg:#FFF4EA; --ok:#2E7D5B; color-scheme: light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper:#151A1E; --panel:#1D2328; --ink:#E7ECEF; --ink2:#9AA6AF;
+  --rule:#2E373E; --ground:#232B31; --lot:#1A2025; --res:#D9B53A; --ret:#5B8DB8; --sel:#F06292; --warn:#FDBA74; --warnbg:#3A2A1C; --ok:#6FCF97; color-scheme: dark; } }
+:root[data-theme="dark"] { --paper:#151A1E; --panel:#1D2328; --ink:#E7ECEF; --ink2:#9AA6AF; --rule:#2E373E; --ground:#232B31; --lot:#1A2025;
+  --res:#D9B53A; --ret:#5B8DB8; --sel:#F06292; --warn:#FDBA74; --warnbg:#3A2A1C; --ok:#6FCF97; color-scheme: dark; }
+*, *::before, *::after { box-sizing: inherit; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 14px/1.45 "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+.app { display: grid; grid-template-columns: minmax(0, 1fr) 360px; height: 100%; }
+.stage { position: relative; min-height: 320px; overflow: hidden; }
+#view { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; cursor: default; }
+.title { position: absolute; left: 22px; top: 18px; max-width: 520px; pointer-events: none; }
+.title h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+.title p { margin: 4px 0 0; color: var(--ink2); max-width: 46ch; }
+.viewbtns { position: absolute; left: 22px; bottom: 18px; display: flex; gap: 6px; }
+.hint { position: absolute; right: 18px; bottom: 18px; color: var(--ink2); font-size: 12.5px; text-align: right; max-width: 34ch; pointer-events: none; }
+aside { background: var(--panel); border-left: 1px solid var(--rule); overflow-y: auto; padding: 18px 18px 28px; }
+h2 { font-size: 15px; margin: 18px 0 8px; font-weight: 700; }
+h2:first-child { margin-top: 0; }
+.sub { color: var(--ink2); font-size: 12.5px; margin: -4px 0 8px; }
+button, select { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--rule); border-radius: 7px; padding: 6px 10px; cursor: pointer; }
+button:hover { border-color: var(--ink2); }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--sel); outline-offset: 2px; }
+button[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+button:disabled { opacity: .4; cursor: not-allowed; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.row { display: flex; gap: 8px; align-items: center; margin: 8px 0; flex-wrap: wrap; }
+.stepper { display: inline-flex; align-items: center; border: 1px solid var(--rule); border-radius: 7px; }
+.stepper button { border: 0; padding: 5px 11px; }
+.stepper output { min-width: 86px; text-align: center; font-weight: 600; }
+select { width: 100%; }
+input[type=range] { width: 100%; accent-color: var(--sel); }
+.scale { display: flex; justify-content: space-between; color: var(--ink2); font-size: 12px; margin-top: -2px; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: 4px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td:nth-child(2), td:nth-child(3) { text-align: right; font-weight: 600; white-space: nowrap; padding-left: 10px; }
+th { text-align: right; font-weight: 500; color: var(--ink2); font-size: 12px; padding-bottom: 4px; }
+th:first-child { text-align: left; }
+tr[title] { cursor: help; }
+.dim { color: var(--ink2); font-weight: 400; }
+.checks { margin: 8px 0 0; padding: 0; list-style: none; }
+.checks li { background: var(--warnbg); color: var(--warn); border-radius: 6px; padding: 5px 8px; margin-top: 5px; font-size: 13px; }
+.checks li.okay { background: transparent; color: var(--ok); padding-left: 0; }
+.note { color: var(--ink2); font-size: 12.5px; margin-top: 14px; }
+@media (max-width: 860px) { .app { grid-template-columns: 1fr; grid-template-rows: 58vh auto; height: auto; } aside { border-left: 0; border-top: 1px solid var(--rule); } .title h1 { font-size: 18px; } .hint { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="stage">
+    <canvas id="view" aria-label="Axonometric drawing of a block of twelve lots"></canvas>
+    <div class="title"><h1>One block, every choice counted</h1>
+      <p>Twelve 10 m lots on a Broadway block face. Pick a building for a site, combine lots, or drag a building up and down; the numbers follow.</p></div>
+    <div class="viewbtns"><button id="rotL" aria-label="Rotate view left">⟲</button><button id="rotR" aria-label="Rotate view right">⟳</button></div>
+    <div class="hint">Click a lot to select it; shift-click to select a run of lots. Drag a selected building up or down to add or remove floors.</div>
+  </div>
+  <aside>
+    <h2>Rules for this block</h2>
+    <select id="rules" aria-label="Zoning rules for the block"></select>
+    <div class="sub" id="ruleNote"></div>
+    <label for="cap" class="dim" style="font-size:12.5px">Density allowed on each site</label>
+    <input id="cap" type="range" min="0" max="100" step="1" value="100">
+    <div class="scale"><span id="capMin"></span><span id="capNow"></span><span id="capMax"></span></div>
+
+    <h2>Selected site</h2>
+    <div class="sub" id="selNote">Click a lot to select it.</div>
+    <div class="chips" id="types" role="group" aria-label="Building type"></div>
+    <div class="row">
+      <span class="stepper"><button id="down" aria-label="One floor less">−</button><output id="storeys">–</output><button id="up" aria-label="One floor more">+</button></span>
+      <button id="retail" aria-pressed="false">Shops at street level</button>
+    </div>
+    <div class="row"><button id="combine">Combine selected lots</button><button id="split">Split into lots</button></div>
+    <table id="siteTable"></table>
+    <ul class="checks" id="checks"></ul>
+
+    <h2>The whole block</h2>
+    <div class="chips" role="group" aria-label="Block scenarios">
+      <button data-scn="today">Today</button><button data-scn="alone">Each lot alone</button><button data-scn="combined">Lots combined</button>
+    </div>
+    <div class="row"><button id="applyAll">Use the selected type on every site</button></div>
+    <table id="blockTable"></table>
+    <p class="note">Estimates use the same planning rates as the Map Explorer: 85 m² gross per home at 85% efficiency, the Broadway Plan's 1.54 people per new home, and the sources shown when you hover a row. Massings are simplified, following the City-wide Design and Development Guidelines; a prototype for discussion, not a design review.</p>
+  </aside>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>/* From a massing to its consequences, in the browser: floor area -> units -> people -> jobs -> students ->
+ * childcare -> trips -> parking. The same engine as scripts/growth_chain.py (tests/test_growth_chain.py checks they
+ * agree); rates come from model/growth_rates.json, written in below by scripts/sync_metrics_js.py.
+ *
+ * window.DUF_METRICS.fromVolumes(volumes, {typology, lot_m2, limits: {fsr, height_m}, isNew})
+ *   volumes: [{area_m2, height_m, use: "residential"|"retail"|"office"|"industrial", z0}]
+ * window.DUF_METRICS.fromGfa({residential, retail, office, industrial}, {typology, isNew})
+ * An editor calls fromVolumes after every change (move, stretch, add a floor) to update its numbers. */
+(function () {
+  "use strict";
+  const RATES = /*RATES*/{"meta": {"what": "Rates that turn a massing (floor area by use) into units, people, jobs, students, childcare, trips and parking. Read by scripts/growth_chain.py and patch/massing_metrics.js, so the server and the browser agree.", "status": "defaults for exploration; every rate is an assumption with a source, shown with the result", "version": 1}, "storey_height_m": {"residential": 3.0, "retail": 4.5, "office": 4.0, "industrial": 6.0, "source": "the Map Explorer's scenarios.py (F2F: residential 3.0 m; retail, office and industrial from data/typology_presets.json; 4.5 m ground retail as broadway_massing.RETAIL_H)"}, "residential": {"efficiency": 0.85, "gross_m2_per_home": 85.0, "source": "the Map Explorer's planning estimate (scenarios.finalize units_est) and compare_scenarios.py: 85 m2 gross per home at 85% efficiency"}, "jobs": {"office": {"efficiency": 0.82, "m2_per_job": 20.0}, "retail": {"m2_per_job": 45.0}, "industrial": {"m2_per_job": 60.0}, "source": "the Map Explorer's scenarios.finalize jobs_est (office 82% efficiency, 20 m2 per job; retail 45 m2; industrial 60 m2)"}, "persons_per_home": {"new": 1.54, "today": 1.77, "source": "new: the Broadway Plan's own growth estimate, up to 64,000 residents for up to 41,500 homes (PDF p.46, Figure 5.3); today: 2021 census in the plan area, 80,383 people in 45,402 occupied dwellings (dissemination areas)"}, "students_per_home": {"ground_oriented": [0.22, 0.26], "apartment": [0.04, 0.08], "source": "North Vancouver School District (SD44) yield factors, K-12 students per unit: townhouses 0.22-0.26, apartments 0.04-0.08 (sd44.ca catchment reviews); the Vancouver School Board does not publish its yields", "check": "the Broadway Plan anticipates one additional elementary school for 300-550 students over 30 years (PDF p.498)"}, "childcare_spaces_per_new_home": {"value": 0.06, "source": "derived from the Broadway Plan: about 890 new spaces for ages 0-4 meet about 36% of the need from growth (PDF p.484), i.e. about 2,470 spaces for up to 41,500 new homes"}, "trips": {"per_person_per_day": 3.1, "sustainable_share_target": 0.8, "source": "City of Vancouver 2025 Transportation Survey: 3.1 trips per person per day; Broadway Plan target: 80% of trips by walking, rolling, cycling and transit (PDF p.492)"}, "parking": {"car_per_home": [0.0, 1.15], "visitor_per_home": [0.05, 0.1], "bike_class_a_per_home": [1.5, 2.5], "source": "as compare_scenarios.py: Council removed residential parking minimums (2024); built rates from the City's Nov 15 2023 presentation; Parking By-law visitor and bicycle rates"}, "ground_oriented_typologies": ["house", "duplex", "multiplex", "townhouse"]}/*END RATES*/;
+  const USES = ["residential", "retail", "office", "industrial"];
+  const floors = (h, use) => Math.max(1, Math.floor(+h / RATES.storey_height_m[use] + 1e-6));
+  function ringArea(ring) {                     // footprint outline [[x, y], ...] in metres (shoelace)
+    let s = 0;
+    for (let i = 0; i < (ring || []).length; i++) { const a = ring[i], b = ring[(i + 1) % ring.length]; s += a[0] * b[1] - b[0] * a[1]; }
+    return Math.abs(s) / 2;
+  }
+  function gfaByUse(volumes) {
+    const out = { residential: 0, retail: 0, office: 0, industrial: 0 };
+    for (const v of volumes || []) {
+      const a = v.area_m2 != null ? +v.area_m2 : ringArea(v.ring_m), h = +v.height_m;
+      if (!(a > 0) || !(h > 0) || !(v.use in out)) continue;
+      out[v.use] += a * floors(h, v.use);
+    }
+    return out;
+  }
+  function fromGfa(g, opt) {
+    opt = opt || {};
+    const R = RATES, res = R.residential, J = R.jobs, T = R.trips, P = R.parking;
+    const units = Math.round((g.residential || 0) * res.efficiency / res.gross_m2_per_home);
+    const jobs = Math.round((g.office || 0) * J.office.efficiency / J.office.m2_per_job + (g.retail || 0) / J.retail.m2_per_job
+      + (g.industrial || 0) / J.industrial.m2_per_job);
+    const people = Math.round(units * R.persons_per_home[opt.isNew === false ? "today" : "new"]);
+    const ground = R.ground_oriented_typologies.includes(opt.typology || "apartment");
+    const sy = R.students_per_home[ground ? "ground_oriented" : "apartment"];
+    const trips = Math.round(people * T.per_person_per_day);
+    return {
+      units, people, jobs,
+      students: [Math.round(units * sy[0]), Math.round(units * sy[1])],
+      childcare_spaces: Math.round(units * R.childcare_spaces_per_new_home.value),
+      trips_per_day: trips,
+      car_trips_at_plan_target: Math.round(trips * (1 - T.sustainable_share_target)),
+      car_parking: [Math.round(units * (P.car_per_home[0] + P.visitor_per_home[0])), Math.round(units * (P.car_per_home[1] + P.visitor_per_home[1]))],
+      bike_parking: [Math.round(units * P.bike_class_a_per_home[0]), Math.round(units * P.bike_class_a_per_home[1])],
+    };
+  }
+  function fromVolumes(volumes, opt) {
+    opt = opt || {};
+    const g = gfaByUse(volumes), total = USES.reduce((s, u) => s + g[u], 0);
+    const height = Math.max(0, ...(volumes || []).map((v) => (+v.z0 || 0) + (+v.height_m || 0)));
+    const byUse = {};
+    USES.forEach((u) => { if (g[u]) byUse[u] = Math.round(g[u]); });
+    const lot = +opt.lot_m2 || 0, lim = opt.limits || {}, checks = [];
+    if (lot && lim.fsr != null && total > lim.fsr * lot + 1e-6) checks.push(`over the FSR limit: ${(total / lot).toFixed(2)} > ${lim.fsr}`);
+    if (lim.height_m != null && height > lim.height_m + 1e-6) checks.push(`over the height limit: ${height.toFixed(1)} m > ${lim.height_m} m`);
+    return Object.assign({ gfa_m2: Math.round(total), gfa_by_use: byUse, height_m: Math.round(height * 10) / 10,
+      fsr: lot ? Math.round(total / lot * 100) / 100 : null }, fromGfa(g, opt), { checks });
+  }
+  const api = { rates: RATES, floors, ringArea, gfaByUse, fromGfa, fromVolumes };
+  if (typeof window !== "undefined") window.DUF_METRICS = api;
+  if (typeof module !== "undefined") module.exports = api;
+})();
+</script>
+<script>/* Simple typology massings on a rectangular site, in the browser: the same library as scripts/typology_massing.py
+ * (tests/test_growth_chain.py checks they agree). x runs along the street (0..W), y back from it (0..D).
+ * window.DUF_TYPOLOGY.massing(typ, W, D, storeys, fsrCap, retail) -> {volumes, gfa_m2, fsr, notes, units_fixed, ...} */
+(function () {
+  "use strict";
+  const PODIUM_MAX_DEPTH = 22.9, TOWER_FRONT = 3.7, TOWER_SIDE = 12.2, TOWER_REAR = 9.1;
+  const PLATE_MAX_M2 = 669.0, PLATE_MAX_DIM = 29.0, MIN_TOWER_DIM = 15.0, MIDRISE_CAP_M = 47.0, LOWRISE_CAP_M = 23.0;
+  const RETAIL_H = 4.5, RES_H = 3.0, FRONT_YARD = 3.7, REAR_YARD = 3.0, SIDE_YARD = 1.2;
+  const TYPOLOGIES = ["house", "multiplex", "townhouse", "lowrise", "midrise", "tower"];
+  const r2 = (x) => Math.round(x * 100) / 100;
+  const vol = (x0, y0, x1, y1, h, use = "residential", z0 = 0) =>
+    ({ x0: r2(x0), y0: r2(y0), x1: r2(x1), y1: r2(y1), z0: r2(z0), height_m: r2(h), use, area_m2: r2(Math.max(0, x1 - x0) * Math.max(0, y1 - y0)) });
+  const stack = (x0, y0, x1, y1, s, retail) => retail && s >= 2
+    ? [vol(x0, y0, x1, y1, RETAIL_H, "retail"), vol(x0, y0, x1, y1, (s - 1) * RES_H, "residential", RETAIL_H)]
+    : [vol(x0, y0, x1, y1, s * RES_H)];
+  function layout(typ, W, D, storeys, retail) {
+    const notes = [];
+    if (typ === "house") {
+      const s = Math.min(storeys, 3), depth = Math.min(D * 0.45, D - 6.1 - 10.7);
+      return { volumes: [vol(SIDE_YARD, 6.1, W - SIDE_YARD, 6.1 + depth, s * RES_H)], notes, units_fixed: 2, units_note: "a house with a secondary suite" };
+    }
+    if (typ === "multiplex") {
+      const s = Math.min(storeys, 3), depth = Math.min(D * 0.55, D - 6.1 - 7.6), n = W >= 15.1 ? 6 : W >= 10 ? 4 : 3;
+      return { volumes: [vol(SIDE_YARD, 6.1, W - SIDE_YARD, 6.1 + depth, s * RES_H)], notes, units_fixed: n,
+        units_note: `R1-1 multiplex: up to ${n} units on a ${Math.round(W)} m wide lot` };
+    }
+    if (typ === "townhouse") {
+      const s = Math.min(storeys, 3), row = 10.0, vols = [vol(SIDE_YARD, FRONT_YARD, W - SIDE_YARD, FRONT_YARD + row, s * RES_H)];
+      if (D - FRONT_YARD - REAR_YARD >= 2 * row + 6.0) vols.push(vol(SIDE_YARD, D - REAR_YARD - row, W - SIDE_YARD, D - REAR_YARD, s * RES_H));
+      const bays = Math.max(1, Math.floor((W - 2 * SIDE_YARD) / 5.0)) * vols.length;
+      return { volumes: vols, notes, units_fixed: bays, units_note: `${bays} townhouses (5 m bays)` };
+    }
+    if (typ === "lowrise" || typ === "midrise") {
+      const cap = typ === "lowrise" ? LOWRISE_CAP_M : MIDRISE_CAP_M;
+      let s = storeys;
+      if (s * RES_H > cap) { s = Math.floor(cap / RES_H); notes.push(`${typ === "lowrise" ? "low" : "mid"}-rise cap ${cap.toFixed(0)} m: ${s} storeys`); }
+      const depth = Math.min(typ === "lowrise" ? 14.0 : 20.0, D - FRONT_YARD - REAR_YARD);
+      return { volumes: stack(SIDE_YARD, FRONT_YARD, W - SIDE_YARD, FRONT_YARD + depth, s, retail), notes };
+    }
+    if (typ === "tower") {
+      let tw = W - 2 * TOWER_SIDE, td = D - TOWER_FRONT - TOWER_REAR;
+      if (tw < MIN_TOWER_DIM || td < MIN_TOWER_DIM) {
+        notes.push(`no room for a tower: setbacks leave ${Math.max(tw, 0).toFixed(1)} m x ${Math.max(td, 0).toFixed(1)} m (needs ${MIN_TOWER_DIM.toFixed(0)} m each way)`);
+        const m = layout("midrise", W, D, Math.min(storeys, 12), retail);
+        return Object.assign(m, { notes: notes.concat(["mid-rise instead"]) });
+      }
+      tw = Math.min(tw, PLATE_MAX_DIM); td = Math.min(td, PLATE_MAX_DIM);
+      if (tw * td > PLATE_MAX_M2) td = PLATE_MAX_M2 / tw;
+      const x0 = (W - tw) / 2, podS = Math.min(4, storeys), podDepth = Math.min(PODIUM_MAX_DEPTH, D - REAR_YARD);
+      const vols = stack(0, 0, W, podDepth, podS, retail), towerS = storeys - podS;
+      if (towerS > 0) { const z = vols[vols.length - 1].z0 + vols[vols.length - 1].height_m; vols.push(vol(x0, TOWER_FRONT, x0 + tw, TOWER_FRONT + td, towerS * RES_H, "residential", z)); }
+      return { volumes: vols, notes, plate_m2: Math.round(tw * td) };
+    }
+    throw new Error("unknown typology " + typ);
+  }
+  const gfa = (vols) => vols.reduce((s, v) => s + v.area_m2 * Math.max(1, Math.floor(v.height_m / (v.use === "retail" ? RETAIL_H : RES_H) + 1e-6)), 0);
+  function massing(typ, W, D, storeys, fsrCap, retail) {
+    const m = layout(typ, W, D, storeys, !!retail), vols = m.volumes.map((v) => Object.assign({}, v));
+    const cap = fsrCap ? fsrCap * W * D : null;
+    let trimmed = false;
+    while (cap != null && gfa(vols) > cap + 1e-6) {
+      const tall = vols.reduce((a, v) => (v.z0 + v.height_m > a.z0 + a.height_m ? v : a));
+      const f2f = tall.use === "retail" ? RETAIL_H : RES_H, n = Math.floor(tall.height_m / f2f + 1e-6);
+      if (n <= 1) { vols.splice(vols.indexOf(tall), 1); if (!vols.length) break; } else tall.height_m = r2((n - 1) * f2f);
+      trimmed = true;
+    }
+    const g = gfa(vols);
+    return Object.assign({}, m, { volumes: vols, gfa_m2: Math.round(g), fsr: Math.round(g / (W * D) * 100) / 100, fsr_trimmed: trimmed, site_m2: Math.round(W * D) });
+  }
+  const api = { TYPOLOGIES, layout, massing };
+  if (typeof window !== "undefined") window.DUF_TYPOLOGY = api;
+  if (typeof module !== "undefined") module.exports = api;
+})();
+</script>
+<script>
+(() => {
+"use strict";
+const M = window.DUF_METRICS, T = window.DUF_TYPOLOGY;
+const LOT_W = 10.06, LOT_D = 36.6, N = 12, LANE = 6, STREET = 20;
+const NAMES = { house: "House", multiplex: "Multiplex", townhouse: "Townhouses", lowrise: "Low-rise", midrise: "Mid-rise", tower: "Podium tower" };
+const RULES = [
+  { id: "r11", name: "Current zoning: houses and multiplexes (R1-1 style)", fsr: [0.7, 1.0], storeys: 3, types: ["house", "multiplex"], note: "Small-scale housing only." },
+  { id: "r33", name: "Current zoning: low-rise apartments (R3-3)", fsr: [1.0, 2.4], storeys: 6, types: ["house", "multiplex", "townhouse", "lowrise"], note: "R3-3: rental apartments up to 6 storeys; 2.4 FSR on mid-size sites." },
+  { id: "foot", name: "Broadway Plan footnote: 8 storeys, 3.0 FSR", fsr: [1.0, 3.0], storeys: 8, types: ["house", "multiplex", "townhouse", "lowrise", "midrise"], minFront: { midrise: 30.2 },
+    note: "Secured rental with 20% below-market, within a transit-oriented area. No frontage is stated; 30.2 m assumed (R4)." },
+  { id: "tower", name: "Broadway Plan tower option (Kitsilano North B)", fsr: [1.0, 6.5], storeys: 20, types: ["house", "multiplex", "townhouse", "lowrise", "midrise", "tower"], minFront: { midrise: 30.2, tower: 45.7 },
+    note: "Secured rental or social housing: 20 storeys, 6.5 FSR, 45.7 m of frontage; at most two towers on this block." },
+];
+// ---- state: sites are runs of lots
+let rule = RULES[3], capPct = 100;
+let sites = [], sel = new Set(), anchor = null;
+// free: the user has shaped this site by hand, so it is drawn as shaped (not trimmed) and checked against the rules
+const site = (a, b, typ, st, retail) => ({ a, b, typ, storeys: st, retail: !!retail, free: false });
+function todayBlock() { sites = []; for (let i = 0; i < N; i++) sites.push(site(i, i, i % 5 === 2 ? "multiplex" : "house", i % 5 === 2 ? 3 : 2)); }
+todayBlock();
+const capFsr = () => { const [lo, hi] = rule.fsr; return Math.round((lo + (hi - lo) * capPct / 100) * 100) / 100; };
+const siteOf = (i) => sites.find((s) => i >= s.a && i <= s.b);
+const width = (s) => (s.b - s.a + 1) * LOT_W;
+function massingOf(s) { return T.massing(s.typ, width(s), LOT_D, s.storeys, s.free ? null : capFsr(), s.retail); }
+function unitsOf(s, m) {
+  if (m.units_fixed != null) return m.units_fixed;
+  return M.fromVolumes(m.volumes, { typology: s.typ }).units;
+}
+function metricsOf(s) {
+  const m = massingOf(s), w = width(s), met = M.fromVolumes(m.volumes, { typology: s.typ, lot_m2: w * LOT_D, limits: { fsr: capFsr() } });
+  if (m.units_fixed != null) Object.assign(met, M.fromGfa({ residential: m.units_fixed * 85 / 0.85 }, { typology: s.typ }), { units: m.units_fixed });
+  const checks = [...met.checks];
+  if (!rule.types.includes(s.typ)) checks.push(`${NAMES[s.typ]} is not allowed under these rules`);
+  const need = (rule.minFront || {})[s.typ];
+  if (need && w < need - 0.05) checks.push(`${NAMES[s.typ]} needs ${need} m of frontage; this site has ${w.toFixed(1)} m (combine ${Math.ceil((need - 0.05) / LOT_W)} lots)`);
+  if (s.storeys > rule.storeys) checks.push(`over the height limit: ${s.storeys} storeys > ${rule.storeys}`);
+  (m.notes || []).forEach((n) => checks.push(n));
+  return { m, met, checks };
+}
+const towersOnBlock = () => sites.filter((s) => s.typ === "tower").length;
+
+// ---- drawing
+const canvas = document.getElementById("view");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+const scene = new THREE.Scene();
+const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, -2000, 2000);
+let angle = Math.PI / 4, zoom = 1;
+scene.add(new THREE.AmbientLight(0xffffff, 0.78));
+const sun = new THREE.DirectionalLight(0xffffff, 0.5); sun.position.set(-60, 140, 90); scene.add(sun);
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let C = {};
+function readColours() { C = { ink: css("--ink"), ground: css("--ground"), lot: css("--lot"), res: css("--res"), ret: css("--ret"), sel: css("--sel"), paper: css("--paper") }; }
+readColours();
+const group = new THREE.Group(); scene.add(group);
+const W_ALL = N * LOT_W, X0 = -W_ALL / 2, Z0 = -LOT_D / 2;
+function line(points, colour, opacity = 1, dashed = false) {
+  const g = new THREE.BufferGeometry().setFromPoints(points.map((p) => new THREE.Vector3(...p)));
+  const mat = dashed ? new THREE.LineDashedMaterial({ color: colour, dashSize: 1.2, gapSize: 0.9, transparent: true, opacity })
+    : new THREE.LineBasicMaterial({ color: colour, transparent: opacity < 1, opacity });
+  const l = new THREE.Line(g, mat); if (dashed) l.computeLineDistances(); return l;
+}
+function box(x0, z0, x1, z1, y0, h, colour, highlight) {
+  const geo = new THREE.BoxGeometry(x1 - x0, h, z1 - z0);
+  const mesh = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: colour }));
+  mesh.position.set((x0 + x1) / 2, y0 + h / 2, (z0 + z1) / 2);
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: highlight ? C.sel : C.ink }));
+  edges.position.copy(mesh.position);
+  return [mesh, edges];
+}
+const pickables = [];
+function draw() {
+  while (group.children.length) { const c = group.children.pop(); c.geometry && c.geometry.dispose(); }
+  pickables.length = 0;
+  // street, lane and lots
+  const gnd = new THREE.Mesh(new THREE.PlaneGeometry(W_ALL + 30, LOT_D + LANE + STREET + 20), new THREE.MeshBasicMaterial({ color: C.ground }));
+  gnd.rotation.x = -Math.PI / 2; gnd.position.set(0, -0.05, (STREET - LANE) / 2); group.add(gnd);
+  for (let i = 0; i < N; i++) {
+    const x0 = X0 + i * LOT_W, s = siteOf(i);
+    const lot = new THREE.Mesh(new THREE.PlaneGeometry(LOT_W, LOT_D), new THREE.MeshBasicMaterial({ color: sel.has(i) ? C.sel : C.lot, transparent: true, opacity: sel.has(i) ? 0.18 : 1 }));
+    lot.rotation.x = -Math.PI / 2; lot.position.set(x0 + LOT_W / 2, 0, 0); lot.userData.lot = i; group.add(lot); pickables.push(lot);
+    group.add(line([[x0, 0.02, Z0], [x0, 0.02, -Z0]], C.ink, s && s.a !== i ? 0.35 : 0.8, s && s.a !== i));
+  }
+  group.add(line([[X0 + W_ALL, 0.02, Z0], [X0 + W_ALL, 0.02, -Z0]], C.ink, 0.8));
+  group.add(line([[X0, 0.02, Z0], [X0 + W_ALL, 0.02, Z0]], C.ink, 0.8));
+  group.add(line([[X0, 0.02, -Z0], [X0 + W_ALL, 0.02, -Z0]], C.ink, 0.8));
+  // buildings: x along the street, the street on the -z side (front), depth toward +z
+  for (const s of sites) {
+    const { m } = metricsOf(s), sx = X0 + s.a * LOT_W, picked = [...sel].some((i) => i >= s.a && i <= s.b);
+    for (const v of m.volumes) {
+      const [mesh, edges] = box(sx + v.x0, Z0 + v.y0, sx + v.x1, Z0 + v.y1, v.z0, v.height_m, v.use === "retail" ? C.ret : C.res, picked);
+      mesh.userData.lot = s.a; group.add(mesh, edges); pickables.push(mesh);
+      // floor lines on the street face, the axonometric's storey rhythm
+      const f2f = v.use === "retail" ? 4.5 : 3.0;
+      for (let y = v.z0 + f2f; y < v.z0 + v.height_m - 0.1; y += f2f)
+        group.add(line([[sx + v.x0, y, Z0 + v.y0 - 0.02], [sx + v.x1, y, Z0 + v.y0 - 0.02]], C.ink, 0.28));
+    }
+  }
+  render();
+}
+function frame() {
+  const w = canvas.clientWidth || 800, h = canvas.clientHeight || 600;
+  renderer.setSize(w, h, false);
+  const span = 92 / zoom, aspect = w / h;
+  cam.left = -span * aspect; cam.right = span * aspect; cam.top = span; cam.bottom = -span; cam.updateProjectionMatrix();
+  const r = 200;
+  cam.position.set(Math.sin(angle) * r, r * 0.78, -Math.cos(angle) * r);
+  cam.lookAt(0, 14, 0);
+}
+function render() { frame(); renderer.render(scene, cam); }
+window.addEventListener("resize", render);
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { readColours(); draw(); });
+document.getElementById("rotL").onclick = () => { angle -= Math.PI / 2; render(); };
+document.getElementById("rotR").onclick = () => { angle += Math.PI / 2; render(); };
+canvas.addEventListener("wheel", (e) => { e.preventDefault(); zoom = Math.min(3, Math.max(0.5, zoom * (e.deltaY < 0 ? 1.1 : 0.9))); render(); }, { passive: false });
+
+// ---- picking, selection and push/pull
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+function hit(e) {
+  const r = canvas.getBoundingClientRect();
+  ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(ndc, cam);
+  const h = ray.intersectObjects(pickables)[0];
+  return h ? h.object.userData.lot : null;
+}
+let drag = null;
+canvas.addEventListener("pointerdown", (e) => {
+  const i = hit(e);
+  if (i == null) { sel.clear(); anchor = null; update(); return; }
+  if (e.shiftKey && anchor != null) { sel.clear(); for (let k = Math.min(anchor, i); k <= Math.max(anchor, i); k++) sel.add(k); }
+  else { const s = siteOf(i); sel = new Set(); for (let k = s.a; k <= s.b; k++) sel.add(k); anchor = i; }
+  drag = { y: e.clientY, st: siteOf(i).storeys, site: siteOf(i) };
+  canvas.setPointerCapture(e.pointerId);
+  update();
+});
+canvas.addEventListener("pointermove", (e) => {
+  if (!drag) { canvas.style.cursor = hit(e) != null ? "pointer" : "default"; return; }
+  const d = Math.round((drag.y - e.clientY) / 14);
+  const st = Math.max(1, Math.min(45, drag.st + d));
+  if (st !== drag.site.storeys) { drag.site.storeys = st; drag.site.free = true; canvas.style.cursor = "ns-resize"; update(); }
+});
+canvas.addEventListener("pointerup", () => { drag = null; canvas.style.cursor = "default"; });
+
+// ---- controls
+const $ = (id) => document.getElementById(id);
+const rulesSel = $("rules");
+RULES.forEach((r, k) => { const o = document.createElement("option"); o.value = k; o.textContent = r.name; rulesSel.appendChild(o); });
+rulesSel.value = 3;
+rulesSel.onchange = () => { rule = RULES[+rulesSel.value]; update(); };
+$("cap").oninput = (e) => { capPct = +e.target.value; sites.forEach((s) => (s.free = false)); update(); };   // the slider applies the rules to every site
+const typesEl = $("types");
+T.TYPOLOGIES.forEach((t) => { const b = document.createElement("button"); b.textContent = NAMES[t]; b.dataset.t = t; typesEl.appendChild(b);
+  b.onclick = () => { selectedSites().forEach((s) => { s.typ = t; s.storeys = Math.min(rule.storeys, { house: 2, multiplex: 3, townhouse: 3, lowrise: 6, midrise: 8, tower: 20 }[t]); }); update(); }; });
+function selectedSites() { const out = new Set(); sel.forEach((i) => out.add(siteOf(i))); return [...out]; }
+$("up").onclick = () => { selectedSites().forEach((s) => { s.storeys = Math.min(45, s.storeys + 1); s.free = true; }); update(); };
+$("down").onclick = () => { selectedSites().forEach((s) => { s.storeys = Math.max(1, s.storeys - 1); s.free = true; }); update(); };
+$("retail").onclick = () => { const ss = selectedSites(), on = !(ss[0] && ss[0].retail); ss.forEach((s) => (s.retail = on)); update(); };
+$("combine").onclick = () => {
+  if (sel.size < 2) return;
+  const a = Math.min(...sel), b = Math.max(...sel), first = siteOf(a);
+  const kept = sites.filter((s) => s.b < a || s.a > b);
+  sites = [...kept, site(a, b, first.typ, first.storeys, first.retail)].sort((x, y) => x.a - y.a);
+  update();
+};
+$("split").onclick = () => {
+  for (const s of selectedSites()) { sites = sites.filter((x) => x !== s); for (let i = s.a; i <= s.b; i++) sites.push(site(i, i, s.typ === "tower" || s.typ === "midrise" ? "lowrise" : s.typ, Math.min(s.storeys, 6), s.retail)); }
+  sites.sort((x, y) => x.a - y.a); update();
+};
+$("applyAll").onclick = () => { const s0 = selectedSites()[0]; if (!s0) return; sites.forEach((s) => { s.typ = s0.typ; s.storeys = s0.storeys; s.retail = s0.retail; }); update(); };
+document.querySelectorAll("[data-scn]").forEach((b) => (b.onclick = () => scenario(b.dataset.scn)));
+function best(w) {               // the densest allowed type for a site of this width
+  const order = ["tower", "midrise", "lowrise", "townhouse", "multiplex", "house"];
+  return order.find((t) => rule.types.includes(t) && !((rule.minFront || {})[t] > w + 0.05)) || "house";
+}
+const H0 = { house: 2, multiplex: 3, townhouse: 3, lowrise: 6, midrise: 8, tower: 20 };
+function scenario(k) {
+  sel.clear(); anchor = null;
+  if (k === "today") todayBlock();
+  if (k === "alone") { sites = []; for (let i = 0; i < N; i++) { const t = best(LOT_W); sites.push(site(i, i, t, Math.min(rule.storeys, H0[t]))); } }
+  if (k === "combined") {      // assemble for the plan's form: tower sites of 5 lots (two per block), then 3-lot mid-rise sites
+    sites = []; let i = 0, towers = 0;
+    const can = (t) => rule.types.includes(t);
+    while (i < N) {
+      if (can("tower") && towers < 2 && i + 5 <= N) { sites.push(site(i, i + 4, "tower", rule.storeys, true)); i += 5; towers++; continue; }
+      if (can("midrise") && i + 3 <= N) { sites.push(site(i, i + 2, "midrise", Math.min(rule.storeys, 8), false)); i += 3; continue; }
+      const t = best(LOT_W); sites.push(site(i, i, t, Math.min(rule.storeys, H0[t]))); i++;
+    }
+  }
+  update();
+}
+
+// ---- numbers
+const fmt = (n) => Number(n).toLocaleString("en-CA");
+const rng = (a) => (a[0] === a[1] ? fmt(a[0]) : `${fmt(a[0])}–${fmt(a[1])}`);
+const R = M.rates;
+const ROWS = [["Homes", (m) => fmt(m.units), R.residential.source], ["People", (m) => fmt(m.people), R.persons_per_home.source],
+  ["Jobs", (m) => fmt(m.jobs), R.jobs.source], ["School students", (m) => rng(m.students), R.students_per_home.source],
+  ["Childcare spaces", (m) => fmt(m.childcare_spaces), R.childcare_spaces_per_new_home.source],
+  ["Trips per day", (m) => `${fmt(m.trips_per_day)} <span class="dim">(${fmt(m.car_trips_at_plan_target)} by car)</span>`, R.trips.source],
+  ["Car parking", (m) => rng(m.car_parking), R.parking.source], ["Bike parking", (m) => rng(m.bike_parking), R.parking.source]];
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function sum(list) {
+  const z = { gfa_m2: 0, units: 0, people: 0, jobs: 0, students: [0, 0], childcare_spaces: 0, trips_per_day: 0, car_trips_at_plan_target: 0, car_parking: [0, 0], bike_parking: [0, 0] };
+  for (const m of list) for (const k in z) Array.isArray(z[k]) ? (z[k][0] += m[k][0], z[k][1] += m[k][1]) : (z[k] += m[k] || 0);
+  return z;
+}
+let todayTotals = null;
+function update() {
+  const [lo, hi] = rule.fsr;
+  $("capMin").textContent = `min ${lo} FSR`; $("capMax").textContent = `max ${hi} FSR`; $("capNow").textContent = `${capFsr()} FSR`;
+  $("ruleNote").textContent = rule.note;
+  const ss = selectedSites();
+  typesEl.querySelectorAll("button").forEach((b) => { b.setAttribute("aria-pressed", ss.length && ss.every((s) => s.typ === b.dataset.t) ? "true" : "false"); b.disabled = !ss.length; });
+  ["up", "down", "retail", "applyAll", "split"].forEach((id) => ($(id).disabled = !ss.length));
+  $("combine").disabled = sel.size < 2;
+  $("retail").setAttribute("aria-pressed", ss.length && ss[0].retail ? "true" : "false");
+  const all = sites.map(metricsOf);
+  if (ss.length) {
+    const s = ss[0], { m, met, checks } = metricsOf(s), w = width(s);
+    $("storeys").textContent = `${s.storeys} storeys`;
+    $("selNote").textContent = `${s.b - s.a + 1} lot${s.b > s.a ? "s" : ""}, ${w.toFixed(1)} m wide, ${fmt(Math.round(w * LOT_D))} m²` +
+      (s.free ? ", shaped by hand" : m.fsr_trimmed ? ", trimmed to the density allowed" : "");
+    $("siteTable").innerHTML = `<tr><td>Floor area</td><td>${fmt(met.gfa_m2)} m² <span class="dim">FSR ${met.fsr}</span></td></tr>` +
+      ROWS.map(([k, f, src]) => `<tr title="${esc(src)}"><td>${k}</td><td>${f(met)}</td></tr>`).join("");
+    const extra = towersOnBlock() > 2 && rule.id === "tower" ? ["more than two towers on this block (the plan's tower limit)"] : [];
+    const list = [...checks, ...extra];
+    $("checks").innerHTML = list.length ? list.map((c) => `<li>${esc(c)}</li>`).join("") : `<li class="okay">Within these rules.</li>`;
+  } else {
+    $("storeys").textContent = "–"; $("selNote").textContent = "Click a lot to select it."; $("siteTable").innerHTML = ""; $("checks").innerHTML = "";
+  }
+  const tot = sum(all.map((x) => x.met));
+  if (!todayTotals) todayTotals = tot;
+  $("blockTable").innerHTML = `<tr><th></th><th>This block</th><th>vs today</th></tr>` +
+    `<tr><td>Floor area</td><td>${fmt(tot.gfa_m2)} m²</td><td class="dim">${tot.gfa_m2 - todayTotals.gfa_m2 >= 0 ? "+" : ""}${fmt(tot.gfa_m2 - todayTotals.gfa_m2)}</td></tr>` +
+    ROWS.slice(0, 5).map(([k, f, src], j) => { const key = ["units", "people", "jobs", "students", "childcare_spaces"][j];
+      const d = Array.isArray(tot[key]) ? tot[key][1] - todayTotals[key][1] : tot[key] - todayTotals[key];
+      return `<tr title="${esc(src)}"><td>${k}</td><td>${f(tot)}</td><td class="dim">${d >= 0 ? "+" : ""}${fmt(d)}</td></tr>`; }).join("") +
+    `<tr title="${esc(R.trips.source)}"><td>Trips per day</td><td>${fmt(tot.trips_per_day)}</td><td class="dim">${tot.trips_per_day - todayTotals.trips_per_day >= 0 ? "+" : ""}${fmt(tot.trips_per_day - todayTotals.trips_per_day)}</td></tr>`;
+  draw();
+}
+update();
+// for tests and the console: select lots i..j as the user would with click and shift-click
+window.__proto = { select(i, j) { sel = new Set(); for (let k = Math.min(i, j); k <= Math.max(i, j); k++) sel.add(k); anchor = i; update(); }, sites: () => sites };
+})();
+</script>
+</body>
+</html>

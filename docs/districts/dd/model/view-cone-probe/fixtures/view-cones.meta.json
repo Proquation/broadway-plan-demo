@@ -1,0 +1,8 @@
+{
+  "dataset": "view-cones",
+  "query": "all records",
+  "count": 24,
+  "note": "official protected-view cone PLAN polygons; the dataset carries no height attributes - geodetic ceilings remain declared inputs",
+  "fetched": "2026-07-16T11:21:37.627953+00:00",
+  "api": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/{ds}/records"
+}

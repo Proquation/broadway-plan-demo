@@ -1,0 +1,384 @@
+{
+  "district": "DD",
+  "subarea": "C1",
+  "source": {
+    "title": "Downtown Official Development Plan",
+    "edition": "June 2026",
+    "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+    "fetched": "2026-07-14",
+    "pages": 25,
+    "sha256": "1609f57108734d70ded9fdbbb17fb9528a64980f349a7e15dea4dabeb2332488"
+  },
+  "scope": {
+    "compiled_subarea": "C1",
+    "compiled_height_route": "Map 3 height area 4 after explicit official-map lookup",
+    "selection_reason": "C1 offers the cleanest controlled pilot: one clear total-density cap, a clear non-residential use route, and a legible basic height in Map 3 height area 4. ODP Map 4 and current Public Views overlays remain separate unresolved spatial checks; no non-intersection is assumed.",
+    "required_predicates": [
+      {
+        "attr": "dd_membership",
+        "op": "==",
+        "value": true,
+        "preferred_source": "official-map",
+        "unknown_result": "Data needed",
+        "source_locator": {
+          "document": "DD Downtown District Schedule",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-dd.pdf",
+          "page": 1,
+          "snippet": "The two areas shown outlined in black on the said plan are rezoned a Comprehensive Development District to be known and described as “Downtown District (DD)”.",
+          "edition": "November 2022"
+        }
+      },
+      {
+        "attr": "map1_subarea",
+        "op": "==",
+        "value": "C1",
+        "preferred_source": "official-map",
+        "unknown_result": "Data needed",
+        "source_locator": {
+          "document": "Downtown Official Development Plan",
+          "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+          "page": 8,
+          "snippet": "Downtown District Map 1 - Areas",
+          "edition": "June 2026"
+        }
+      },
+      {
+        "attr": "map3_height_area",
+        "op": "==",
+        "value": 4,
+        "preferred_source": "official-map",
+        "unknown_result": "Data needed",
+        "source_locator": {
+          "document": "Downtown Official Development Plan",
+          "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+          "page": 18,
+          "snippet": "Map 3",
+          "edition": "June 2026"
+        }
+      },
+      {
+        "attr": "odp_map4_intersection",
+        "op": "==",
+        "value": false,
+        "preferred_source": "official-map",
+        "unknown_result": "Data needed",
+        "handling": "The base pilot is only complete when official ODP Map 4 resolution confirms no intersection. If true or unknown, height is routed to the uncompiled Map 4 rule.",
+        "source_locator": {
+          "document": "Downtown Official Development Plan",
+          "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+          "page": 20,
+          "snippet": "Map 4",
+          "edition": "June 2026"
+        }
+      },
+      {
+        "attr": "view_cone_intersection",
+        "op": "==",
+        "value": false,
+        "preferred_source": "official-map",
+        "unknown_result": "Data needed",
+        "handling": "The base pilot is only complete when current technical view-cone geometry confirms no intersection. If true or unknown, height is routed to uncompiled overlay review.",
+        "source_locator": {
+          "document": "Public Views Guidelines",
+          "url": "https://guidelines.vancouver.ca/guidelines-public-views.pdf",
+          "page": 3,
+          "snippet": "These guidelines are intended to be used in conjunction with all other applicable policies and guidelines for developments seeking approval through rezoning or development permit, and which are located on sites within the view cone boundaries of a Council-approved public view.",
+          "edition": "February 2026"
+        }
+      }
+    ]
+  },
+  "regimes": {
+    "c1": {
+      "label": "C1 statutory base",
+      "applies_to": {
+        "map1_subarea": "C1",
+        "map3_height_area": 4,
+        "odp_map4_intersection": false,
+        "view_cone_intersection": false
+      },
+      "fsr": 7.0,
+      "hBasic": 45.7,
+      "clFsr": "3.1 C1",
+      "clHeight": "4.2-4.3/Table 1 area 4",
+      "fsr_source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 12,
+        "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00",
+        "edition": "June 2026"
+      },
+      "height_basic_source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 17,
+        "snippet": "4 45.7 m",
+        "edition": "June 2026"
+      },
+      "height_increased_source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 17,
+        "snippet": "After considering the criteria, the Development Permit Board may increase the basic maximum height to no more than 137.2 m.",
+        "edition": "June 2026"
+      },
+      "density": {
+        "kind": "measured",
+        "value": 7.0,
+        "unit": "FSR",
+        "clause": "ODP 3.1 C1",
+        "applies_to": "all permitted uses combined",
+        "source_locator": {
+          "document": "Downtown Official Development Plan",
+          "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+          "page": 12,
+          "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00",
+          "edition": "June 2026"
+        }
+      },
+      "height_basic": {
+        "kind": "measured",
+        "value": 45.7,
+        "unit": "m",
+        "clause": "ODP 4.2, Table 1, area 4",
+        "applies_to": "building in Map 3 height area 4 with no lower overlay cap",
+        "source_locator": {
+          "document": "Downtown Official Development Plan",
+          "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+          "page": 17,
+          "snippet": "4 45.7 m",
+          "edition": "June 2026"
+        }
+      },
+      "height_increased": {
+        "kind": "discretionary",
+        "value": 137.2,
+        "unit": "m",
+        "clause": "ODP 4.2-4.3, Table 1, area 4",
+        "render_as": "advisory opportunity; never measured entitlement",
+        "source_locator": {
+          "document": "Downtown Official Development Plan",
+          "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+          "page": 17,
+          "snippet": "After considering the criteria, the Development Permit Board may increase the basic maximum height to no more than 137.2 m.",
+          "edition": "June 2026"
+        }
+      },
+      "clause_density": "3.1 C1",
+      "clause_height": "4.2-4.3/Table 1 area 4",
+      "clause_uses": "1.1"
+    }
+  },
+  "pathways": [
+    {
+      "id": "hotel",
+      "cat": "Service",
+      "sub": "Temporary accommodation",
+      "name": "Hotel",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(a)/3.1 C1/4.2-4.3",
+      "note": "May be permitted subject to conditions and regulations prescribed by the Development Permit Board.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(a) Hotel;", "edition": "June 2026"}
+    },
+    {
+      "id": "light-industrial",
+      "cat": "Light industrial",
+      "sub": "Compatible light industrial",
+      "name": "Light Industrial",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(b)/Definitions/3.1 C1/4.2-4.3",
+      "note": "Compatibility and Development Permit Board approval remain discretionary.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(b) Light Industrial;", "edition": "June 2026"}
+    },
+    {
+      "id": "office-commercial",
+      "cat": "Office",
+      "sub": "Office commercial",
+      "name": "Office Commercial",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(c)/3.1 C1/4.2-4.3",
+      "note": "May be permitted subject to conditions and regulations prescribed by the Development Permit Board.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(c) Office Commercial;", "edition": "June 2026"}
+    },
+    {
+      "id": "other-commercial",
+      "cat": "Commercial",
+      "sub": "Other commercial",
+      "name": "Other Commercial",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(d)/3.1 C1/4.2-4.3",
+      "note": "The ODP category includes a body-rub parlour; definitions and use-specific regulations remain applicable.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(d) Other Commercial, including a Body-Rub Parlour", "edition": "June 2026"}
+    },
+    {
+      "id": "parking-area-garage",
+      "cat": "Parking",
+      "sub": "Parking",
+      "name": "Parking Area or Parking Garage",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(e)/3.1 C1/4.2-4.3/6",
+      "note": "Non-accessory parking garage location requires ODP Map 5; detailed parking and loading are not compiled.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(e) Parking Area and Parking Garage, subject to the provisions of section 6", "edition": "June 2026"}
+    },
+    {
+      "id": "parks-open-space",
+      "cat": "Public realm",
+      "sub": "Open space",
+      "name": "Parks and Open Space",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(f)/3.1 C1/4.2-4.3",
+      "note": "May be permitted subject to conditions and regulations prescribed by the Development Permit Board.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(f) Parks and Open Space", "edition": "June 2026"}
+    },
+    {
+      "id": "public-institutional",
+      "cat": "Institutional",
+      "sub": "Public and institutional",
+      "name": "Public and Institutional",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(g)/3.1 C1/4.2-4.3",
+      "note": "May be permitted subject to conditions and regulations prescribed by the Development Permit Board.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(g) Public and Institutional", "edition": "June 2026"}
+    },
+    {
+      "id": "retail-commercial",
+      "cat": "Retail",
+      "sub": "Retail commercial",
+      "name": "Retail Commercial",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(h)/2/3.1 C1/4.2-4.3",
+      "note": "ODP Map 2 may require, allow, or prohibit ground-floor retail by frontage; that per-edge route is uncompiled.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(h) Retail Commercial", "edition": "June 2026"}
+    },
+    {
+      "id": "cannabis-store",
+      "cat": "Retail",
+      "sub": "Retail commercial — section 11 overlay",
+      "name": "Cannabis Store",
+      "channel": "conditional",
+      "regime": "C1 statutory base; nested within Retail Commercial and delegated to Zoning and Development By-law section 11",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(h)/1.18/3.1 C1/4.2-4.3; Zoning and Development By-law sections 2 and 11",
+      "note": "Cannabis Store is a Retail Use and is not an additive allowance. Development Permit Board conditions and all section 11 requirements remain uncompiled.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "delegated_to": "Zoning and Development By-law section 11",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 7, "snippet": "Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.", "edition": "June 2026"},
+      "definition_source_locator": {"document": "Zoning and Development By-law section 2", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-2.pdf", "page": 37, "snippet": "Retail Uses Any or all of the following land uses:", "edition": "June 2026"},
+      "cannabis_list_source_locator": {"document": "Zoning and Development By-law section 2", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-2.pdf", "page": 37, "snippet": "Cannabis Store;", "edition": "June 2026"}
+    },
+    {
+      "id": "social-recreational-cultural",
+      "cat": "Cultural and recreational",
+      "sub": "Social, recreational and cultural",
+      "name": "Social, Recreational and Cultural",
+      "channel": "conditional",
+      "regime": "C1 statutory base; see the c1 regime and required spatial predicates",
+      "form": null,
+      "fsrCap": 7.0,
+      "clauses": "ODP 1.1(i)/3.1 C1/4.2-4.3/7",
+      "note": "The ODP category includes Casino - Class 1 and Bingo Hall; any amenity-related density relaxation is separate and uncompiled.",
+      "special": "",
+      "preds": [{"attr": "map1_subarea", "op": "==", "value": "C1", "clause": "ODP Map 1/1.1", "label": "official Map 1 subarea"}],
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"},
+      "use_source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "(i) Social, Recreational and Cultural, including Casino - Class 1 and Bingo Hall", "edition": "June 2026"}
+    }
+  ],
+  "typo": {},
+  "scenarios": [],
+  "attr_label": {
+    "dd_membership": "Inside current DD zoning district",
+    "map1_subarea": "ODP Map 1 area",
+    "map3_height_area": "ODP Map 3 height area",
+    "odp_map4_intersection": "ODP Map 4 view-cone-area intersection",
+    "view_cone_intersection": "Current public-view cone intersection",
+    "retail_frontage_class": "ODP Map 2 frontage class",
+    "guideline_area": "Applicable Council guideline area"
+  },
+  "uncompiled": [
+    {"scope": "Map 1 areas A, B, C2, C3, C4, E, F, G, H, J, K1, K2, K3, L1, L2, M, N, and O", "governed_by": "Downtown ODP sections 1 and 3 plus Map 1", "handling": "routed in routing-dd.json; no numeric rulepack"},
+    {"scope": "Official Map 1 polygon geometry", "governed_by": "Downtown ODP Map 1", "handling": "declarable official-map predicate until a verified GIS layer exists"},
+    {"scope": "Official Map 3 height-area polygon geometry", "governed_by": "Downtown ODP Map 3", "handling": "declarable official-map predicate until a verified GIS layer exists"},
+    {"scope": "Official ODP Map 4 polygon geometry and whether C1 intersects a mapped view-cone area", "governed_by": "Downtown ODP section 4.4 and Map 4", "handling": "uncompiled spatial fact; Data needed; no C1 non-intersection is assumed", "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 20, "snippet": "The height of a building in a view cone area shown on Map 4 must not exceed the applicable basic maximum height shown on Map 4", "edition": "June 2026"}},
+    {"scope": "Current Council-approved public-view cone geometry and every resulting height/massing limit", "governed_by": "Downtown ODP section 4; Public Views Guidelines; technical view-cone data", "handling": "spatial overlay; unknown means Data needed"},
+    {"scope": "Development Permit Board increase above the basic height", "governed_by": "Downtown ODP sections 4.2-4.3 and Table 1", "handling": "discretionary advisory only; increased ceiling is not an entitlement"},
+    {"scope": "Downtown Design Guidelines conformance and attainable density", "governed_by": "Downtown (Except Downtown South) Design Guidelines", "handling": "guideline-tier advisory; no measured verdict"},
+    {"scope": "Setbacks, street walls, tower bulk, open space, sun, wind, views, and physical design", "governed_by": "Downtown ODP sections 4 and 8 plus applicable design and public-realm guidelines", "handling": "no district-wide schedule values invented; advisory review pending"},
+    {"scope": "ODP Map 2 retail-frontage classifications, direct-access geometry, and waivers", "governed_by": "Downtown ODP section 2 and Map 2", "handling": "per-edge official-map context and discretionary waiver route not compiled"},
+    {"scope": "Floor-area exclusions and above-grade parking calculation", "governed_by": "Downtown ODP sections 3.6-3.8 and 3.11-3.12", "handling": "gross floor area only; exclusion machinery not itemized"},
+    {"scope": "Heritage restoration density increase", "governed_by": "Downtown ODP section 3.9", "handling": "discretionary advisory; heritage and valuation inputs required"},
+    {"scope": "Social-housing floor-area relaxation", "governed_by": "Downtown ODP section 3.13 and Schedule J", "handling": "separate use authority, Board review, Housing Agreement, and Council approval required"},
+    {"scope": "Heritage floor-space transfer", "governed_by": "Downtown ODP section 3.14 and Transfer of Density Policy and Procedure", "handling": "donor/recipient, use allocation, boundary, and legal machinery not compiled"},
+    {"scope": "Public, social, cultural, and recreational facility density relaxation", "governed_by": "Downtown ODP section 7", "handling": "need finding, valuation, Board discretion, and prior Council approval not compiled"},
+    {"scope": "Horizontal angle of daylight", "governed_by": "Downtown ODP section 5", "handling": "room windows and adjoining-site buildout geometry required"},
+    {"scope": "Non-accessory parking-garage location and detailed parking/loading/bicycle/passenger rules", "governed_by": "Downtown ODP section 6 and Map 5; Parking By-law", "handling": "routed only"},
+    {"scope": "Public-realm design and Map 6", "governed_by": "Downtown ODP section 8 and applicable public-realm guidelines", "handling": "official-map and design-review inputs required"},
+    {"scope": "Light-industrial compatibility", "governed_by": "Downtown ODP definition of Light industrial and Development Permit Board review", "handling": "typed discretionary advisory"},
+    {"scope": "Urban Farm - Class B in C1", "governed_by": "DD District Schedule section 3(g), Downtown ODP section 1.1, and Zoning and Development By-law section 11.1.2", "handling": "named uncompiled route; the DD Schedule/ODP interaction is unresolved, so no entitlement is created; section 11 conditions apply if authority is established", "source_locators": [{"document": "DD Downtown District Schedule", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-dd.pdf", "page": 1, "snippet": "(g) Urban Farm - Class B;", "edition": "November 2022"}, {"document": "Zoning and Development By-law section 11", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-11.pdf", "page": 3, "snippet": "11.1.2 Urban Farm - Class B", "edition": "February 2026"}]},
+    {"scope": "Uses similar or customarily ancillary to DD Schedule section 3 uses in C1", "governed_by": "DD District Schedule section 3 and Downtown ODP section 1.1", "handling": "named uncompiled route; similarity, ODP conformity, and Development Permit Board conditions require a discretionary determination; no entitlement is created", "source_locator": {"document": "DD Downtown District Schedule", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-dd.pdf", "page": 1, "snippet": "and other similar use or uses customarily ancillary to such uses", "edition": "November 2022"}},
+    {"scope": "Use definitions and all use-specific conditions", "governed_by": "Zoning and Development By-law sections 2 and 11", "handling": "broad ODP pathways only; proposal-specific clauses not compiled"},
+    {"scope": "General and heritage hardship relaxations", "governed_by": "Downtown ODP Interpretation and Zoning and Development By-law section 5", "handling": "typed discretionary advisory"},
+    {"scope": "Downtown Rezoning Policy, Higher Buildings Policy, and any ODP amendment", "governed_by": "Council-approved rezoning policies and legislative process", "handling": "rezoning route only; outside Card A entitlement"},
+    {"scope": "Character-area, weather-protection, heritage-register, and address-specific guideline overlays", "governed_by": "applicable Council-approved guidelines and registers", "handling": "independent boundary checks required"},
+    {"scope": "Building massing, typologies, scenarios, parcel fixtures, deterministic checker, and workbench", "governed_by": "future Cards B-C-E-H", "handling": "not created in this routing pilot"}
+  ],
+  "meta": {
+    "status": "Card A draft for one routed subarea; Card B fix round 1 independently re-reviewed — merge",
+    "verdict_tiers": {
+      "measured": "base FSR and basic height only after all official-map predicates resolve",
+      "interpretive": "measurement and map questions require reviewed source-backed interpretation",
+      "discretionary": "Board, Director, guideline, policy, relaxation, and rezoning questions are advisory only"
+    },
+    "disclaimer": "Research routing pilot, not a permitting basis. This file compiles only the C1 statutory base under declared official-map predicates. It does not establish that any site belongs to C1 or height area 4, that an ODP Map 4 or current public-view cone is absent, that a proposal conforms to guidelines, or that the Development Permit Board will approve a use or increase."
+  }
+}

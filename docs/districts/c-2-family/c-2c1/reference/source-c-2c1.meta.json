@@ -1,0 +1,19 @@
+{
+  "district": "C-2C1",
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2c1.pdf",
+  "authority": "City of Vancouver",
+  "document": "C-2C1 District Schedule",
+  "edition": "May 2026",
+  "pages": 18,
+  "last_verified": "2026-08-03",
+  "verification_method": "Source text transcribed from the official C-2C1 District Schedule PDF (May 2026) provided in-conversation as an uploaded document; the live URL returns HTTP 403 to automated fetch (same anti-automation defence recorded for C-2A/C-2C). Printed title, edition, pagination, use table, density rules, form rules, general regulations, relaxations and the Map 1 Sub-Area A boundary verified against the uploaded PDF pages.",
+  "implementation_status": "prototype-rulepack-built-tests-green",
+  "independent_review": "not-started-card-a-working-table-and-card-b-pending",
+  "not_for_permitting": true,
+  "source_text": "source-c-2c1.txt",
+  "source_text_sha256": "ae24a6f300dd063143e7e72c3310a32a8a0da5fcb0d707b184031a6ed7471f0e",
+  "source_pdf_sha256": null,
+  "source_pdf_sha256_status": "PDF bytes not saved in-repo; hash pending. Save the official PDF to reference/source-c-2c1.pdf and run scripts/fetch_sources.py to byte-verify once the live edition is reachable.",
+  "source_scope": "Standalone C-2C1 schedule; not a combined C-2B/C-2C/C-2C1 family document. Rule values are derived from the C-2C1 text only and must not be inferred by copying C-2, C-2A or C-2C rules. Includes a §3.1(a) geographic exclusion tied to Map 1: Sub-Area A.",
+  "provenance": "Uploaded PDF, this conversation, 2026-08-03. C-2C1 remains a live May 2026 schedule; the majority of its former parcels were rezoned to C-2A."
+}

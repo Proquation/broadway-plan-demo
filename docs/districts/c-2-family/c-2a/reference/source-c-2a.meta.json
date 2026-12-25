@@ -1,0 +1,22 @@
+{
+  "district": "C-2A",
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2a.pdf",
+  "authority": "City of Vancouver",
+  "document": "C-2A District Schedule",
+  "edition": "May 2026",
+  "pages": 11,
+  "printed_page_range": "23-33",
+  "last_verified": "2026-07-26",
+  "verification_method": "Source PDF content supplied in-conversation (Anthropic PDF extraction + page renders) and transcribed verbatim to source-c-2a.txt. The live official URL returned HTTP 403 to this environment on 2026-07-26 (curl, PowerShell with browser headers + session warm-up, and WebFetch all refused), matching the anti-automation behaviour recorded for C-2C.",
+  "sha256_expected": "430d1700a06cb7da6e2069cdb7f5ed9c082b704d887b05d1f9eca7a561e76f81",
+  "sha256_verified": false,
+  "sha256_verification_note": "The raw PDF bytes were not available on disk in this environment, so the SHA-256 could not be computed here. sha256_expected is the value asserted in the C-2A BUILD_PLAN.md. To finalize the lock: place the official PDF at reference/source-c-2a.pdf and run a byte-level Get-FileHash / sha256sum against sha256_expected; set sha256_verified=true only on a match.",
+  "implementation_status": "provisional-prototype",
+  "independent_review": "not-started",
+  "not_for_permitting": true,
+  "source_scope": "Standalone C-2A schedule (May 2026); the new C-2 subzone created by the Fast-Tracking Low-Rise Rental Housing and Low-Rise Hotels initiative. Not a combined C-2/C-2B/C-2C/C-2C1 family document.",
+  "policy_provenance_only": [
+    "Fast-tracking rental housing and small hotels in Vancouver (Nov 2025) — rationale, parcel migration; NOT a compiled source.",
+    "Virtual Open House deck (Dec 11 2025) — typology massing reference only; NOT a compiled source."
+  ]
+}

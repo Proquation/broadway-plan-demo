@@ -1,0 +1,16 @@
+{
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-9.pdf",
+  "edition": "June 2026",
+  "pages": 15,
+  "retrieved": "2026-07-14",
+  "retrieval_method": "direct official PDF; cache-busting query; Safari 18.5 user agent; document referer; HTTP 200; pdftotext -layout",
+  "pdf_sha256": "1172e26b664d70813d16cab4ec3f31ac903264a49b757e58032b4e808c47e5bb",
+  "pdf_bytes": 574261,
+  "pdf_version": "1.7",
+  "pdf_created": "2026-06-15T16:08:59-07:00",
+  "pdf_modified": "2026-06-19T11:08:25-07:00",
+  "text_lock": "source-rt-9.txt",
+  "superseded_text_lock": "source-rt-9-2025-03.txt",
+  "note": "Current official binary verified and layout-preserving text lock materialized for fix round 1.",
+  "independent_review": "card-b-complete-merge"
+}

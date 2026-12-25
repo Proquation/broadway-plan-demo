@@ -1,0 +1,2130 @@
+{
+ "meta": {
+  "interface_version": "1",
+  "source": "R1-1 District Schedule (June 2026); SRP transition-area rezoning guide; TOA rezoning policy",
+  "commonality": "Approximate share of R1-1 applications: multiplex ~50%, duplex ~30%, SDH ~20% (second-hand memo figures)",
+  "disclaimer": "Covers all §2.1 uses and main rezoning channels. Laneway Section 11, design guidelines and Parking By-law are not compiled. Layer attributes (SRP/TOA) honestly degrade to Data needed. Envelope volume is a simplified two-band extrusion. Research demo, not a permitting basis."
+ },
+ "source": {
+  "title": "R1-1 District Schedule",
+  "edition": "June 2026",
+  "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+  "authority": "City of Vancouver",
+  "pages": 17,
+  "sha256": "2526db0b7a7df787222348a43011ad64d1c52d4699c218f287aaa346cc38d514"
+ },
+ "rules": [
+  {
+   "id": "r32-site-area-minimum",
+   "clause": "3.2.2.1",
+   "kind": "measured",
+   "compiled": "yes",
+   "applies_to": [
+    "duplex, duplex with secondary suite, single detached house, and single detached house with secondary suite",
+    "community care or assisted living facility - class A through section 2.2.11"
+   ],
+   "effect": {
+    "attr": "area",
+    "op": ">=",
+    "value": 306,
+    "unit": "m²"
+   },
+   "numbers_units": [
+    "306 m²"
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+    "page": 12,
+    "snippet": "Minimum site area for duplex, duplex with secondary suite, single detached house, and single detached house with secondary suite 306 m²",
+    "edition": "June 2026"
+   }
+  },
+  {
+   "id": "r32-site-frontage-minimum",
+   "clause": "3.2.2.2",
+   "kind": "measured",
+   "compiled": "yes",
+   "applies_to": [
+    "duplex, duplex with secondary suite, single detached house, and single detached house with secondary suite",
+    "community care or assisted living facility - class A through section 2.2.11"
+   ],
+   "effect": {
+    "attr": "frontage",
+    "op": ">=",
+    "value": 7.3,
+    "unit": "m"
+   },
+   "numbers_units": [
+    "7.3 m"
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+    "page": 12,
+    "snippet": "Minimum site frontage for duplex, duplex with secondary suite, single detached house, and single detached house with secondary suite 7.3 m",
+    "edition": "June 2026"
+   }
+  },
+  {
+   "id": "r32-site-minimum-relaxation",
+   "clause": "3.2.2.9",
+   "kind": "discretionary",
+   "compiled": "advisory",
+   "applies_to": [
+    "a building containing a dwelling use within section 3.2.2",
+    "community care or assisted living facility - class A through section 2.2.11"
+   ],
+   "does_not_apply_to": [
+    "section 3.1 multiple-dwelling unit-ladder minima"
+   ],
+   "effect": {
+    "relaxes_rule_ids": [
+     "r32-site-area-minimum",
+     "r32-site-frontage-minimum"
+    ],
+    "condition": "Director of Planning is satisfied with the liveability of the dwelling units"
+   },
+   "relaxRef": {
+    "clause": "3.2.2.9",
+    "label": "Director may reduce minimum site area/frontage (liveability)",
+    "register": "relaxation"
+   },
+   "numbers_units": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+    "page": 13,
+    "snippet": "The Director of Planning may reduce the minimum site area and minimum site frontage for a building containing a dwelling use if the Director of Planning is satisfied with the liveability of the dwelling units.",
+    "edition": "June 2026"
+   }
+  },
+  {
+   "id": "r32-existing-narrow-lot-sdh",
+   "clause": "3.2.2.12",
+   "kind": "declared",
+   "compiled": "yes",
+   "applies_to": [
+    "single detached house on an existing lot less than 7.3 m wide that was on record in the Land Title Office as of June 24, 2014, if the use was previously approved under issued development or building permits"
+   ],
+   "effect": {
+    "conditional_pathway_id": "sdh-existing-narrow-lot",
+    "side_yard_reduction": "as required to permit construction; no reduced width is stated",
+    "conditions": [
+     {
+      "attr": "frontage",
+      "op": "<",
+      "value": 7.3,
+      "unit": "m"
+     },
+     {
+      "attr": "lot_on_record_2014_06_24",
+      "op": "==",
+      "value": true
+     },
+     {
+      "attr": "sdh_use_previously_approved_under_issued_permit",
+      "op": "==",
+      "value": true
+     }
+    ]
+   },
+   "numbers_units": [
+    "7.3 m",
+    "June 24, 2014"
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+    "page": 13,
+    "snippet": "For sites less than 7.3 m in width, the minimum side yard width will be reduced to permit the construction of a single detached house on an existing lot that was on record in the Land Title Office as of June 24, 2014, if the use was previously approved under issued development or building permits.",
+    "edition": "June 2026"
+   }
+  }
+ ],
+ "advisory_register": [
+  {
+   "id": "r32-site-minimum-relaxation",
+   "clause": "3.2.2.9",
+   "kind": "discretionary",
+   "status": "advisory-only",
+   "hard_verdict": false,
+   "relaxRef": {
+    "clause": "3.2.2.9",
+    "label": "Director may reduce minimum site area/frontage (liveability)",
+    "register": "relaxation"
+   },
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+    "page": 13,
+    "snippet": "The Director of Planning may reduce the minimum site area and minimum site frontage for a building containing a dwelling use if the Director of Planning is satisfied with the liveability of the dwelling units.",
+    "edition": "June 2026"
+   }
+  }
+ ],
+ "attr_label": {
+  "area": "Site area (m²)",
+  "frontage": "Frontage (m)",
+  "has_rear_lane": "Rear open lane",
+  "is_corner": "Corner lot",
+  "west_of_ontario": "West of Ontario St",
+  "in_flood_plain": "In flood plain",
+  "lot_pre_oct2023_or_subdiv": "Lot pre Oct 17 2023 (or subdivided)",
+  "has_character_house": "Character house present",
+  "lot_on_record_2014_06_24": "Lot on record in the Land Title Office by June 24, 2014",
+  "sdh_use_previously_approved_under_issued_permit": "SDH use previously approved under an issued development or building permit",
+  "shape_regular": "Regular shape",
+  "in_srp_transition_area": "In SRP transition area (layer)",
+  "toa_tier": "TOA tier (layer)",
+  "unit_range": "Unit eligibility range"
+ },
+ "parcels": {
+  "p1": {
+   "label": "Corner lot (skew lane)",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     16.8,
+     0
+    ],
+    [
+     16.8,
+     31
+    ],
+    [
+     5.5,
+     42
+    ],
+    [
+     0,
+     39
+    ]
+   ],
+   "attrs": {
+    "area": 635.2,
+    "frontage": 16.8,
+    "has_rear_lane": true,
+    "is_corner": true,
+    "west_of_ontario": false,
+    "in_flood_plain": false,
+    "lot_pre_oct2023_or_subdiv": true,
+    "has_character_house": false,
+    "shape_regular": false,
+    "in_srp_transition_area": "unknown",
+    "toa_tier": "unknown"
+   },
+   "adj": [
+    "street",
+    "street",
+    "lane",
+    "lane",
+    "neighbour"
+   ],
+   "cached": {
+    "classes": [
+     "front_street",
+     "side_flanking",
+     "rear_lane",
+     "rear_lane",
+     "side_interior"
+    ],
+    "theta": 0
+   }
+  },
+  "p2": {
+   "label": "33-ft midblock (character house)",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     10.06,
+     0
+    ],
+    [
+     10.06,
+     37.2
+    ],
+    [
+     0,
+     37.2
+    ]
+   ],
+   "attrs": {
+    "area": 374.2,
+    "frontage": 10.06,
+    "has_rear_lane": true,
+    "is_corner": false,
+    "west_of_ontario": false,
+    "in_flood_plain": false,
+    "lot_pre_oct2023_or_subdiv": true,
+    "has_character_house": true,
+    "shape_regular": true,
+    "in_srp_transition_area": false,
+    "toa_tier": "none"
+   },
+   "adj": [
+    "street",
+    "neighbour",
+    "lane",
+    "neighbour"
+   ],
+   "cached": {
+    "classes": [
+     "front_street",
+     "side_interior",
+     "rear_lane",
+     "side_interior"
+    ],
+    "theta": 0
+   }
+  },
+  "p3": {
+   "label": "Arterial SRP transition",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     15.24,
+     0
+    ],
+    [
+     15.24,
+     36.6
+    ],
+    [
+     0,
+     36.6
+    ]
+   ],
+   "attrs": {
+    "area": 557.8,
+    "frontage": 15.24,
+    "has_rear_lane": true,
+    "is_corner": false,
+    "west_of_ontario": false,
+    "in_flood_plain": false,
+    "lot_pre_oct2023_or_subdiv": true,
+    "has_character_house": false,
+    "shape_regular": true,
+    "in_srp_transition_area": true,
+    "toa_tier": "none"
+   },
+   "adj": [
+    "street",
+    "neighbour",
+    "lane",
+    "neighbour"
+   ],
+   "cached": {
+    "classes": [
+     "front_street",
+     "side_interior",
+     "rear_lane",
+     "side_interior"
+    ],
+    "theta": 0
+   }
+  },
+  "p4": {
+   "label": "Shallow remnant (road widening)",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     19.0,
+     0
+    ],
+    [
+     17.5,
+     17.5
+    ],
+    [
+     1.5,
+     19.0
+    ]
+   ],
+   "attrs": {
+    "area": 319.4,
+    "frontage": 19.0,
+    "has_rear_lane": true,
+    "is_corner": false,
+    "west_of_ontario": false,
+    "in_flood_plain": false,
+    "lot_pre_oct2023_or_subdiv": true,
+    "has_character_house": false,
+    "shape_regular": true,
+    "in_srp_transition_area": false,
+    "toa_tier": "none"
+   },
+   "adj": [
+    "street",
+    "neighbour",
+    "lane",
+    "neighbour"
+   ],
+   "cached": {
+    "classes": [
+     "front_street",
+     "side_interior",
+     "rear_lane",
+     "side_interior"
+    ],
+    "theta": 0
+   }
+  },
+  "p5": {
+   "label": "Cul-de-sac fan lot",
+   "pts": [
+    [
+     8.197,
+     0.848
+    ],
+    [
+     13.349,
+     0.524
+    ],
+    [
+     17.327,
+     3.814
+    ],
+    [
+     17.845,
+     34.58
+    ],
+    [
+     -8.618,
+     27.033
+    ]
+   ],
+   "attrs": {
+    "area": 558.7,
+    "frontage": null,
+    "has_rear_lane": true,
+    "is_corner": false,
+    "west_of_ontario": false,
+    "in_flood_plain": false,
+    "lot_pre_oct2023_or_subdiv": true,
+    "has_character_house": false,
+    "shape_regular": false,
+    "in_srp_transition_area": false,
+    "toa_tier": "none"
+   },
+   "adj": [
+    "street",
+    "street",
+    "neighbour",
+    "lane",
+    "neighbour"
+   ],
+   "cached": null
+  },
+  "ash3427": {
+   "label": "3427 Ash-style small-site fixture",
+   "pts": [
+    [
+     0,
+     0
+    ],
+    [
+     12.31,
+     0
+    ],
+    [
+     12.242541,
+     20.78
+    ],
+    [
+     0.067459,
+     20.78
+    ]
+   ],
+   "attrs": {
+    "area": 254.4,
+    "frontage": 12.31,
+    "has_rear_lane": true,
+    "is_corner": false,
+    "west_of_ontario": false,
+    "in_flood_plain": false,
+    "lot_pre_oct2023_or_subdiv": true,
+    "has_character_house": false,
+    "shape_regular": true,
+    "in_srp_transition_area": false,
+    "toa_tier": "none"
+   },
+   "adj": [
+    "street",
+    "neighbour",
+    "lane",
+    "neighbour"
+   ],
+   "cached": {
+    "classes": [
+     "front_street",
+     "side_interior",
+     "rear_lane",
+     "side_interior"
+    ],
+    "theta": 0
+   }
+  }
+ },
+ "pathways": [
+  {
+   "id": "sdh",
+   "cat": "Residential · within current zoning",
+   "sub": "SDH family",
+   "name": "Single Detached House",
+   "channel": "outright",
+   "common": "Low",
+   "regime": "FSR 0.60 · 11.5 m / 3 st (3rd ≤50%)",
+   "clauses": "2.1/3.2",
+   "note": "§3.2 coverage 50% and impermeability 75% apply",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.6,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sdh-existing-narrow-lot",
+   "cat": "Residential · within current zoning",
+   "sub": "SDH family",
+   "name": "SDH on Existing Narrow Lot",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 · grandfathered side-yard reduction; frontage relaxation remains separate",
+   "clauses": "3.2.2.9/3.2.2.12",
+   "note": "The schedule states that the side yard will be reduced but does not state a replacement width; geometry remains advisory.",
+   "special": "",
+   "form": null,
+   "fsrCap": 0.6,
+   "applies_to": [
+    "single detached house on an existing lot less than 7.3 m wide that was on record in the Land Title Office as of June 24, 2014, if the use was previously approved under issued development or building permits"
+   ],
+   "ruleRefs": [
+    "r32-site-area-minimum",
+    "r32-site-frontage-minimum",
+    "r32-site-minimum-relaxation",
+    "r32-existing-narrow-lot-sdh"
+   ],
+   "form_model": {
+    "status": "advisory",
+    "handling": "No reduced side-yard dimension is stated in section 3.2.2.12."
+   },
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "minimum frontage remains a measured gate",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": "<",
+     "value": 7.3,
+     "clause": "3.2.2.12",
+     "label": "site must be less than 7.3 m wide",
+     "ruleRef": "r32-existing-narrow-lot-sdh"
+    },
+    {
+     "attr": "lot_on_record_2014_06_24",
+     "op": "==",
+     "value": true,
+     "clause": "3.2.2.12",
+     "label": "existing lot was on record in the Land Title Office as of June 24, 2014",
+     "ruleRef": "r32-existing-narrow-lot-sdh"
+    },
+    {
+     "attr": "sdh_use_previously_approved_under_issued_permit",
+     "op": "==",
+     "value": true,
+     "clause": "3.2.2.12",
+     "label": "SDH use was previously approved under issued development or building permits",
+     "ruleRef": "r32-existing-narrow-lot-sdh"
+    }
+   ]
+  },
+  {
+   "id": "sdh-suite",
+   "cat": "Residential · within current zoning",
+   "sub": "SDH family",
+   "name": "SDH + Secondary Suite",
+   "channel": "conditional",
+   "common": "Low",
+   "regime": "FSR 0.60 · 2 dwelling units",
+   "clauses": "2.1/2.2.1-2/3.2",
+   "note": "",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.6,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sdh-lane",
+   "cat": "Residential · within current zoning",
+   "sub": "SDH family",
+   "name": "SDH + Laneway House",
+   "channel": "conditional",
+   "common": "Med",
+   "regime": "Main FSR 0.60 · laneway GFA exempt (4.1.2(a))",
+   "clauses": "2.2.4/§11",
+   "note": "Section 11 not compiled; eligibility approximated by lane adjacency",
+   "special": "",
+   "form": "lane",
+   "fsrCap": 0.6,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "has_rear_lane",
+     "op": "==",
+     "value": true,
+     "clause": "Section 11",
+     "label": "laneway requires rear lane (approx.)"
+    }
+   ]
+  },
+  {
+   "id": "sdh-suite-lane",
+   "cat": "Residential · within current zoning",
+   "sub": "SDH family",
+   "name": "SDH + Suite + Laneway (3 units)",
+   "channel": "conditional",
+   "common": "Med",
+   "regime": "House + suite + laneway · 3 units",
+   "clauses": "2.2.1-2/2.2.4/§11",
+   "note": "",
+   "special": "",
+   "form": "lane",
+   "fsrCap": 0.6,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "has_rear_lane",
+     "op": "==",
+     "value": true,
+     "clause": "Section 11",
+     "label": "laneway requires rear lane (approx.)"
+    }
+   ]
+  },
+  {
+   "id": "duplex",
+   "cat": "Residential · within current zoning",
+   "sub": "Duplex family",
+   "name": "Duplex",
+   "channel": "outright",
+   "common": "Med",
+   "regime": "FSR 0.70 · 11.5 m / 3 st",
+   "clauses": "2.1/3.2.1.1",
+   "note": "~30% of application volume",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.7,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "duplex-suite",
+   "cat": "Residential · within current zoning",
+   "sub": "Duplex family",
+   "name": "Duplex + Secondary Suites",
+   "channel": "conditional",
+   "common": "Med",
+   "regime": "FSR 0.70 · up to 4 units (1 suite per unit)",
+   "clauses": "2.2.3/3.2",
+   "note": "",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.7,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "duplex-lock",
+   "cat": "Residential · within current zoning",
+   "sub": "Duplex family",
+   "name": "Duplex + Lock-off",
+   "channel": "conditional",
+   "common": "Low",
+   "regime": "FSR 0.70 · lock-off in non-suite unit",
+   "clauses": "2.2.10",
+   "note": "",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.7,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mplx",
+   "cat": "Residential · within current zoning",
+   "sub": "Multiplex",
+   "name": "Multiple Dwelling (3-8 units)",
+   "channel": "conditional",
+   "common": "High",
+   "regime": "FSR 1.00 · front 11.5 m/3 st · rear 8.5 m/2 st",
+   "clauses": "3.1 (all)",
+   "note": "~50% of applications; unit range derived per parcel (3.1.2.1-3)",
+   "special": "UNITRANGE",
+   "form": "r31",
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "has_rear_lane",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.7(b)",
+     "label": ""
+    },
+    {
+     "attr": "in_flood_plain",
+     "op": "==",
+     "value": false,
+     "clause": "2.2.7(c)",
+     "label": ""
+    },
+    {
+     "attr": "lot_pre_oct2023_or_subdiv",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.7(a)",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "mixed",
+   "cat": "Residential · within current zoning",
+   "sub": "Other residential",
+   "name": "Mixed-Use Residential (grocery only)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "Non-res limited to neighbourhood grocery",
+   "clauses": "2.2.5",
+   "note": "",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.6,
+   "preds": []
+  },
+  {
+   "id": "seniors",
+   "cat": "Residential · within current zoning",
+   "sub": "Other residential",
+   "name": "Seniors Supportive / Independent Living",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 regime",
+   "clauses": "2.1",
+   "note": "",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.6,
+   "preds": []
+  },
+  {
+   "id": "mcd",
+   "cat": "Residential · character retention",
+   "sub": "Retention conversion",
+   "name": "Multiple Conversion Dwelling",
+   "channel": "relax",
+   "common": "Low",
+   "regime": "FSR relaxable to 0.75 (§5.1(b))",
+   "clauses": "2.2.6/5.1(b)",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "has_character_house",
+     "op": "==",
+     "value": true,
+     "clause": "1.1/2.2.6",
+     "label": "requires retaining the character house"
+    }
+   ]
+  },
+  {
+   "id": "infill",
+   "cat": "Residential · character retention",
+   "sub": "Retention infill",
+   "name": "Infill with Character Retention",
+   "channel": "relax",
+   "common": "Low",
+   "regime": "FSR relaxable to 0.85 (§5.1(c))",
+   "clauses": "2.2.1-2/5.1(c)",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "has_character_house",
+     "op": "==",
+     "value": true,
+     "clause": "1.1/2.2.6",
+     "label": "requires retaining the character house"
+    }
+   ]
+  },
+  {
+   "id": "char-add",
+   "cat": "Residential · character retention",
+   "sub": "Retention infill",
+   "name": "Character House Addition",
+   "channel": "relax",
+   "common": "Low",
+   "regime": "FSR relaxable to 0.65 (§5.1(a))",
+   "clauses": "5.1(a)",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "has_character_house",
+     "op": "==",
+     "value": true,
+     "clause": "1.1/2.2.6",
+     "label": "requires retaining the character house"
+    }
+   ]
+  },
+  {
+   "id": "ex-infill",
+   "cat": "Residential · existing-form continuation",
+   "sub": "Existing continuation",
+   "name": "Infill (existing pre-2023)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "lot_pre_oct2023_or_subdiv",
+     "op": "==",
+     "value": true,
+     "clause": "2.1",
+     "label": "approximated by registration status"
+    }
+   ]
+  },
+  {
+   "id": "ex-mcd",
+   "cat": "Residential · existing-form continuation",
+   "sub": "Existing continuation",
+   "name": "MCD (existing)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "lot_pre_oct2023_or_subdiv",
+     "op": "==",
+     "value": true,
+     "clause": "2.1",
+     "label": "approximated by registration status"
+    }
+   ]
+  },
+  {
+   "id": "ex-2sdh",
+   "cat": "Residential · existing-form continuation",
+   "sub": "Existing continuation",
+   "name": "Two SDH on one lot (existing)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "lot_pre_oct2023_or_subdiv",
+     "op": "==",
+     "value": true,
+     "clause": "2.1",
+     "label": "approximated by registration status"
+    }
+   ]
+  },
+  {
+   "id": "nr-inst-0",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Church",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-1",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "School (elem./secondary)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-2",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Child Day Care",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-3",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "CDCF Conversion (2.2.15)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-4",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Hospital",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-5",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Ambulance Station",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-6",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Group Residence",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-7",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Social Service Centre",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-8",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Community Care Class B",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-inst-9",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Public Authority Use (essential)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-0",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Community Centre/Neighbourhood House",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-1",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Library (with community centre)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-2",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Park / Playground",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-3",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Golf Course / Driving Range",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-4",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Marina",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-5",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Stadium / Arena",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-cul-6",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Culture & recreation",
+   "name": "Zoo / Botanical Garden",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-ret-0",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Retail / service",
+   "name": "Neighbourhood Grocery Store",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-ret-1",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Retail / service",
+   "name": "Farmers' Market (2.2.12)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-ret-2",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Retail / service",
+   "name": "Public Bike Share",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-ret-3",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Retail / service",
+   "name": "Shared E-Scooter",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-ret-4",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Retail / service",
+   "name": "Bed & Breakfast",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-ret-5",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Retail / service",
+   "name": "Short Term Rental",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-oth-0",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Other",
+   "name": "Urban Farm Class A",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-oth-1",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Other",
+   "name": "Temporary Sales Office",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-oth-2",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Other",
+   "name": "Parking Area (accessory)",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-oth-3",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Other",
+   "name": "Public Utility",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "nr-oth-4",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Other",
+   "name": "Deposition / Extraction of Material",
+   "channel": "conditional",
+   "common": "Rare",
+   "regime": "§3.2 form regime; approval is discretionary",
+   "clauses": "2.1/3.2",
+   "note": "",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "care-a",
+   "cat": "Non-residential · within current zoning",
+   "sub": "Institutional",
+   "name": "Community Care / Assisted Living Class A",
+   "channel": "outright",
+   "common": "Rare",
+   "regime": "Regulated as a one-family dwelling (2.2.11)",
+   "clauses": "2.2.11",
+   "note": "The only outright non-residential use",
+   "special": "",
+   "form": "r32",
+   "fsrCap": 0.6,
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 306,
+     "clause": "3.2.2.1",
+     "label": "",
+     "ruleRef": "r32-site-area-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 7.3,
+     "clause": "3.2.2.2",
+     "label": "",
+     "ruleRef": "r32-site-frontage-minimum",
+     "relaxRef": {
+      "clause": "3.2.2.9",
+      "label": "Director may reduce minimum site area/frontage (liveability)",
+      "register": "relaxation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "srp",
+   "cat": "Rezoning · beyond current schedule",
+   "sub": "SRP transition area",
+   "name": "SRP rezoning to RR districts (100% rental)",
+   "channel": "rezoning",
+   "common": "Med",
+   "regime": "RR-1/2A/2B/2C/3A/3B · up to 6 st arterial social",
+   "clauses": "SRP 2.4",
+   "note": "Simplified district-swap process; irregular / no-lane / double-fronting lots route to CD-1",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "in_srp_transition_area",
+     "op": "==",
+     "value": true,
+     "clause": "SRP guide",
+     "label": "transition-area layer"
+    },
+    {
+     "attr": "has_rear_lane",
+     "op": "==",
+     "value": true,
+     "clause": "SRP guide",
+     "label": ""
+    },
+    {
+     "attr": "shape_regular",
+     "op": "==",
+     "value": true,
+     "clause": "SRP guide",
+     "label": "irregular lots route to CD-1"
+    }
+   ]
+  },
+  {
+   "id": "toa",
+   "cat": "Rezoning · beyond current schedule",
+   "sub": "TOA",
+   "name": "TOA tiered rezoning",
+   "channel": "rezoning",
+   "common": "Med",
+   "regime": "Tier 1 ~5.5 FSR · low tiers ~3.0 FSR / 6 st",
+   "clauses": "TOA Rezoning Policy",
+   "note": "Lots inside a TOA do not use SRP",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": [
+    {
+     "attr": "toa_tier",
+     "op": "!=",
+     "value": "none",
+     "clause": "TOA policy",
+     "label": "tier layer"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "cat": "Rezoning · beyond current schedule",
+   "sub": "Social housing",
+   "name": "100% social housing rezoning",
+   "channel": "rezoning",
+   "common": "Low",
+   "regime": "Case-by-case beyond mapped areas",
+   "clauses": "SRP social housing provisions",
+   "note": "No hard geographic predicate; policy case-by-case",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "cd1",
+   "cat": "Rezoning · beyond current schedule",
+   "sub": "CD-1",
+   "name": "Site-specific CD-1",
+   "channel": "rezoning",
+   "common": "Low",
+   "regime": "Density/height/use table replaceable · CAC negotiation",
+   "clauses": "Z&D By-law",
+   "note": "Acceptance is a council policy decision",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  },
+  {
+   "id": "text",
+   "cat": "Rezoning · beyond current schedule",
+   "sub": "Legislative",
+   "name": "City-wide text amendment",
+   "channel": "legislative",
+   "common": "Rare",
+   "regime": "Changes the city-wide rule, not one lot",
+   "clauses": "—",
+   "note": "e.g. FSR clause simplified from bonus structure to flat 1.00 between 2025 and 2026",
+   "special": "",
+   "form": null,
+   "fsrCap": 1.0,
+   "preds": []
+  }
+ ],
+ "templates": {
+  "sdh": {
+   "cands": [
+    [
+     7.5,
+     9.0
+    ],
+    [
+     6.5,
+     10.5
+    ]
+   ],
+   "h": 8.8
+  },
+  "sdh-suite": "sdh",
+  "duplex": {
+   "cands": [
+    [
+     9.0,
+     10.0
+    ],
+    [
+     7.5,
+     12.0
+    ]
+   ],
+   "h": 9.6
+  },
+  "duplex-suite": "duplex",
+  "duplex-lock": "duplex",
+  "mixed": "duplex",
+  "seniors": {
+   "cands": [
+    [
+     10.0,
+     11.0
+    ]
+   ],
+   "h": 9.4
+  },
+  "sdh-lane": {
+   "main": {
+    "cands": [
+     [
+      7.5,
+      9.0
+     ],
+     [
+      6.5,
+      10.5
+     ]
+    ],
+    "h": 8.8
+   },
+   "lane": {
+    "cands": [
+     [
+      6.0,
+      7.2
+     ],
+     [
+      7.2,
+      6.0
+     ]
+    ],
+    "h": 6.2
+   }
+  },
+  "sdh-suite-lane": "sdh-lane",
+  "mplx": {
+   "dynamic": true,
+   "h": 9.4
+  }
+ },
+ "scenarios": [
+  {
+   "id": "u3_row",
+   "title": "3 units · rowhouse",
+   "units": 3,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 3,
+    "w_u": 4.7,
+    "d": 11.0,
+    "stacked": false,
+    "roof": "gable"
+   }
+  },
+  {
+   "id": "u4_stack",
+   "title": "4 units · stacked",
+   "units": 4,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 6.0,
+    "d": 11.5,
+    "stacked": true,
+    "roof": "gable"
+   }
+  },
+  {
+   "id": "u4_court",
+   "title": "4 units · courtyard",
+   "units": 4,
+   "rental": false,
+   "comp": "courtyard",
+   "front": {
+    "slices": 2,
+    "w_u": 5.2,
+    "d": 9.5,
+    "stacked": false,
+    "roof": "hip"
+   },
+   "rear": {
+    "units": 2,
+    "w_u": 4.8,
+    "d": 6.0,
+    "roof": "flat_deck"
+   }
+  },
+  {
+   "id": "u5_court",
+   "title": "5 units · courtyard",
+   "units": 5,
+   "rental": false,
+   "comp": "courtyard",
+   "front": {
+    "slices": 3,
+    "w_u": 4.6,
+    "d": 10.0,
+    "stacked": false,
+    "roof": "gable"
+   },
+   "rear": {
+    "units": 2,
+    "w_u": 4.8,
+    "d": 6.0,
+    "roof": "flat_deck"
+   }
+  },
+  {
+   "id": "u6_stack",
+   "title": "6 units · stacked",
+   "units": 6,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 3,
+    "w_u": 4.7,
+    "d": 12.0,
+    "stacked": true,
+    "roof": "gable"
+   }
+  },
+  {
+   "id": "u6_court",
+   "title": "6 units · courtyard",
+   "units": 6,
+   "rental": false,
+   "comp": "courtyard",
+   "front": {
+    "slices": 2,
+    "w_u": 6.6,
+    "d": 11.0,
+    "stacked": true,
+    "roof": "gable"
+   },
+   "rear": {
+    "units": 2,
+    "w_u": 5.0,
+    "d": 7.0,
+    "roof": "flat_deck"
+   }
+  },
+  {
+   "id": "u8_court",
+   "title": "8 units · courtyard (rental)",
+   "units": 8,
+   "rental": true,
+   "comp": "courtyard",
+   "front": {
+    "slices": 3,
+    "w_u": 4.7,
+    "d": 11.0,
+    "stacked": true,
+    "roof": "gable"
+   },
+   "rear": {
+    "units": 2,
+    "w_u": 5.0,
+    "d": 7.0,
+    "roof": "flat_deck"
+   }
+  }
+ ],
+ "regimes": {
+  "r31": {
+   "label": "§3.1 Multiple dwelling",
+   "fsr": 1.0,
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 10.7
+   },
+   "sbCy": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 0.9
+   },
+   "hFront": 11.5,
+   "stFront": 3,
+   "hRear": 8.5,
+   "stRear": 2,
+   "sep": 6.1,
+   "depthMax": 19.8,
+   "widthMax": 17.4,
+   "coverage": null,
+   "clHeight": "3.1.2.5",
+   "clYards": "3.1.2.6-8",
+   "clFsr": "3.1.1.2",
+   "unitLadder": [
+    {
+     "unitsMin": 3,
+     "unitsMax": 3,
+     "siteMin": 306,
+     "siteMax": 463,
+     "frontageMin": 10.0,
+     "frontageMax": 13.3,
+     "rentalOnly": false,
+     "clauses": [
+      "3.1.2.1-3"
+     ]
+    },
+    {
+     "unitsMin": 4,
+     "unitsMax": 4,
+     "siteMin": 306,
+     "siteMax": null,
+     "frontageMin": 10.0,
+     "frontageMax": null,
+     "rentalOnly": false,
+     "clauses": [
+      "3.1.2.1-3"
+     ]
+    },
+    {
+     "unitsMin": 5,
+     "unitsMax": 5,
+     "siteMin": 464,
+     "siteMax": null,
+     "frontageMin": 13.4,
+     "frontageMax": null,
+     "rentalOnly": false,
+     "clauses": [
+      "3.1.2.1-3"
+     ]
+    },
+    {
+     "unitsMin": 6,
+     "unitsMax": 8,
+     "siteMin": 557,
+     "siteMax": null,
+     "frontageMin": 15.1,
+     "frontageMax": null,
+     "rentalOnly": false,
+     "clauses": [
+      "3.1.2.1-3"
+     ]
+    }
+   ],
+   "strataMax": 6,
+   "rentalMax": 8,
+   "clUnits": "3.1.2.1-3",
+   "clUnitsCap": "3.1.1.3",
+   "clFront": "3.1.2.6",
+   "clSide": "3.1.2.7",
+   "clRear": "3.1.2.8",
+   "clDims": "3.1.2.9-10",
+   "clSep": "3.1.2.11(c)"
+  },
+  "r32": {
+   "label": "§3.2 Other uses",
+   "fsr": 0.6,
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 10.7
+   },
+   "sbCy": null,
+   "hFront": 11.5,
+   "stFront": 3,
+   "partial3": 0.5,
+   "coverage": 0.5,
+   "imperm": 0.75,
+   "clHeight": "3.2.2.3/10",
+   "clYards": "3.2.2.4-6",
+   "clFsr": "3.2.1.1",
+   "clCov": "3.2.2.7",
+   "clFront": "3.2.2.4",
+   "clSide": "3.2.2.5",
+   "clRear": "3.2.2.6",
+   "clPartial3": "3.2.2.10",
+   "siteMin": {
+    "areaMin": 306,
+    "frontageMin": 7.3,
+    "clause": "3.2.2.1-2",
+    "ruleRefs": [
+     "r32-site-area-minimum",
+     "r32-site-frontage-minimum"
+    ],
+    "relaxRef": {
+     "clause": "3.2.2.9",
+     "label": "Director may reduce minimum site area/frontage (liveability)",
+     "register": "relaxation"
+    },
+    "source_locators": [
+     {
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+      "page": 12,
+      "snippet": "Minimum site area for duplex, duplex with secondary suite, single detached house, and single detached house with secondary suite 306 m²",
+      "edition": "June 2026"
+     },
+     {
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+      "page": 12,
+      "snippet": "Minimum site frontage for duplex, duplex with secondary suite, single detached house, and single detached house with secondary suite 7.3 m",
+      "edition": "June 2026"
+     }
+    ],
+    "paths": [
+     "sdh",
+     "sdh-existing-narrow-lot",
+     "sdh-suite",
+     "duplex",
+     "duplex-suite",
+     "duplex-lock",
+     "sdh-lane",
+     "sdh-suite-lane",
+     "care-a"
+    ]
+   }
+  }
+ },
+ "typo": {
+  "sdh": {
+   "units": 1,
+   "comp": "single",
+   "front": {
+    "slices": 1,
+    "w_u": 8.6,
+    "d": 11.0,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "sdh-suite": {
+   "units": 2,
+   "comp": "single",
+   "front": {
+    "slices": 1,
+    "w_u": 8.6,
+    "d": 11.0,
+    "stacked": true,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "care-a": {
+   "units": 1,
+   "comp": "single",
+   "front": {
+    "slices": 1,
+    "w_u": 8.6,
+    "d": 11.0,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "duplex": {
+   "units": 2,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "duplex-suite": {
+   "units": 4,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": true,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "duplex-lock": {
+   "units": 2,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "mixed": {
+   "units": 2,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": false,
+    "roof": "hip",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "seniors": {
+   "units": 2,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": false,
+    "roof": "hip",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "sdh-lane": {
+   "units": 2,
+   "comp": "laneway",
+   "front": {
+    "slices": 1,
+    "w_u": 8.6,
+    "d": 10.5,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   },
+   "lane": {
+    "w": 6.0,
+    "d": 7.2,
+    "roof": "gable",
+    "storeys": 1
+   }
+  },
+  "sdh-suite-lane": {
+   "units": 3,
+   "comp": "laneway",
+   "front": {
+    "slices": 1,
+    "w_u": 8.6,
+    "d": 10.5,
+    "stacked": true,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": true
+   },
+   "lane": {
+    "w": 6.0,
+    "d": 7.2,
+    "roof": "gable",
+    "storeys": 1
+   }
+  }
+ }
+}

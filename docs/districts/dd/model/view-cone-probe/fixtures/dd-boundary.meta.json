@@ -1,0 +1,7 @@
+{
+  "dataset": "zoning-districts-and-labels",
+  "query": "zoning_district='DD'",
+  "count": 7,
+  "fetched": "2026-07-16T11:21:37.971022+00:00",
+  "api": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/{ds}/records"
+}

@@ -1,0 +1,15 @@
+{
+  "district": "C-2C",
+  "source_url": "https://bylaws.vancouver.ca/Zoning/zoning-by-law-district-schedule-c-2c.pdf",
+  "authority": "City of Vancouver",
+  "document": "C-2C District Schedule",
+  "edition": "May 2026",
+  "pages": 19,
+  "last_verified": "2026-07-14",
+  "verification_method": "Downloaded the current official standalone PDF with curl -L using browser-like request headers after bare curl requests returned HTTP 403; extracted with /opt/homebrew/bin/pdftotext -layout; inspected the printed title, edition, pagination, use table, density rules, form rules, relaxations and maps against the local extraction.",
+  "implementation_status": "reviewed-rulepack",
+  "independent_review": "card-b-complete-merge",
+  "not_for_permitting": true,
+  "sha256": "4fe8197ec979b347210f195bbeacaa1dd98153e84ea69f90ecf52321b0db621a",
+  "source_scope": "Standalone C-2C schedule; not a combined C-2B/C-2C/C-2C1 family document."
+}

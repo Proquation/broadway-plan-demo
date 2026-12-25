@@ -1,0 +1,34 @@
+{
+  "cones": {
+    "count": 24
+  },
+  "granville-strip": {
+    "label": "884 GRANVILLE ST",
+    "area_m2": 278.0,
+    "cones": [
+      "3.2.1",
+      "3.2.2",
+      "9.1"
+    ],
+    "ground_geodetic": 27.48,
+    "raw_ring_vertices": 4
+  },
+  "downtown-south": {
+    "label": "1188 RICHARDS ST",
+    "area_m2": 2504.8,
+    "cones": [
+      "3.2.1"
+    ],
+    "ground_geodetic": 17.93,
+    "raw_ring_vertices": 20
+  },
+  "cbd-core": {
+    "label": "543 SEYMOUR ST",
+    "area_m2": 277.1,
+    "cones": [
+      "3.2.3"
+    ],
+    "ground_geodetic": 26.48,
+    "raw_ring_vertices": 4
+  }
+}

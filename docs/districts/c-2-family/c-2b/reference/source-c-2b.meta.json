@@ -1,0 +1,19 @@
+{
+  "district": "C-2B",
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2b.pdf",
+  "authority": "City of Vancouver",
+  "document": "C-2B District Schedule",
+  "edition": "May 2026",
+  "pages": 17,
+  "last_verified": "2026-08-03",
+  "verification_method": "Source text transcribed from the official C-2B District Schedule PDF (May 2026) provided in-conversation as an uploaded document; the live URL returns HTTP 403 to automated fetch (same anti-automation defence recorded for C-2A/C-2C). Printed title, edition, pagination, use table, density rules, form rules, general regulations and relaxations verified against the uploaded PDF pages.",
+  "implementation_status": "prototype-rulepack-built-tests-green",
+  "independent_review": "not-started-card-a-working-table-and-card-b-pending; section 3.1.2.9+/2.2 clause labels pending reconciliation from C-2C1 machinery provenance",
+  "not_for_permitting": true,
+  "source_text": "source-c-2b.txt",
+  "source_text_sha256": "9b13d482953a07f4ac1b13528f65d9c1196cc4b0b13b2a6529667b6402b1291d",
+  "source_pdf_sha256": null,
+  "source_pdf_sha256_status": "PDF bytes not saved in-repo; hash pending. Save the official PDF to reference/source-c-2b.pdf and run scripts/fetch_sources.py to byte-verify once the live edition is reachable.",
+  "source_scope": "Standalone C-2B schedule; not a combined C-2B/C-2C/C-2C1 family document. Rule values are derived from the C-2B text only and must not be inferred by copying C-2, C-2A or C-2C rules.",
+  "provenance": "Uploaded PDF, this conversation, 2026-08-03. C-2B remains a live May 2026 schedule; the majority of its former parcels were rezoned to C-2A."
+}

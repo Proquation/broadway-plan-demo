@@ -1,0 +1,371 @@
+{
+  "district": "C-2A",
+  "card": "A · Bylaw Compiler working table",
+  "source": {
+    "document": "C-2A District Schedule",
+    "edition": "May 2026",
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2a.pdf",
+    "sha256": "430d1700a06cb7da6e2069cdb7f5ed9c082b704d887b05d1f9eca7a561e76f81",
+    "sha256_verified": false
+  },
+  "kind_vocabulary": "measured | declared | interpretive | discretionary | delegated | contextual | uncompiled (2026-07-14 alignment, docs/district-lab/02_schemas.md)",
+  "author_note": "Compiled from source-c-2a.txt ONLY. No C-2 / C-2C rule values were copied. Independent Card B review has NOT run; author cannot sign. Every load-bearing number carries a printed-page locator (see model/clauses.json).",
+  "routing": {
+    "clause": "1.2",
+    "summary": "Single form/density block. All uses in section 2.1 -> section 3.1 ('All Uses'). Exception: Community Care or Assisted Living Facility - Class A is 'Regulated by the R1-1 district' (delegated). Density varies WITHIN section 3.1 by tenure/use (3.1.1), not across two form regimes.",
+    "decision": "Model as ONE regime ('all') with a single form block (height/yards/ground-floor) and per-pathway fsrCap keyed on tenure/use; the corner bonus is a conditional FSR tier. This differs from C-2's two-regime (rrtb/oth) split and must not be copied from it.",
+    "verbatim": "All uses in section 2.1 of this schedule -> 3.1 | Community Care or Assisted Living Facility - Class A -> Regulated by the R1-1 district"
+  },
+  "rows": [
+    {
+      "clause": "1.1",
+      "kind": "uncompiled",
+      "applies_to": ["all"],
+      "compiled": "no",
+      "numbers_units": [],
+      "verbatim_snippet": "The intent of this schedule is to provide for a wide range of commercial uses serving both local and citywide needs in commercial and mixed-use residential buildings ... encourages mixed-use residential buildings that contain secure rental housing by including provisions for residential rental tenure buildings.",
+      "cross_refs": [],
+      "note": "Intent statement; informs discretionary approvals but has no measurable predicate."
+    },
+    {
+      "clause": "1.2",
+      "kind": "delegated",
+      "applies_to": ["all §2.1 uses", "community care or assisted living facility - class A"],
+      "compiled": "routed",
+      "numbers_units": [],
+      "verbatim_snippet": "All uses in section 2.1 of this schedule -> 3.1. Community Care or Assisted Living Facility - Class A -> Regulated by the R1-1 district.",
+      "cross_refs": ["3.1", "2.2.6", "R1-1 district"],
+      "note": "Routing source of truth. CC/AL-A delegated to R1-1 (same pattern as R1-1's Section 11 handling)."
+    },
+    {
+      "clause": "2.1",
+      "kind": "declared",
+      "applies_to": ["all uses"],
+      "compiled": "yes",
+      "numbers_units": ["May 19, 2026"],
+      "verbatim_snippet": "The uses identified in the table below as outright approval uses are permitted in this district and will be issued a permit. ... conditional approval uses may be approved ... by the Director of Planning or Development Permit Board ...",
+      "cross_refs": ["2.2", "Section 2", "Section 10", "Section 11"],
+      "note": "Pathway taxonomy (~90 uses across ~12 categories). All dwelling uses are CONDITIONAL and mostly grandfathered 'existing as of May 19, 2026' (duplex, MCD, multiple dwelling, SDH, seniors, artist-studio residential). New residential entry points: Mixed-Use Residential Building (conditional) and Principal Dwelling Unit with Lock-Off Unit (2.2.5). Only outright dwelling-adjacent use: none. Hotel is conditional (service use)."
+    },
+    {
+      "clause": "2.2.1",
+      "kind": "declared",
+      "applies_to": ["all commercial uses in 2.1"],
+      "compiled": "yes",
+      "numbers_units": [],
+      "verbatim_snippet": "All commercial uses listed in section 2.1 of this schedule must be carried on wholly within a completely enclosed building, other than the following: (a) arts and culture event; ... (r) vehicle dealer, except that the Director of Planning may vary this regulation to permit the outdoor display of retail goods ...",
+      "cross_refs": [],
+      "note": "Enclosed-building rule with 18 named exceptions (a)-(r) + DoP display variance (discretionary sub-rule). Operational, not a geometry check."
+    },
+    {
+      "clause": "2.2.2",
+      "kind": "declared",
+      "applies_to": ["mixed-use residential building"],
+      "compiled": "yes",
+      "numbers_units": [],
+      "verbatim_snippet": "Any of the non-dwelling uses listed in section 2.1 of this schedule are permitted in a mixed-use residential building, except hotel.",
+      "cross_refs": ["2.1"],
+      "note": "Use-composition rule: hotel cannot combine into a MURB. Interacts with the 3.1.1.2(a) hotel FSR tier (hotel is its own density case, not a MURB)."
+    },
+    {
+      "clause": "2.2.3",
+      "kind": "measured",
+      "applies_to": ["mixed-use residential building"],
+      "compiled": "yes",
+      "numbers_units": ["10.7 m"],
+      "verbatim_snippet": "No portion of the first storey of a mixed-use residential building, to a depth of 10.7 m from the front wall of the building and extending across its full width, may be used for residential purposes except for entrances to the residential portion.",
+      "cross_refs": ["3.1.1.1"],
+      "note": "Ground-floor plate form check: commercial/non-residential first-storey band 10.7 m deep, full width. Relaxable under 5.1 for 100% social housing."
+    },
+    {
+      "clause": "2.2.4",
+      "kind": "delegated",
+      "applies_to": ["site with 3 or more dwelling units involving rental demolition/change"],
+      "compiled": "advisory",
+      "numbers_units": ["3 dwelling units", "3 years"],
+      "verbatim_snippet": "Development on any site consisting of 3 or more dwelling units that: (a) requires the demolition, or change of use or occupancy of a rental housing unit ...; or (b) would have required such ... during the 3 years preceding the date of application ... is subject to the Rental Housing Stock Official Development Plan.",
+      "cross_refs": ["Rental Housing Stock Official Development Plan"],
+      "note": "Delegated to external ODP. The 3-unit trigger is measured; the 3-year look-back (b) is a declared application-level fact. ODP consequences not compiled."
+    },
+    {
+      "clause": "2.2.5",
+      "kind": "declared",
+      "applies_to": ["principal dwelling unit with lock-off unit"],
+      "compiled": "yes",
+      "numbers_units": [],
+      "verbatim_snippet": "Principal dwelling unit with lock-off unit is permitted only in a multiple dwelling or mixed-use residential building.",
+      "cross_refs": ["2.1"],
+      "note": "Gate on the lock-off pathway."
+    },
+    {
+      "clause": "2.2.6",
+      "kind": "delegated",
+      "applies_to": ["community care or assisted living facility - class A"],
+      "compiled": "routed",
+      "numbers_units": [],
+      "verbatim_snippet": "Community care or assisted living facility - class A must comply with the regulations that apply to this use in the R1-1 district.",
+      "cross_refs": ["1.2", "R1-1 district"],
+      "note": "Delegated form/density to R1-1. Route with reference; do not recompile R1-1 values here."
+    },
+    {
+      "clause": "2.2.7",
+      "kind": "discretionary",
+      "applies_to": ["farmers' market"],
+      "compiled": "advisory",
+      "numbers_units": [],
+      "verbatim_snippet": "Farmers' market may be permitted if the Director of Planning considers the impact of the use with respect to nearby sites, parking, traffic, noise, pedestrian amenity and size of facility.",
+      "cross_refs": [],
+      "note": "Discretionary approval factors; advisory register only."
+    },
+    {
+      "clause": "2.2.8",
+      "kind": "measured",
+      "applies_to": ["accessory buildings"],
+      "compiled": "yes",
+      "numbers_units": ["4.6 m", "3.1 m", "0.6 m"],
+      "verbatim_snippet": "Accessory buildings ... permitted as an outright approval use if: (a) no accessory building exceeds 4.6 m in building height; and (b) all accessory buildings are located: (i) at least 3.1 m from the ultimate centre line of any rear or flanking lane, and (ii) at least 0.6 m from the ultimate rear property line.",
+      "cross_refs": ["2.1"],
+      "note": "Identical numeric pattern to R1-1 accessory buildings (2.2.13) but independently transcribed from the C-2A text."
+    },
+    {
+      "clause": "2.2.9",
+      "kind": "measured",
+      "applies_to": ["accessory uses ancillary to an outright use"],
+      "compiled": "yes",
+      "numbers_units": ["33.3%"],
+      "verbatim_snippet": "Accessory uses ... are permitted provided that the total floor area of all accessory uses does not exceed 33.3% of the gross floor area of the principal use, unless permitted as an outright approval use ... or the accessory use is a home-based business.",
+      "cross_refs": ["2.1"],
+      "note": "GFA-share cap on accessory uses."
+    },
+    {
+      "clause": "2.2.10",
+      "kind": "measured",
+      "applies_to": ["accessory uses ancillary to a conditional use"],
+      "compiled": "yes",
+      "numbers_units": ["33.3%"],
+      "verbatim_snippet": "Accessory uses customarily ancillary to any conditional approval use ... must comply with the provisions in section 2.2.9 above.",
+      "cross_refs": ["2.2.9"],
+      "note": "Cross-reference to 2.2.9's 33.3% cap."
+    },
+    {
+      "clause": "2.2.11",
+      "kind": "discretionary",
+      "applies_to": ["unlisted uses"],
+      "compiled": "advisory",
+      "numbers_units": [],
+      "verbatim_snippet": "Any other use that is not specifically listed and defined as a use in Section 2 of this by-law may be permitted if the Director of Planning considers the use to be comparable in nature to the uses listed in this schedule ...",
+      "cross_refs": ["Section 2"],
+      "note": "Comparability discretion; advisory register."
+    },
+    {
+      "clause": "3.1",
+      "kind": "delegated",
+      "applies_to": ["all uses except uses regulated by other district schedules"],
+      "compiled": "routed",
+      "numbers_units": [],
+      "verbatim_snippet": "All uses, except uses that are regulated by other district schedules, are subject to the following regulations.",
+      "cross_refs": ["1.2", "2.2.6"],
+      "note": "Scoping sentence; the CC/AL-A carve-out (regulated by R1-1) is the only 'other district schedule' exception."
+    },
+    {
+      "clause": "3.1.1.1(a)",
+      "kind": "measured",
+      "applies_to": ["mixed-use residential building · 100% secured residential rental tenure"],
+      "compiled": "yes",
+      "numbers_units": ["FSR 3.50", "FSR 0.35", "35%", "2 bedrooms"],
+      "verbatim_snippet": "For mixed-use residential building, if the form of tenure ... (a) is secured as 100% residential rental tenure, the maximum floor space ratio is 3.50 provided that: (i) the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35, and (ii) at least 35% of the total dwelling units have 2 or more bedrooms;",
+      "cross_refs": ["2.2.3", "3.1.1.3", "5.1"],
+      "note": "Highest base FSR. Two provisos: (i) street-facing first-storey non-dwelling FSR >= 0.35 [measured; 'facing the street' is interpretive on corner/curved lots -> uncompiled measurement, declare]; (ii) >= 35% of units 2+ bed [declared, application-level]. 100% secured rental tenure is a declared fact. Proviso (i) and the tenure sub-condition are relaxable under 5.1."
+    },
+    {
+      "clause": "3.1.1.1(b)",
+      "kind": "measured",
+      "applies_to": ["mixed-use residential building · any tenure other than residential rental"],
+      "compiled": "yes",
+      "numbers_units": ["FSR 2.50", "FSR 0.35"],
+      "verbatim_snippet": "(b) includes any tenure other than residential rental tenure, the maximum floor space ratio is 2.50 provided that the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35.",
+      "cross_refs": ["3.1.1.3", "5.1"],
+      "note": "Standard-tenure MURB FSR. Relaxable under 5.1. No 2-bed proviso applies to (b)."
+    },
+    {
+      "clause": "3.1.1.2(a)",
+      "kind": "measured",
+      "applies_to": ["hotel; hotel in combination with any other non-dwelling use"],
+      "compiled": "yes",
+      "numbers_units": ["FSR 3.50"],
+      "verbatim_snippet": "For all other uses, the maximum floor space ratio is: (a) 3.50 for hotel or hotel in combination with any other non-dwelling use;",
+      "cross_refs": ["3.1.1.3", "2.2.2"],
+      "note": "Hotel density case (hotel cannot combine into a MURB per 2.2.2). Corner bonus 3.1.1.3 overrides 3.1.1.2(a)."
+    },
+    {
+      "clause": "3.1.1.2(b)",
+      "kind": "measured",
+      "applies_to": ["all other uses combined (non-MURB, non-hotel)"],
+      "compiled": "yes",
+      "numbers_units": ["FSR 2.50"],
+      "verbatim_snippet": "(b) 2.50 for all other uses combined.",
+      "cross_refs": [],
+      "note": "Default commercial FSR."
+    },
+    {
+      "clause": "3.1.1.3",
+      "kind": "measured",
+      "applies_to": ["corner site meeting both thresholds"],
+      "compiled": "yes",
+      "numbers_units": ["FSR 3.70", "45.7 m", "1,672 m²"],
+      "verbatim_snippet": "Despite sections 3.1.1.1(a) and 3.1.1.2(a) above, the maximum floor space ratio is 3.70 if the site is a corner site: (a) with a minimum site frontage of 45.7 m; and (b) has a minimum site area of 1,672 m2.",
+      "cross_refs": ["3.1.1.1(a)", "3.1.1.2(a)"],
+      "note": "Conditional FSR tier. Gate = is_corner AND frontage >= 45.7 AND area >= 1672. 'Despite ... (a)' means it REPLACES the 3.50 base for rental-MURB and hotel; Card B must confirm it does NOT lift the 2.50 cases (3.1.1.1(b) / 3.1.1.2(b) are not named)."
+    },
+    {
+      "clause": "3.1.2.1",
+      "kind": "measured",
+      "applies_to": ["all"],
+      "compiled": "yes",
+      "numbers_units": ["23.0 m"],
+      "verbatim_snippet": "Maximum building height 23.0 m",
+      "cross_refs": ["3.1.2.5", "3.1.2.6"],
+      "note": "Base height cap; measurement basis in 3.1.2.5; TOA override in 3.1.2.6."
+    },
+    {
+      "clause": "3.1.2.2",
+      "kind": "measured",
+      "applies_to": ["all"],
+      "compiled": "yes",
+      "numbers_units": ["2.5 m"],
+      "verbatim_snippet": "Minimum front yard depth 2.5 m",
+      "cross_refs": ["3.1.2.7"],
+      "note": "DoP may decrease (3.1.2.7, discretionary)."
+    },
+    {
+      "clause": "3.1.2.3",
+      "kind": "contextual",
+      "applies_to": ["all"],
+      "compiled": "yes",
+      "numbers_units": ["1.8 m"],
+      "verbatim_snippet": "Minimum side yard width for a site that: (a) adjoins a site located in any R district without the intervention of a lane 1.8 m; (b) does not adjoin a site located in an R district — not required.",
+      "cross_refs": [],
+      "context_fields": ["edge_adjacent_district", "lane_intervenes"],
+      "note": "Contextual side yard, same fact pattern as C-2C. Requires per-edge neighbour-district + lane-intervention context. Unknown context -> Data needed, NEVER default to 'not required'."
+    },
+    {
+      "clause": "3.1.2.4",
+      "kind": "measured",
+      "applies_to": ["all"],
+      "compiled": "yes",
+      "numbers_units": ["1.5 m"],
+      "verbatim_snippet": "Minimum rear yard depth 1.5 m",
+      "cross_refs": [],
+      "note": "Flat rear yard; no stepped/rear-massing mechanism (contrast C-2)."
+    },
+    {
+      "clause": "3.1.2.5",
+      "kind": "interpretive",
+      "applies_to": ["all"],
+      "compiled": "advisory",
+      "numbers_units": [],
+      "verbatim_snippet": "Building height in section 3.1.2.1 above is measured from a plane formed by lines extending horizontally back from the officially established building grades at the front property line.",
+      "cross_refs": ["3.1.2.1"],
+      "note": "Height measurement basis. v1 measures from flat grade (same simplification declared for R1-1); the officially-established-grade plane is uncompiled."
+    },
+    {
+      "clause": "3.1.2.6",
+      "kind": "contextual",
+      "applies_to": ["site in a transit-oriented area"],
+      "compiled": "yes",
+      "numbers_units": ["27.5 m"],
+      "verbatim_snippet": "Despite section 3.1.2.1 above, the maximum building height is 27.5 m if the site is in a transit-oriented area.",
+      "cross_refs": ["3.1.2.1"],
+      "context_fields": ["in_toa"],
+      "note": "TOA height bump. Map-layer predicate in_toa; unknown -> stricter 23.0 m with a declared note, never silently 27.5."
+    },
+    {
+      "clause": "3.1.2.7",
+      "kind": "discretionary",
+      "applies_to": ["all"],
+      "compiled": "advisory",
+      "numbers_units": [],
+      "verbatim_snippet": "The Director of Planning may decrease the minimum front yard depth if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "cross_refs": ["3.1.2.2"],
+      "note": "Relaxation of 3.1.2.2; advisory register (relaxRef)."
+    },
+    {
+      "clause": "4.1.1",
+      "kind": "measured",
+      "applies_to": ["all"],
+      "compiled": "yes",
+      "numbers_units": [],
+      "verbatim_snippet": "Computation of floor area must include: (a) all floors of all buildings, including accessory buildings measured to the extreme outer limits of the building; and (b) stairways, fire escapes, elevator shafts ...",
+      "cross_refs": ["4.1.2"],
+      "note": "Gross floor-area basis. v1 computes gross GFA; itemized inclusions beyond footprint x floors are not separately modelled."
+    },
+    {
+      "clause": "4.1.2",
+      "kind": "measured",
+      "applies_to": ["all"],
+      "compiled": "advisory",
+      "numbers_units": ["12%", "7.3 m", "3.7 m²", "10%"],
+      "verbatim_snippet": "Computation of floor area must exclude: (a) balconies and decks ... does not exceed 12% of the permitted floor area ... not enclosed for the life of the building; (b) patios and roof decks; (c) ... parking ... does not exceed 7.3 m in length, bicycle storage, heating and mechanical ...; (d) residential storage ... exceeds 3.7 m² per dwelling unit ...; (e) ... combined maximum of 10% ... hotel amenity, child day care, common amenity.",
+      "cross_refs": ["4.1.3"],
+      "note": "FSR exclusion menu. Measurable thresholds recorded (12% / 7.3 m / 3.7 m² / 10%); itemized exclusion accounting is UNCOMPILED in v1, exactly as R1-1 declared for 4.1.2(b)-(m). GFA computed gross."
+    },
+    {
+      "clause": "4.1.3",
+      "kind": "discretionary",
+      "applies_to": ["all"],
+      "compiled": "advisory",
+      "numbers_units": ["0.05 FSR"],
+      "verbatim_snippet": "The Director of Planning may exclude up to 0.05 of the permitted floor space ratio for exterior circulation located above the first storey.",
+      "cross_refs": [],
+      "note": "Discretionary FSR exclusion; advisory."
+    },
+    {
+      "clause": "4.2.1",
+      "kind": "declared",
+      "applies_to": ["all buildings with habitable rooms"],
+      "compiled": "advisory",
+      "numbers_units": [],
+      "verbatim_snippet": "Each habitable room must have at least 1 window on an exterior wall of a building.",
+      "cross_refs": ["4.2.2"],
+      "note": "Interior-layout rule; not checkable from massing. Declared."
+    },
+    {
+      "clause": "4.2.2",
+      "kind": "declared",
+      "applies_to": ["all"],
+      "compiled": "yes",
+      "numbers_units": [],
+      "verbatim_snippet": "For the purposes of section 4.2.1 above, habitable room means any room except a bathroom or kitchen.",
+      "cross_refs": ["4.2.1"],
+      "note": "Definition supporting 4.2.1."
+    },
+    {
+      "clause": "5.1",
+      "kind": "discretionary",
+      "applies_to": ["mixed-use residential building · 100% social housing residential floor area"],
+      "compiled": "advisory",
+      "numbers_units": ["100%"],
+      "verbatim_snippet": "The Director of Planning may relax the non-dwelling use regulations in sections 2.2.3, 3.1.1.1(a)(i) and 3.1.1.1(b) of this schedule if 100% of the residential floor area is developed as social housing ...",
+      "cross_refs": ["2.2.3", "3.1.1.1(a)(i)", "3.1.1.1(b)"],
+      "note": "Social-housing relaxation register. Attaches relaxRef to the 10.7 m ground-floor rule, the street-facing 0.35 non-dwelling proviso, and the 2.50 standard-tenure MURB cap. Verdicts never change; relaxAvailable lists them."
+    }
+  ],
+  "uncompiled": [
+    {"scope": "Section 2 / Section 10 / Section 11 (city-wide)", "governed_by": "Z&D By-law", "handling": "referenced by 2.1; general definitions, parking/loading, use-specific regs not compiled here"},
+    {"scope": "Community Care / Assisted Living Facility - Class A form & density", "governed_by": "R1-1 district (2.2.6, 1.2)", "handling": "delegated; routed with reference, not recompiled"},
+    {"scope": "Rental Housing Stock ODP consequences", "governed_by": "2.2.4", "handling": "trigger detected (>=3 units + rental demo/3-yr look-back); ODP outcome not modelled"},
+    {"scope": "Street-facing first-storey non-dwelling FSR >= 0.35 measurement", "governed_by": "3.1.1.1(a)(i)/(b)", "handling": "'facing the street' undefined on corner/curved frontage; JIT ambiguity surface; declared, not auto-measured in v1"},
+    {"scope": "2+ bedroom >= 35% unit-mix proviso", "governed_by": "3.1.1.1(a)(ii)", "handling": "declared application-level fact; not derivable from massing"},
+    {"scope": "100% secured rental / social-housing tenure securement", "governed_by": "3.1.1.1, 5.1", "handling": "declared attribute; tenure is an input, not measured"},
+    {"scope": "Height hypothetical-grade plane", "governed_by": "3.1.2.5", "handling": "measured from flat grade in v1 (same simplification as R1-1)"},
+    {"scope": "FSR exclusion menu itemization", "governed_by": "4.1.2(a)-(e)", "handling": "gross GFA computed; exclusions not itemized (thresholds recorded)"},
+    {"scope": "Design guidelines / Parking By-law / enclosed-building operational detail", "governed_by": "external", "handling": "flagged, not checked"}
+  ],
+  "card_b_risk_register": [
+    "Tenure conditions flattened: the four FSR cases (rental-MURB 3.50 / other-tenure MURB 2.50 / hotel 3.50 / other 2.50) must stay distinct per pathway.",
+    "Corner bonus mis-scoped: 3.70 overrides only 3.1.1.1(a) and 3.1.1.2(a); must NOT lift the 2.50 (b) cases.",
+    "Contextual side yard silently parcel-only: 3.1.2.3 must read edge_adjacent_district + lane_intervenes and degrade to Data needed, not 'not required'.",
+    "TOA bump missed or auto-applied: 27.5 m only when in_toa is TRUE; unknown must fall back to 23.0 m.",
+    "Ground-floor 10.7 m band (2.2.3) applied to non-MURB buildings (it is MURB-only)."
+  ]
+}

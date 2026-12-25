@@ -1,0 +1,90 @@
+{
+  "generated_by": "research/analyses/broadway-extension/scripts/fetch_layers.py",
+  "as_of": "2026-10-24",
+  "layers": [
+    {
+      "id": "parcels",
+      "name": "Property parcel polygons",
+      "category": "base",
+      "engine_status": "compiled",
+      "path": "data\\broadway\\layers\\parcels.geojson"
+    },
+    {
+      "id": "addresses",
+      "name": "Property addresses",
+      "category": "base",
+      "engine_status": "compiled",
+      "path": "data\\broadway\\layers\\addresses.geojson"
+    },
+    {
+      "id": "zoning",
+      "name": "Zoning districts and labels",
+      "category": "zoning",
+      "engine_status": "compiled-partial",
+      "path": "data\\broadway\\layers\\zoning.geojson"
+    },
+    {
+      "id": "building-footprints",
+      "name": "Building footprints 2015",
+      "category": "base",
+      "engine_status": "display",
+      "path": "data\\broadway\\layers\\building-footprints.geojson"
+    },
+    {
+      "id": "rapid-transit-stations",
+      "name": "Rapid transit stations",
+      "category": "transit",
+      "engine_status": "compiled",
+      "path": "data\\broadway\\layers\\rapid-transit-stations.geojson"
+    },
+    {
+      "id": "public-streets",
+      "name": "Public streets (centrelines by hundred-block)",
+      "category": "transit",
+      "engine_status": "compiled",
+      "path": "data\\broadway\\layers\\public-streets.geojson"
+    },
+    {
+      "id": "rapid-transit-lines",
+      "name": "Rapid transit lines",
+      "category": "transit",
+      "engine_status": "display",
+      "path": "data\\broadway\\layers\\rapid-transit-lines.geojson"
+    },
+    {
+      "id": "view-cones",
+      "name": "Protected public views (view cones)",
+      "category": "sightlines",
+      "engine_status": "screen-2d",
+      "path": "data\\broadway\\layers\\view-cones.geojson"
+    },
+    {
+      "id": "designated-floodplain",
+      "name": "Designated floodplain",
+      "category": "environmental",
+      "engine_status": "screen",
+      "path": "data\\broadway\\layers\\designated-floodplain.geojson"
+    },
+    {
+      "id": "heritage-sites",
+      "name": "Heritage sites (Vancouver Heritage Register)",
+      "category": "heritage",
+      "engine_status": "screen",
+      "path": "data\\broadway\\layers\\heritage-sites.geojson"
+    },
+    {
+      "id": "street-trees",
+      "name": "Street trees",
+      "category": "environmental",
+      "engine_status": "display",
+      "path": null
+    },
+    {
+      "id": "parks",
+      "name": "Parks (polygon)",
+      "category": "environmental",
+      "engine_status": "display",
+      "path": "data\\broadway\\layers\\parks.geojson"
+    }
+  ]
+}

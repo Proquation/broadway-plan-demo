@@ -1,0 +1,1475 @@
+{
+  "district": "C-2",
+  "edition": "May 2026",
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+  "aligned_kind_vocabulary": [
+    "measured",
+    "declared",
+    "interpretive",
+    "discretionary",
+    "delegated",
+    "contextual",
+    "uncompiled"
+  ],
+  "rows": [
+    {
+      "clause": "1.2",
+      "applies_to": [
+        "mixed-use residential building satisfying every section 3.1 definition condition"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Routes a qualifying residential rental tenure building to section 3.1.",
+      "verbatim_snippet": "Mixed-Use Residential Building that is a residential rental tenure",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 1,
+        "snippet": "Mixed-Use Residential Building that is a residential rental tenure",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "1.2/3.2",
+      "applies_to": [
+        "every section 2.1 use not regulated by section 3.1"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Routes every other listed use to section 3.2 even where its geometry typology is not modeled.",
+      "verbatim_snippet": "Other uses in section 2.1 of this schedule 3.2",
+      "numbers_units": [],
+      "cross_refs": [
+        "2.1",
+        "3.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 1,
+        "snippet": "Other uses in section 2.1 of this schedule 3.2",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.1",
+      "applies_to": [
+        "commercial uses listed in section 2.1"
+      ],
+      "kind": "uncompiled",
+      "compiled": "no",
+      "mechanism": "Use-operation and exception facts are not represented by the massing model.",
+      "verbatim_snippet": "All commercial uses listed in section 2.1 of this schedule must be carried on wholly within a completely enclosed building, other than the following:",
+      "numbers_units": [],
+      "cross_refs": [
+        "2.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 5,
+        "snippet": "All commercial uses listed in section 2.1 of this schedule must be carried on wholly within a completely enclosed building, other than the following:",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.2",
+      "applies_to": [
+        "mixed-use residential building"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Preserves non-dwelling rather than commercial terminology for eligible first-storey uses.",
+      "verbatim_snippet": "Any of the non-dwelling uses listed in section 2.1 of this schedule are permitted in a mixed-use residential building.",
+      "numbers_units": [],
+      "cross_refs": [
+        "2.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 6,
+        "snippet": "Any of the non-dwelling uses listed in section 2.1 of this schedule are permitted in a mixed-use residential building.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.3",
+      "applies_to": [
+        "mixed-use residential building"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks the non-residential first-storey zone separately from the density prerequisite.",
+      "verbatim_snippet": "No portion of the first storey of a mixed-use residential building, to a depth of 10.7 m from the front wall of the building and extending across its full width, may be used for residential purposes except for entrances to the residential portion.",
+      "numbers_units": [
+        "10.7 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 6,
+        "snippet": "No portion of the first storey of a mixed-use residential building, to a depth of 10.7 m from the front wall of the building and extending across its full width, may be used for residential purposes except for entrances to the residential portion.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.4",
+      "applies_to": [
+        "development on a site with 3 or more dwelling units meeting 2.2.4(a) or (b)"
+      ],
+      "kind": "delegated",
+      "compiled": "no",
+      "mechanism": "Routes demolition/change-of-use review to the Rental Housing Stock Official Development Plan.",
+      "verbatim_snippet": "is subject to the Rental Housing Stock Official Development Plan.",
+      "numbers_units": [
+        "3 dwelling units",
+        "3 years",
+        "1 rental housing unit"
+      ],
+      "cross_refs": [
+        "Rental Housing Stock Official Development Plan"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 6,
+        "snippet": "is subject to the Rental Housing Stock Official Development Plan.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.5(a)",
+      "applies_to": [
+        "multiple conversion dwelling in a pre-June 18, 1956 building"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director considerations remain advisory.",
+      "verbatim_snippet": "the quality and liveability of the resulting units,",
+      "numbers_units": [
+        "June 18, 1956"
+      ],
+      "cross_refs": [
+        "2.2.5(b)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "the quality and liveability of the resulting units,",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.5(b)",
+      "applies_to": [
+        "multiple conversion dwelling in a pre-June 18, 1956 building"
+      ],
+      "kind": "declared",
+      "compiled": "no",
+      "mechanism": "Proposal-level no-addition declaration is not represented in the form model.",
+      "verbatim_snippet": "there are no additions to the building.",
+      "numbers_units": [
+        "June 18, 1956"
+      ],
+      "cross_refs": [
+        "2.2.5(a)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "there are no additions to the building.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.6",
+      "applies_to": [
+        "multiple dwelling"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director suitability is advisory, not a measured verdict.",
+      "verbatim_snippet": "Multiple dwelling may be permitted if the Director of Planning considers the site suitable for dwelling use.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "Multiple dwelling may be permitted if the Director of Planning considers the site suitable for dwelling use.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.7",
+      "applies_to": [
+        "principal dwelling unit with lock-off unit"
+      ],
+      "kind": "declared",
+      "compiled": "no",
+      "mechanism": "Parent-building use is a proposal declaration not represented in the form model.",
+      "verbatim_snippet": "Principal dwelling unit with lock-off unit is permitted only in a multiple dwelling or mixed-use residential building.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "Principal dwelling unit with lock-off unit is permitted only in a multiple dwelling or mixed-use residential building.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.8",
+      "applies_to": [
+        "farmers' market"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director compatibility considerations remain advisory.",
+      "verbatim_snippet": "Farmers’ market may be permitted if the Director of Planning considers the appropriateness of the use with respect to compatibility with nearby sites, parking, traffic, noise, hours of operation, size of facility and pedestrian amenity.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "Farmers’ market may be permitted if the Director of Planning considers the appropriateness of the use with respect to compatibility with nearby sites, parking, traffic, noise, hours of operation, size of facility and pedestrian amenity.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.9(a)-(c)",
+      "applies_to": [
+        "accessory buildings ancillary to a listed use"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Accessory-building geometry and lane-centre inputs are not modeled.",
+      "verbatim_snippet": "Accessory buildings customarily ancillary to any use listed in section 2.1 of this schedule are permitted as an outright approval use if:",
+      "numbers_units": [
+        "3.7 m",
+        "4.6 m",
+        "3.1 m",
+        "15%"
+      ],
+      "cross_refs": [
+        "2.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "Accessory buildings customarily ancillary to any use listed in section 2.1 of this schedule are permitted as an outright approval use if:",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.9 exception",
+      "applies_to": [
+        "accessory buildings seeking variation"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director variation is advisory and capped, never a hard pass.",
+      "verbatim_snippet": "except that the Director of Planning may vary the maximum height, the location regulations, and the floor area regulations to a maximum total floor area not exceeding 33.3% of the gross floor area of the principal use.",
+      "numbers_units": [
+        "33.3%"
+      ],
+      "cross_refs": [
+        "2.2.9(a)-(c)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "except that the Director of Planning may vary the maximum height, the location regulations, and the floor area regulations to a maximum total floor area not exceeding 33.3% of the gross floor area of the principal use.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.10",
+      "applies_to": [
+        "accessory use ancillary to an outright approval use"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Accessory-use floor-area classification is not modeled.",
+      "verbatim_snippet": "are permitted provided that the total floor area of all accessory uses does not exceed 25% of the gross floor area of the principal use,",
+      "numbers_units": [
+        "25%"
+      ],
+      "cross_refs": [
+        "2.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 7,
+        "snippet": "are permitted provided that the total floor area of all accessory uses does not exceed 25% of the gross floor area of the principal use,",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.10 exception",
+      "applies_to": [
+        "accessory use seeking variation"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director variation is advisory and capped, never a hard pass.",
+      "verbatim_snippet": "except that the Director of Planning may vary the floor area regulations to a total floor area not exceeding 33.3% of the gross floor area of the principal use.",
+      "numbers_units": [
+        "33.3%"
+      ],
+      "cross_refs": [
+        "2.2.10"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 8,
+        "snippet": "except that the Director of Planning may vary the floor area regulations to a total floor area not exceeding 33.3% of the gross floor area of the principal use.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.11",
+      "applies_to": [
+        "accessory use ancillary to a conditional approval use"
+      ],
+      "kind": "declared",
+      "compiled": "no",
+      "mechanism": "Declares the cross-reference; accessory-use floor areas are not modeled.",
+      "verbatim_snippet": "Accessory uses customarily ancillary to any conditional approval use listed in section 2.1 of this schedule must comply with the provisions in section 2.2.10 above.",
+      "numbers_units": [],
+      "cross_refs": [
+        "2.1",
+        "2.2.10"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 8,
+        "snippet": "Accessory uses customarily ancillary to any conditional approval use listed in section 2.1 of this schedule must comply with the provisions in section 2.2.10 above.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "2.2.12",
+      "applies_to": [
+        "unlisted and defined use in Section 2 of the by-law"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Comparability is a Director judgment.",
+      "verbatim_snippet": "Any other use that is not specifically listed and defined as a use in Section 2 of this by-law may be permitted if the Director of Planning considers the use to be comparable in nature to the uses listed in this schedule, having regard to the intent of this schedule.",
+      "numbers_units": [],
+      "cross_refs": [
+        "By-law Section 2"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 8,
+        "snippet": "Any other use that is not specifically listed and defined as a use in Section 2 of this by-law may be permitted if the Director of Planning considers the use to be comparable in nature to the uses listed in this schedule, having regard to the intent of this schedule.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1(a)",
+      "applies_to": [
+        "mixed-use residential building seeking the section 3.1 route"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Official Map 1 fact; unknown produces Data needed.",
+      "verbatim_snippet": "that is located outside of sub-area A, which is illustrated in Map 1: Sub-Area A at the end of this schedule;",
+      "numbers_units": [],
+      "cross_refs": [
+        "Map 1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "that is located outside of sub-area A, which is illustrated in Map 1: Sub-Area A at the end of this schedule;",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1(b)",
+      "applies_to": [
+        "mixed-use residential building seeking the section 3.1 route"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Declared proposal use and unit count participate in routing; no generated unit estimate is used.",
+      "verbatim_snippet": "that is a mixed-use residential building and contains at least 3 dwelling units;",
+      "numbers_units": [
+        "3 dwelling units"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "that is a mixed-use residential building and contains at least 3 dwelling units;",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1(c)",
+      "applies_to": [
+        "mixed-use residential building seeking the section 3.1 route"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Both non-stratification and secured-rental declarations participate in routing.",
+      "verbatim_snippet": "where all of the dwelling units are non-stratified and secured as residential rental tenure;",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "where all of the dwelling units are non-stratified and secured as residential rental tenure;",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1(d)",
+      "applies_to": [
+        "mixed-use residential building seeking the section 3.1 route"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Declared bedroom mix participates in routing.",
+      "verbatim_snippet": "where at least 35% of the total dwelling units have 2 or more bedrooms; and",
+      "numbers_units": [
+        "35%",
+        "2 or more bedrooms"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "where at least 35% of the total dwelling units have 2 or more bedrooms; and",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1(e)",
+      "applies_to": [
+        "mixed-use residential building seeking the section 3.1 route"
+      ],
+      "kind": "declared",
+      "compiled": "yes",
+      "mechanism": "Declared use of the third storey and above participates in routing.",
+      "verbatim_snippet": "where the third storey and above, measured from the front property line, is limited to dwelling use only.",
+      "numbers_units": [
+        "third storey"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "where the third storey and above, measured from the front property line, is limited to dwelling use only.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.1.1",
+      "applies_to": [
+        "section 3.1 residential rental tenure building"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks combined FSR and the first-storey street-facing non-dwelling prerequisite.",
+      "verbatim_snippet": "The maximum floor space ratio is 3.50 for all uses combined, provided that the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35.",
+      "numbers_units": [
+        "3.50 FSR",
+        "0.35 FSR"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "The maximum floor space ratio is 3.50 for all uses combined, provided that the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.1.2",
+      "applies_to": [
+        "section 3.1 residential rental tenure building on a qualifying corner site"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Applies only when all corner qualifiers and the shared non-dwelling prerequisite pass.",
+      "verbatim_snippet": "the length of the front property line facing the street is at least 45.7 m;",
+      "numbers_units": [
+        "3.70 FSR",
+        "0.35 FSR",
+        "45.7 m",
+        "1,672 m²"
+      ],
+      "cross_refs": [
+        "3.1.1.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "the length of the front property line facing the street is at least 45.7 m;",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.1.3",
+      "applies_to": [
+        "section 3.1 exterior circulation above the first storey"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director increase is recorded only in the advisory register.",
+      "verbatim_snippet": "the Director of Planning may increase the permitted floor space ratio by up to 0.05 for exterior circulation located above the first storey.",
+      "numbers_units": [
+        "0.05 FSR",
+        "first storey"
+      ],
+      "cross_refs": [
+        "3.1.1.1",
+        "3.1.1.2"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 9,
+        "snippet": "the Director of Planning may increase the permitted floor space ratio by up to 0.05 for exterior circulation located above the first storey.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.1(a)",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Chooses height branch from first-storey street-facing non-dwelling floor-to-floor height.",
+      "verbatim_snippet": "5.2 m or greater 22.0 m and 6 storeys",
+      "numbers_units": [
+        "5.2 m",
+        "22.0 m",
+        "19.8 m",
+        "6 storeys"
+      ],
+      "cross_refs": [
+        "3.1.2.5"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 10,
+        "snippet": "5.2 m or greater 22.0 m and 6 storeys",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.1(b)",
+      "applies_to": [
+        "section 3.1 building portion near the ultimate rear property line"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks the rear height band unless the uncompiled 3.1.2.6 exception is known to apply.",
+      "verbatim_snippet": "for portions of a building located within 4.6 m of the ultimate 6.1 m rear property line",
+      "numbers_units": [
+        "4.6 m",
+        "6.1 m"
+      ],
+      "cross_refs": [
+        "3.1.2.6"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 10,
+        "snippet": "for portions of a building located within 4.6 m of the ultimate 6.1 m rear property line",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.2",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks front-yard depth.",
+      "verbatim_snippet": "Minimum front yard depth 2.5 m",
+      "numbers_units": [
+        "2.5 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 10,
+        "snippet": "Minimum front yard depth 2.5 m",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.3",
+      "applies_to": [
+        "section 3.1 side edge"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Per-edge R-district and lane predicates choose the lower/upper side setbacks; unknown produces Data needed.",
+      "verbatim_snippet": "adjoins a site located in any R district, without the intervention of a lane, for portions of a building below the",
+      "numbers_units": [
+        "fourth storey",
+        "3.7 m",
+        "10.7 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 10,
+        "snippet": "adjoins a site located in any R district, without the intervention of a lane, for portions of a building below the",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.4",
+      "applies_to": [
+        "section 3.1 rear building portions"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Branches at exactly 6.1 m: less-than uses 1.5 m; greater-than-or-equal uses 4.6 m.",
+      "verbatim_snippet": "containing non-dwelling uses only, and 6.1 m or more in 4.6 m height",
+      "numbers_units": [
+        "6.1 m",
+        "1.5 m",
+        "4.6 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 10,
+        "snippet": "containing non-dwelling uses only, and 6.1 m or more in 4.6 m height",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.5",
+      "applies_to": [
+        "section 3.1 height measurement"
+      ],
+      "kind": "interpretive",
+      "compiled": "no",
+      "mechanism": "Requires officially established building-grade lines; unknown produces Data needed.",
+      "verbatim_snippet": "is measured from a plane formed by lines extending horizontally back from the officially established building grades at the front property line.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1.2.1(a)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 11,
+        "snippet": "is measured from a plane formed by lines extending horizontally back from the officially established building grades at the front property line.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.6",
+      "applies_to": [
+        "section 3.1 building using the 3.1.2.14 rear decrease"
+      ],
+      "kind": "contextual",
+      "compiled": "no",
+      "mechanism": "Exception depends on resolution of the uncompiled contextual rear-decrease rule.",
+      "verbatim_snippet": "does not apply to portions of buildings where the rear yard has been decreased under section 3.1.2.14 below.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1.2.1(b)",
+        "3.1.2.14"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 11,
+        "snippet": "does not apply to portions of buildings where the rear yard has been decreased under section 3.1.2.14 below.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.7",
+      "applies_to": [
+        "section 3.1 building unless a street-width/orientation exemption applies"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Computes slope from the stored angle and evaluates explicit street context.",
+      "verbatim_snippet": "a plane formed by an angle of 135 degrees",
+      "numbers_units": [
+        "15.3 m",
+        "135 degrees",
+        "24.4 m",
+        "27.5 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 11,
+        "snippet": "a plane formed by an angle of 135 degrees",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.8",
+      "applies_to": [
+        "section 3.1 building seeking greater height"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director/Board decision remains advisory.",
+      "verbatim_snippet": "The Director of Planning or Development Permit Board may increase the maximum building height if the Director of Planning or Development Permit Board considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 11,
+        "snippet": "The Director of Planning or Development Permit Board may increase the maximum building height if the Director of Planning or Development Permit Board considers the intent of this schedule and all applicable Council policies and guidelines.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.9",
+      "applies_to": [
+        "section 3.1 building seeking less front yard"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director decision remains advisory.",
+      "verbatim_snippet": "The Director of Planning may decrease the",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "The Director of Planning may decrease the",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.10",
+      "applies_to": [
+        "section 3.1 side yard provided where none is required"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Attributes the provided-side-yard threshold to its own clause.",
+      "verbatim_snippet": "the minimum side yard width is 0.9 m.",
+      "numbers_units": [
+        "0.9 m"
+      ],
+      "cross_refs": [
+        "3.1.2.3(c)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "the minimum side yard width is 0.9 m.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.11",
+      "applies_to": [
+        "section 3.1 corner site exterior side"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Routes the exterior side to the front-yard requirement.",
+      "verbatim_snippet": "in the case of a corner site, the exterior side yard requirements are the same as the front yard requirements in section 3.1.2.2 above.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1.2.2",
+        "3.1.2.3",
+        "3.1.2.10"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "in the case of a corner site, the exterior side yard requirements are the same as the front yard requirements in section 3.1.2.2 above.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.12",
+      "applies_to": [
+        "section 3.1 R-adjacent side yard seeking a decrease"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director decision remains advisory.",
+      "verbatim_snippet": "The Director of Planning may decrease the side yard width or side setback in sections 3.1.2.3(a) and 3.1.2.3(b) above if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1.2.3(a)",
+        "3.1.2.3(b)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "The Director of Planning may decrease the side yard width or side setback in sections 3.1.2.3(a) and 3.1.2.3(b) above if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.13",
+      "applies_to": [
+        "section 3.1 non-dwelling rear portion under 3.1.2.4(a)"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Triggers only when rear adjoins an R-district side yard without an intervening lane; unknown produces Data needed.",
+      "verbatim_snippet": "if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the minimum rear yard depth and rear setback is 3.1 m.",
+      "numbers_units": [
+        "3.1 m"
+      ],
+      "cross_refs": [
+        "3.1.2.4(a)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the minimum rear yard depth and rear setback is 3.1 m.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.14(a)-(b)",
+      "applies_to": [
+        "section 3.1 corner site seeking the specified rear decrease"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Proposal and adjoining-site geometry are not modeled.",
+      "verbatim_snippet": "the rear yard depth and rear setback may be decreased to a minimum of 1.5 m if the portion of the building for which the rear yard is decreased:",
+      "numbers_units": [
+        "1.5 m",
+        "22.8 m",
+        "25.3 m"
+      ],
+      "cross_refs": [
+        "3.1.2.4(b)",
+        "3.1.2.4(c)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "the rear yard depth and rear setback may be decreased to a minimum of 1.5 m if the portion of the building for which the rear yard is decreased:",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.14 exception",
+      "applies_to": [
+        "section 3.1 corner site otherwise meeting 3.1.2.14(a)-(b)"
+      ],
+      "kind": "contextual",
+      "compiled": "no",
+      "mechanism": "Prohibits the decrease when rear/R-side-yard/no-lane context is true; unknown produces Data needed.",
+      "verbatim_snippet": "except that if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the minimum rear yard depth and rear setback may not be decreased.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1.2.14(a)",
+        "3.1.2.14(b)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "except that if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the minimum rear yard depth and rear setback may not be decreased.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.15",
+      "applies_to": [
+        "section 3.1 roof decks and balconies over dwelling portions"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Roof-deck/balcony geometry is not modeled.",
+      "verbatim_snippet": "roof decks and balconies may project into the setback.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.1.2.4(c)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "roof decks and balconies may project into the setback.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.1.2.16",
+      "applies_to": [
+        "section 3.1 building seeking another rear decrease"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director decision remains advisory.",
+      "verbatim_snippet": "The Director of Planning may decrease the minimum rear yard depth or rear setback if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 12,
+        "snippet": "The Director of Planning may decrease the minimum rear yard depth or rear setback if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.1.1",
+      "applies_to": [
+        "all section 3.2 uses"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Only the 0.75 base is a deterministic ceiling.",
+      "verbatim_snippet": "The maximum floor space ratio is 0.75, except that if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines, the Director of Planning may increase the permitted floor space ratio to a maximum of:",
+      "numbers_units": [
+        "0.75 FSR"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "The maximum floor space ratio is 0.75, except that if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines, the Director of Planning may increase the permitted floor space ratio to a maximum of:",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.1.1(a)",
+      "applies_to": [
+        "Multiple Dwelling in section 3.2"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director-considered ceiling is advisory and never a hard pass or generator target.",
+      "verbatim_snippet": "2.15 for multiple dwelling; and",
+      "numbers_units": [
+        "2.15 FSR"
+      ],
+      "cross_refs": [
+        "3.2.1.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "2.15 for multiple dwelling; and",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.1.1(b)",
+      "applies_to": [
+        "all section 3.2 uses combined when the non-dwelling first-storey condition is met"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director-considered ceiling is advisory and applies by clause condition, not form name.",
+      "verbatim_snippet": "2.50 for all uses combined, provided that the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35.",
+      "numbers_units": [
+        "2.50 FSR",
+        "0.35 FSR"
+      ],
+      "cross_refs": [
+        "3.2.1.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "2.50 for all uses combined, provided that the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.1.2",
+      "applies_to": [
+        "artist studio with an integral associated residential unit"
+      ],
+      "kind": "declared",
+      "compiled": "no",
+      "mechanism": "Use classification is declared; program-level areas are not modeled.",
+      "verbatim_snippet": "the artist studio is also considered a dwelling use.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.2.1.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "the artist studio is also considered a dwelling use.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.1(a)",
+      "applies_to": [
+        "section 3.2 building"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Chooses the height branch from first-storey street-facing non-dwelling floor-to-floor height.",
+      "verbatim_snippet": "5.2 m or greater 15.3 m",
+      "numbers_units": [
+        "5.2 m",
+        "15.3 m",
+        "13.8 m"
+      ],
+      "cross_refs": [
+        "3.2.2.5"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "5.2 m or greater 15.3 m",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.1(b)",
+      "applies_to": [
+        "section 3.2 building portion near the ultimate rear property line"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks the rear height band.",
+      "verbatim_snippet": "for portions of a building located within 6.1 m of the ultimate 6.1 m rear property line",
+      "numbers_units": [
+        "6.1 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "for portions of a building located within 6.1 m of the ultimate 6.1 m rear property line",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.2",
+      "applies_to": [
+        "section 3.2 building"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks front-yard depth.",
+      "verbatim_snippet": "Minimum front yard depth 2.5 m",
+      "numbers_units": [
+        "2.5 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "Minimum front yard depth 2.5 m",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.3",
+      "applies_to": [
+        "section 3.2 side edge"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Per-edge R-district and lane predicates choose lower/upper side setbacks; unknown produces Data needed.",
+      "verbatim_snippet": "adjoins a site located in an R district, without the intervention",
+      "numbers_units": [
+        "fourth storey",
+        "3.7 m",
+        "10.7 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 13,
+        "snippet": "adjoins a site located in an R district, without the intervention",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.4",
+      "applies_to": [
+        "section 3.2 rear building portions"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Checks use-specific rear yard/setback.",
+      "verbatim_snippet": "containing non-dwelling uses only 1.5 m",
+      "numbers_units": [
+        "1.5 m",
+        "6.1 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 14,
+        "snippet": "containing non-dwelling uses only 1.5 m",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.5",
+      "applies_to": [
+        "section 3.2 height measurement"
+      ],
+      "kind": "interpretive",
+      "compiled": "no",
+      "mechanism": "Requires officially established building-grade lines; unknown produces Data needed.",
+      "verbatim_snippet": "measured from a plane formed by lines",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.2.2.1(a)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 14,
+        "snippet": "measured from a plane formed by lines",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.6",
+      "applies_to": [
+        "section 3.2 building seeking greater height"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director/Board decision remains advisory.",
+      "verbatim_snippet": "The Director of Planning or Development",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 14,
+        "snippet": "The Director of Planning or Development",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.7",
+      "applies_to": [
+        "section 3.2 side yard provided where none is required"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Attributes the provided-side-yard threshold to its own clause.",
+      "verbatim_snippet": "the minimum side yard width is 0.9 m.",
+      "numbers_units": [
+        "0.9 m"
+      ],
+      "cross_refs": [
+        "3.2.2.3(c)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 14,
+        "snippet": "the minimum side yard width is 0.9 m.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.8",
+      "applies_to": [
+        "section 3.2 corner site exterior side"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Routes the exterior side to the front-yard requirement.",
+      "verbatim_snippet": "in the case of a corner site, the exterior side yard requirements are the same as the front yard requirements in section 3.2.2.2 above.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.2.2.2",
+        "3.2.2.3",
+        "3.2.2.7"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 14,
+        "snippet": "in the case of a corner site, the exterior side yard requirements are the same as the front yard requirements in section 3.2.2.2 above.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.9",
+      "applies_to": [
+        "section 3.2 R-adjacent side yard seeking a decrease"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director decision remains advisory.",
+      "verbatim_snippet": "Planning considers the intent of this schedule",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.2.2.3(a)",
+        "3.2.2.3(b)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 14,
+        "snippet": "Planning considers the intent of this schedule",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.10",
+      "applies_to": [
+        "section 3.2 non-dwelling rear portion without an intervening lane"
+      ],
+      "kind": "contextual",
+      "compiled": "yes",
+      "mechanism": "Uses rear-edge lane_intervenes; unknown produces Data needed.",
+      "verbatim_snippet": "intervention of a lane, the minimum depth of",
+      "numbers_units": [
+        "3.1 m"
+      ],
+      "cross_refs": [
+        "3.2.2.4(a)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 15,
+        "snippet": "intervention of a lane, the minimum depth of",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.11",
+      "applies_to": [
+        "section 3.2 roof decks and balconies over dwelling portions"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Roof-deck/balcony geometry is not modeled.",
+      "verbatim_snippet": "roof decks and balconies may project into the setback.",
+      "numbers_units": [],
+      "cross_refs": [
+        "3.2.2.5(b)"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 15,
+        "snippet": "roof decks and balconies may project into the setback.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.12",
+      "applies_to": [
+        "section 3.2 building seeking a rear decrease"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director decision remains advisory.",
+      "verbatim_snippet": "The Director of Planning may decrease the minimum rear yard depth or rear setback if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 15,
+        "snippet": "The Director of Planning may decrease the minimum rear yard depth or rear setback if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "3.2.2.13",
+      "applies_to": [
+        "section 3.2 maximum unit frontage or front-yard variation"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director decision remains advisory.",
+      "verbatim_snippet": "If the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines, the Director of Planning may vary:",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 15,
+        "snippet": "If the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines, the Director of Planning may vary:",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.1",
+      "applies_to": [
+        "all C-2 uses"
+      ],
+      "kind": "measured",
+      "compiled": "yes",
+      "mechanism": "Computes gross floor area to extreme outer limits before exclusions.",
+      "verbatim_snippet": "Computation of floor area must include all floors of all buildings, including accessory buildings, both above and below ground level, measured to the extreme outer limits of the building.",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "Computation of floor area must include all floors of all buildings, including accessory buildings, both above and below ground level, measured to the extreme outer limits of the building.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.2(a)",
+      "applies_to": [
+        "all C-2 uses with balconies, decks, or similar appurtenances"
+      ],
+      "kind": "discretionary",
+      "compiled": "no",
+      "mechanism": "Program classification and Director similarity judgments are not modeled.",
+      "verbatim_snippet": "provided that the total area of these exclusions does not exceed 8% of the permitted floor area;",
+      "numbers_units": [
+        "8%"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "provided that the total area of these exclusions does not exceed 8% of the permitted floor area;",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.2(b)",
+      "applies_to": [
+        "all C-2 uses with patios or roof decks"
+      ],
+      "kind": "discretionary",
+      "compiled": "no",
+      "mechanism": "Privacy/overlook judgment is not modeled.",
+      "verbatim_snippet": "patios and roof decks, if the Director of Planning considers the impact on privacy and overlook;",
+      "numbers_units": [],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "patios and roof decks, if the Director of Planning considers the impact on privacy and overlook;",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.2(c)",
+      "applies_to": [
+        "qualifying parking/loading and equipment floor areas"
+      ],
+      "kind": "declared",
+      "compiled": "no",
+      "mechanism": "Program and base-surface geometry are not modeled.",
+      "verbatim_snippet": "provided that the maximum exclusion for a parking space does not exceed 7.3 m in length",
+      "numbers_units": [
+        "7.3 m"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "provided that the maximum exclusion for a parking space does not exceed 7.3 m in length",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.2(d)",
+      "applies_to": [
+        "dwelling-use accessory amenity areas"
+      ],
+      "kind": "discretionary",
+      "compiled": "no",
+      "mechanism": "Amenity program and child-care need judgment are not modeled.",
+      "verbatim_snippet": "to a maximum floor area of 10% of the total permitted floor area",
+      "numbers_units": [
+        "10%"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "to a maximum floor area of 10% of the total permitted floor area",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.2(e)",
+      "applies_to": [
+        "residential storage area"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Per-unit storage program is not modeled.",
+      "verbatim_snippet": "if the residential storage area above base surface exceeds 3.7 m² per dwelling unit, there will be no exclusion for any of the residential storage area above base surface for that unit.",
+      "numbers_units": [
+        "3.7 m² per dwelling unit"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "if the residential storage area above base surface exceeds 3.7 m² per dwelling unit, there will be no exclusion for any of the residential storage area above base surface for that unit.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.1.3",
+      "applies_to": [
+        "buildings other than residential rental tenure buildings"
+      ],
+      "kind": "discretionary",
+      "compiled": "advisory",
+      "mechanism": "Director policy/design approval remains advisory and is scoped away from RRTBs.",
+      "verbatim_snippet": "For buildings other than residential rental tenure buildings, the Director of Planning may permit enclosed residential balconies to be excluded in the computation of floor area,",
+      "numbers_units": [
+        "8%",
+        "50%"
+      ],
+      "cross_refs": [],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 16,
+        "snippet": "For buildings other than residential rental tenure buildings, the Director of Planning may permit enclosed residential balconies to be excluded in the computation of floor area,",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.2.1",
+      "applies_to": [
+        "each habitable room"
+      ],
+      "kind": "measured",
+      "compiled": "no",
+      "mechanism": "Requires room-level plan geometry.",
+      "verbatim_snippet": "Each habitable room must have at least 1 window on an exterior wall of a building.",
+      "numbers_units": [
+        "1 window"
+      ],
+      "cross_refs": [
+        "4.2.2"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 17,
+        "snippet": "Each habitable room must have at least 1 window on an exterior wall of a building.",
+        "edition": "May 2026"
+      }
+    },
+    {
+      "clause": "4.2.2",
+      "applies_to": [
+        "rooms evaluated under 4.2.1"
+      ],
+      "kind": "declared",
+      "compiled": "no",
+      "mechanism": "Room-use classification is not represented.",
+      "verbatim_snippet": "habitable room means any room except a bathroom or kitchen.",
+      "numbers_units": [],
+      "cross_refs": [
+        "4.2.1"
+      ],
+      "source_locator": {
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+        "page": 17,
+        "snippet": "habitable room means any room except a bathroom or kitchen.",
+        "edition": "May 2026"
+      }
+    }
+  ]
+}

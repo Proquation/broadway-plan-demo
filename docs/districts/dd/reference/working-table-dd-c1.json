@@ -1,0 +1,519 @@
+{
+  "district": "DD",
+  "subarea": "C1",
+  "edition": "June 2026",
+  "source_url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+  "selection_reason": "C1 has a clear statutory total-density cap, a clear restriction against dwelling use in the ODP's Central Business District use route, and a legible Map 3 route to height area 4. ODP Map 4 and current Public Views overlays remain separate unresolved spatial checks; no C1 non-intersection is assumed.",
+  "rows": [
+    {
+      "clause_id": "Application and Intent - permit review basis",
+      "verbatim_snippet": "Consideration of any development permit application will be based upon the regulations and requirements of the Official Development Plan and all applicable policies and guidelines adopted by Council.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals"]},
+      "numbers": [],
+      "cross_refs": ["Zoning and Development By-law sections 3-5", "applicable Council policies and guidelines"],
+      "status": "routed",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 3, "snippet": "Consideration of any development permit application will be based upon the regulations and requirements of the Official Development Plan and all applicable policies and guidelines adopted by Council.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "Interpretation 1-2",
+      "verbatim_snippet": "Regulations are set out for land use; maximum and minimum standards for building density in terms of floor space ratio; maximum standards for parking and minimum requirements for loading.",
+      "kind": "interpretive",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals"]},
+      "numbers": [],
+      "cross_refs": ["ODP sections 1, 3, 4, 6 and 7"],
+      "status": "compiled-as-tier-metadata",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 3, "snippet": "Regulations are set out for land use; maximum and minimum standards for building density in terms of floor space ratio; maximum standards for parking and minimum requirements for loading.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "Interpretation - general hardship relaxation",
+      "verbatim_snippet": "The Development Permit Board, in the exercise of its jurisdiction, may relax the provisions of this Plan in any case where literal enforcement would result in unnecessary hardship.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals"]},
+      "numbers": [],
+      "cross_refs": ["ODP intent", "applicable policies and guidelines"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 4, "snippet": "The Development Permit Board, in the exercise of its jurisdiction, may relax the provisions of this Plan in any case where literal enforcement would result in unnecessary hardship.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "Definitions - floor space ratio",
+      "verbatim_snippet": "“Floor space ratio” shall mean the figure obtained when the area of all floors of all buildings on the site (measured to the extreme outer limits of the building) is divided by the area of the site.",
+      "kind": "interpretive",
+      "applies_to": {"subareas": ["C1"], "uses": ["all permitted uses"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 3"],
+      "status": "compiled",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 4, "snippet": "“Floor space ratio” shall mean the figure obtained when the area of all floors of all buildings on the site (measured to the extreme outer limits of the building) is divided by the area of the site.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "Section 1 - Central Business District use intent",
+      "verbatim_snippet": "In the core of the Central Business District residential use will not be permitted.",
+      "kind": "declared",
+      "applies_to": {"subareas": ["C1"], "uses": ["dwelling uses"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 1.1", "Downtown Rezoning Policy for any proposed rezoning"],
+      "status": "compiled-as-exclusion",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "In the core of the Central Business District residential use will not be permitted.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "1.1",
+      "verbatim_snippet": "In the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘E’ and ‘F’ on Map 1 the following uses may be permitted, subject to such conditions and regulations as may be prescribed by the Development Permit Board",
+      "kind": "declared",
+      "applies_to": {"subareas": ["C1"], "uses": ["Hotel", "Light Industrial", "Office Commercial", "Other Commercial", "Parking Area and Parking Garage", "Parks and Open Space", "Public and Institutional", "Retail Commercial", "Social, Recreational and Cultural"]},
+      "numbers": [],
+      "cross_refs": ["ODP Map 1", "ODP section 6 for parking", "Zoning and Development By-law sections 2 and 11"],
+      "status": "compiled-as-conditional-pathways",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "In the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘E’ and ‘F’ on Map 1 the following uses may be permitted, subject to such conditions and regulations as may be prescribed by the Development Permit Board", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "1.1 - Development Permit Board approval",
+      "verbatim_snippet": "the following uses may be permitted, subject to such conditions and regulations as may be prescribed by the Development Permit Board",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["all section 1.1 use pathways"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 1.1 use list", "applicable Council policies and guidelines"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 5, "snippet": "the following uses may be permitted, subject to such conditions and regulations as may be prescribed by the Development Permit Board", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "1.18",
+      "verbatim_snippet": "Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.",
+      "kind": "delegated",
+      "applies_to": {"subareas": ["C1"], "uses": ["Cannabis Store within the section 1.1 Retail Commercial route"]},
+      "numbers": [],
+      "cross_refs": ["Zoning and Development By-law section 2 Retail Uses definition", "Zoning and Development By-law section 11"],
+      "status": "routed-to-section-11",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 7, "snippet": "Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "DD District Schedule 3(g) - Urban Farm Class B",
+      "verbatim_snippet": "(g) Urban Farm - Class B;",
+      "kind": "uncompiled",
+      "applies_to": {"subareas": ["C1"], "uses": ["Urban Farm - Class B"]},
+      "numbers": [],
+      "cross_refs": ["Downtown ODP section 1.1", "Zoning and Development By-law section 11.1.2"],
+      "status": "uncompiled-odp-c1-interaction-unresolved-no-entitlement",
+      "source_locator": {"document": "DD Downtown District Schedule", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-dd.pdf", "page": 1, "snippet": "(g) Urban Farm - Class B;", "edition": "November 2022"}
+    },
+    {
+      "clause_id": "DD District Schedule 3 - similar or customarily ancillary uses",
+      "verbatim_snippet": "and other similar use or uses customarily ancillary to such uses",
+      "kind": "uncompiled",
+      "applies_to": {"subareas": ["C1"], "uses": ["similar use or use customarily ancillary to a DD Schedule section 3 use"]},
+      "numbers": [],
+      "cross_refs": ["Downtown ODP section 1.1", "Development Permit Board discretion", "applicable Council policies and guidelines"],
+      "status": "uncompiled-similarity-and-odp-conformity-decision-no-entitlement",
+      "source_locator": {"document": "DD Downtown District Schedule", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-dd.pdf", "page": 1, "snippet": "and other similar use or uses customarily ancillary to such uses", "edition": "November 2022"}
+    },
+    {
+      "clause_id": "Zoning and Development By-law 11.1.2 - Urban Farm Class B route",
+      "verbatim_snippet": "11.1.2 Urban Farm - Class B",
+      "kind": "delegated",
+      "applies_to": {"subareas": ["C1"], "uses": ["Urban Farm - Class B if C1 use authority is established"]},
+      "numbers": [],
+      "cross_refs": ["DD District Schedule section 3(g)", "Downtown ODP section 1.1", "Zoning and Development By-law sections 11.1.2.1-11.1.2.6"],
+      "status": "routed-conditions-uncompiled-authority-unresolved",
+      "source_locator": {"document": "Zoning and Development By-law section 11", "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-11.pdf", "page": 3, "snippet": "11.1.2 Urban Farm - Class B", "edition": "February 2026"}
+    },
+    {
+      "clause_id": "2.1(a)-(b)",
+      "verbatim_snippet": "(a) retail, retail-commercial and service uses shall only be required where a development site has a frontage of 75 feet or more; (b) in cases of sites identified in (a) above, a minimum of 25 percent of each of the development site’s frontages on streets shall contain retail, retail-commercial or service uses",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals"], "when": "Map 2 classifies the frontage as some ground floor retail, retail-commercial and service uses"},
+      "numbers": [{"value": 75, "unit": "feet", "meaning": "site frontage trigger"}, {"value": 25, "unit": "percent", "meaning": "minimum share of each street frontage"}],
+      "cross_refs": ["ODP Map 2", "ODP section 2.1(c) waiver"],
+      "status": "uncompiled-measurement-after-official-frontage-map",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 10, "snippet": "(a) retail, retail-commercial and service uses shall only be required where a development site has a frontage of 75 feet or more; (b) in cases of sites identified in (a) above, a minimum of 25 percent of each of the development site’s frontages on streets shall contain retail, retail-commercial or service uses", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "2.1(c) - retail or service requirement waiver",
+      "verbatim_snippet": "the Development Permit Board or the Director of Planning may waive the retail or service use requirement identified in (a) and (b) above, in cases where pedestrian interest is maintained through building design or use, and the Development Permit Board or the Director of Planning is satisfied that the building could be easily converted to retail use.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["proposal subject to section 2.1(a)-(b) retail or service requirement"]},
+      "numbers": [],
+      "cross_refs": ["ODP Map 2", "ODP section 2.1(a)-(b)", "pedestrian-interest and retail-convertibility findings"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 10, "snippet": "the Development Permit Board or the Director of Planning may waive the retail or service use requirement identified in (a) and (b) above, in cases where pedestrian interest is maintained through building design or use, and the Development Permit Board or the Director of Planning is satisfied that the building could be easily converted to retail use.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "2.3",
+      "verbatim_snippet": "In cases where retail, retail-commercial or service uses are provided on the ground floor at the fronting street, there shall be direct pedestrian access from the street to each retail, retail-commercial or service use.",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["ground-floor retail", "ground-floor retail-commercial", "ground-floor service"]},
+      "numbers": [],
+      "cross_refs": ["ODP Map 2"],
+      "status": "uncompiled-plan-level",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 10, "snippet": "In cases where retail, retail-commercial or service uses are provided on the ground floor at the fronting street, there shall be direct pedestrian access from the street to each retail, retail-commercial or service use.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "2.4",
+      "verbatim_snippet": "the Development Permit Board or the Director of Planning may waive the requirement for continuous ground floor retail, retail-commercial and service uses and the requirement for direct pedestrian access",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["proposal on a Vancouver Heritage Register building or site"]},
+      "numbers": [],
+      "cross_refs": ["ODP sections 2.1 and 2.3", "Vancouver Heritage Register"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 10, "snippet": "the Development Permit Board or the Director of Planning may waive the requirement for continuous ground floor retail, retail-commercial and service uses and the requirement for direct pedestrian access", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.1 C1",
+      "verbatim_snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["all permitted uses combined"]},
+      "numbers": [{"value": 7.0, "unit": "FSR", "meaning": "maximum total density"}],
+      "cross_refs": ["ODP Map 1", "ODP sections 3.2-3.4"],
+      "status": "compiled",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 12, "snippet": "C1 in the area denoted by the letter ‘C1’, the total density for all permitted uses must not exceed a floor space ratio of 7.00", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.3",
+      "verbatim_snippet": "Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.",
+      "kind": "declared",
+      "applies_to": {"subareas": ["C1"], "uses": ["residential substitution"]},
+      "numbers": [],
+      "cross_refs": ["ODP Map 1", "ODP section 1.1"],
+      "status": "compiled-as-exclusion",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 14, "snippet": "Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.4",
+      "verbatim_snippet": "the density of residential use must not exceed a floor space ratio of 3.00, except: (a) in the areas denoted by the letters ‘G’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’, ‘N’, and ‘O’ on Map 1",
+      "kind": "declared",
+      "applies_to": {"subareas": ["C1"], "uses": ["residential use"]},
+      "numbers": [{"value": 3.0, "unit": "FSR", "meaning": "residential density cap where residential use is otherwise permitted"}],
+      "cross_refs": ["ODP section 1.1 excludes dwelling use in C1"],
+      "status": "not-applicable-under-current-c1-use-route",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 14, "snippet": "the density of residential use must not exceed a floor space ratio of 3.00, except: (a) in the areas denoted by the letters ‘G’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’, ‘N’, and ‘O’ on Map 1", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.6(a) - 8% exclusion cap",
+      "verbatim_snippet": "provided that the total area of all exclusions does not exceed 8% of the floor area being provided",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["all permitted uses with qualifying balconies, decks or similar appurtenances"]},
+      "numbers": [{"value": 8, "unit": "percent of floor area being provided", "meaning": "maximum total exclusion"}],
+      "cross_refs": ["ODP section 3.6(a) Director similarity finding"],
+      "status": "uncompiled-exclusions",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 14, "snippet": "provided that the total area of all exclusions does not exceed 8% of the floor area being provided", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.6(a) - Director similarity finding",
+      "verbatim_snippet": "any other appurtenances which, in the opinion of the Director of Planning, are similar to the foregoing and contribute to the amenity or environment of the Downtown District",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["appurtenance proposed as similar to a balcony or deck exclusion"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 3.6(a) 8% exclusion cap"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 14, "snippet": "any other appurtenances which, in the opinion of the Director of Planning, are similar to the foregoing and contribute to the amenity or environment of the Downtown District", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.6(i)",
+      "verbatim_snippet": "the following ancillary social, cultural and recreational amenities and facilities to a maximum of 20% of permitted floor space ratio or 10,000 square feet, whichever is the lesser",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["listed ancillary social, cultural and recreational amenities and facilities"]},
+      "numbers": [{"value": 20, "unit": "percent of permitted floor space ratio", "meaning": "maximum exclusion branch"}, {"value": 10000, "unit": "square feet", "meaning": "maximum exclusion branch"}],
+      "cross_refs": ["ODP section 3.6(i)(i)-(vii)"],
+      "status": "uncompiled-exclusions",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "the following ancillary social, cultural and recreational amenities and facilities to a maximum of 20% of permitted floor space ratio or 10,000 square feet, whichever is the lesser", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.7(a) - balcony exclusion caps",
+      "verbatim_snippet": "(i) the total area of all open and enclosed balcony or deck exclusions does not exceed eight percent of the residential floor area being provided; and (ii) no more than fifty percent of the excluded balcony floor area may be enclosed",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["residential use if separately authorized"]},
+      "numbers": [{"value": 8, "unit": "percent of residential floor area", "meaning": "open and enclosed balcony or deck exclusion cap"}, {"value": 50, "unit": "percent of excluded balcony floor area", "meaning": "enclosed share cap"}],
+      "cross_refs": ["Director of Planning approval", "ODP section 1.1 dwelling exclusion"],
+      "status": "not-applicable-under-current-c1-use-route",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "(i) the total area of all open and enclosed balcony or deck exclusions does not exceed eight percent of the residential floor area being provided; and (ii) no more than fifty percent of the excluded balcony floor area may be enclosed", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.7(a) - Director balcony-design approval",
+      "verbatim_snippet": "the Director of Planning first considers all applicable policies and guidelines adopted by Council and approves the design of any balcony enclosure",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["residential balcony exclusion if residential use is separately authorized"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 3.7(a) measured caps", "ODP section 1.1 dwelling exclusion"],
+      "status": "not-applicable-under-current-c1-use-route",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "the Director of Planning first considers all applicable policies and guidelines adopted by Council and approves the design of any balcony enclosure", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.7(b) - interior-public-space cap",
+      "verbatim_snippet": "the excluded area shall not exceed the lesser of 10 percent of the permitted floor area or 6,000 square feet",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["interior public space"]},
+      "numbers": [{"value": 10, "unit": "percent of permitted floor area", "meaning": "maximum exclusion branch"}, {"value": 6000, "unit": "square feet", "meaning": "maximum exclusion branch"}],
+      "cross_refs": ["public access covenant and right of way", "Director of Planning consideration of policies and guidelines"],
+      "status": "uncompiled-exclusions",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "the excluded area shall not exceed the lesser of 10 percent of the permitted floor area or 6,000 square feet", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.7(b) - Director policy review",
+      "verbatim_snippet": "the Director of Planning first considers all applicable policies and guidelines adopted by Council",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["interior public space proposed for exclusion"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 3.7(b) cap", "public access covenant and right of way"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "the Director of Planning first considers all applicable policies and guidelines adopted by Council", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.7(c) - hotel-accessory exclusion cap",
+      "verbatim_snippet": "areas accessory to hotel use: (i) in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1; and (ii) in the area denoted by the letter ‘G’ on Map 1 on sites fronting Georgia Street, to a maximum of 20% of the total permitted floor area",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["hotel accessory areas listed in section 3.7(c)"]},
+      "numbers": [{"value": 20, "unit": "percent of total permitted floor area", "meaning": "maximum accessory-hotel exclusion"}],
+      "cross_refs": ["Director of Planning similarity determination"],
+      "status": "uncompiled-exclusions",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "areas accessory to hotel use: (i) in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1; and (ii) in the area denoted by the letter ‘G’ on Map 1 on sites fronting Georgia Street, to a maximum of 20% of the total permitted floor area", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.7(c) - Director hotel-area similarity finding",
+      "verbatim_snippet": "other areas that the Director of Planning considers similar to the foregoing",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["hotel accessory area proposed as similar to a listed area"]},
+      "numbers": [],
+      "cross_refs": ["ODP section 3.7(c) measured 20% cap"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "other areas that the Director of Planning considers similar to the foregoing", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.8",
+      "verbatim_snippet": "For the purpose of floor space ratio calculation, each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["above-grade parking floor area"]},
+      "numbers": [{"value": 0.7, "unit": "counted square feet per square foot", "meaning": "FSR calculation factor"}],
+      "cross_refs": ["ODP section 6", "Parking By-law"],
+      "status": "uncompiled-floor-area-calculation",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "For the purpose of floor space ratio calculation, each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.9",
+      "verbatim_snippet": "The Director of Planning or the Development Permit Board may permit an increase in floor space ratio for a development which includes the restoration of an existing building, site, landmark or feature, if the existing building, site, landmark or feature is listed in the Vancouver Heritage Register",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["development with qualifying heritage restoration"]},
+      "numbers": [],
+      "cross_refs": ["heritage designation by-law", "Council policies and guidelines"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 15, "snippet": "The Director of Planning or the Development Permit Board may permit an increase in floor space ratio for a development which includes the restoration of an existing building, site, landmark or feature, if the existing building, site, landmark or feature is listed in the Vancouver Heritage Register", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.13",
+      "verbatim_snippet": "for any development that includes social housing, other than in the areas marked “K1”, “K2”, and “K3” on Map 1, the Development Permit Board may relax the permitted floor area",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["social housing if use authority is separately established"]},
+      "numbers": [],
+      "cross_refs": ["Schedule J", "Housing Agreement", "Council approval", "ODP section 1.1 dwelling exclusion"],
+      "status": "uncompiled-use-authority-and-council-approval-required",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 16, "snippet": "for any development that includes social housing, other than in the areas marked “K1”, “K2”, and “K3” on Map 1, the Development Permit Board may relax the permitted floor area", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.14",
+      "verbatim_snippet": "the Development Permit Board may permit an increase in floor space ratio for any use where the increase results from a transfer of heritage floor space to a maximum of 10% over the total permitted floor space ratio",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["permitted use receiving qualifying heritage floor space"]},
+      "numbers": [{"value": 10, "unit": "percent over total permitted FSR", "meaning": "maximum transfer increase"}],
+      "cross_refs": ["Transfer of Density Policy and Procedure", "heritage designation", "hotel exclusion exception"],
+      "status": "uncompiled-transfer-machinery",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 16, "snippet": "the Development Permit Board may permit an increase in floor space ratio for any use where the increase results from a transfer of heritage floor space to a maximum of 10% over the total permitted floor space ratio", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "3.14 - Transfer of Density Policy route",
+      "verbatim_snippet": "is located within areas shown as transfer of density areas for heritage preservation illustrated in the Transfer of Density Policy and Procedure adopted by Council and in effect at the time of application for relaxation under this section.",
+      "kind": "delegated",
+      "applies_to": {"subareas": ["C1"], "uses": ["qualifying heritage floor-space transfer"]},
+      "numbers": [],
+      "cross_refs": ["Transfer of Density Policy and Procedure", "heritage designation and development-limitation mechanism", "ODP section 3.14 discretionary decision"],
+      "status": "uncompiled-delegated-transfer-machinery",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 16, "snippet": "is located within areas shown as transfer of density areas for heritage preservation illustrated in the Transfer of Density Policy and Procedure adopted by Council and in effect at the time of application for relaxation under this section.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "4.2 Table 1 area 4 - basic maximum",
+      "verbatim_snippet": "4 45.7 m",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "height_areas": [4], "uses": ["all permitted uses"]},
+      "numbers": [{"value": 45.7, "unit": "m", "meaning": "basic maximum building height"}],
+      "cross_refs": ["ODP Map 3", "Zoning and Development By-law section 2 building-height definition", "current public-view geometry"],
+      "status": "compiled-with-official-map-predicate",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 17, "snippet": "4 45.7 m", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "4.2-4.3 Table 1 area 4 - increased maximum",
+      "verbatim_snippet": "After considering the criteria, the Development Permit Board may increase the basic maximum height to no more than 137.2 m.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "height_areas": [4], "uses": ["all permitted uses"]},
+      "numbers": [{"value": 137.2, "unit": "m", "meaning": "discretionary increased maximum height"}],
+      "cross_refs": ["ODP section 4.3 criteria", "applicable policies and guidelines", "current public-view geometry"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 17, "snippet": "After considering the criteria, the Development Permit Board may increase the basic maximum height to no more than 137.2 m.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "4.4 and Map 4 - unresolved spatial rule",
+      "verbatim_snippet": "The height of a building in a view cone area shown on Map 4 must not exceed the applicable basic maximum height shown on Map 4",
+      "kind": "uncompiled",
+      "applies_to": {"subareas": ["C1"], "uses": ["all permitted uses"], "when": "proposal is in ODP Map 4 Downtown South view-cone area"},
+      "numbers": [],
+      "cross_refs": ["ODP Map 4 official map resolution", "Public Views Guidelines"],
+      "status": "uncompiled-spatial-fact-data-needed",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 20, "snippet": "The height of a building in a view cone area shown on Map 4 must not exceed the applicable basic maximum height shown on Map 4", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "4.4 - Map 4 Development Permit Board increase",
+      "verbatim_snippet": "after considering Council’s policies and guidelines, the Development Permit Board increases any basic maximum height set out in Map 4 by no more than 10%.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["all permitted uses"], "when": "official Map 4 resolution confirms the proposal is in a mapped view-cone area"},
+      "numbers": [{"value": 10, "unit": "percent", "meaning": "maximum discretionary increase over a Map 4 basic maximum"}],
+      "cross_refs": ["ODP Map 4 official map resolution", "Council policies and guidelines"],
+      "status": "uncompiled-advisory-data-needed-for-spatial-trigger",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 20, "snippet": "after considering Council’s policies and guidelines, the Development Permit Board increases any basic maximum height set out in Map 4 by no more than 10%.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "5.1-5.3 - base daylight geometry",
+      "verbatim_snippet": "Each exterior window must be located so that a plane or planes extending from the window and formed by an angle of 50 degrees, or two angles with a sum of 70 degrees, will encounter no obstruction over a distance of 24.0 m.",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["habitable rooms"]},
+      "numbers": [{"value": 50, "unit": "degrees", "meaning": "single horizontal angle branch"}, {"value": 70, "unit": "degrees", "meaning": "sum of two horizontal angles branch"}, {"value": 24.0, "unit": "m", "meaning": "unobstructed distance"}],
+      "cross_refs": ["ODP section 5.4 variation", "ODP section 5.5 adjoining-site context", "ODP section 5.6 habitable-room exceptions"],
+      "status": "uncompiled-window-geometry",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 21, "snippet": "Each exterior window must be located so that a plane or planes extending from the window and formed by an angle of 50 degrees, or two angles with a sum of 70 degrees, will encounter no obstruction over a distance of 24.0 m.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "5.4 - horizontal angle of daylight variation",
+      "verbatim_snippet": "The Director of Planning or Development Permit Board may vary the horizontal angle of daylight requirement",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["habitable-room proposal seeking daylight-angle variation"]},
+      "numbers": [{"value": 3.7, "unit": "m", "meaning": "minimum unobstructed-view distance after variation"}],
+      "cross_refs": ["applicable Council policies and guidelines", "ODP section 5.4(b) minimum distance"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 21, "snippet": "The Director of Planning or Development Permit Board may vary the horizontal angle of daylight requirement", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "5.5 - adjoining-site buildout context",
+      "verbatim_snippet": "the largest building permitted under the zoning on any adjoining site.",
+      "kind": "contextual",
+      "applies_to": {"subareas": ["C1"], "uses": ["habitable-room daylight check"], "when": "the daylight plane encounters an adjoining site"},
+      "numbers": [],
+      "cross_refs": ["current zoning and buildable envelope on each adjoining site", "ODP sections 5.1-5.3"],
+      "status": "uncompiled-adjoining-site-context-data-needed",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 21, "snippet": "the largest building permitted under the zoning on any adjoining site.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "5.6 - kitchen habitable-room exception",
+      "verbatim_snippet": "a kitchen whose floor area is the lesser of: (i) 10% or less of the total floor area of the dwelling unit, or (ii) 9.3 m2.",
+      "kind": "measured",
+      "applies_to": {"subareas": ["C1"], "uses": ["kitchen assessed under the habitable-room definition if dwelling use is separately authorized"]},
+      "numbers": [{"value": 10, "unit": "percent of dwelling-unit floor area", "meaning": "kitchen exception branch"}, {"value": 9.3, "unit": "m2", "meaning": "kitchen exception branch"}],
+      "cross_refs": ["ODP sections 5.1-5.3", "ODP section 1.1 dwelling exclusion"],
+      "status": "not-applicable-under-current-c1-use-route",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 21, "snippet": "a kitchen whose floor area is the lesser of: (i) 10% or less of the total floor area of the dwelling unit, or (ii) 9.3 m2.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "6 and Map 5",
+      "verbatim_snippet": "Parking garages which are not accessory to another use on the site may be permitted within the areas indicated by the heavy black outline on Map 5 but are not permitted outside the areas indicated.",
+      "kind": "contextual",
+      "applies_to": {"subareas": ["C1"], "uses": ["non-accessory parking garage"]},
+      "numbers": [],
+      "cross_refs": ["ODP Map 5", "Parking By-law"],
+      "status": "uncompiled-official-map-and-parking-bylaw-required",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 22, "snippet": "Parking garages which are not accessory to another use on the site may be permitted within the areas indicated by the heavy black outline on Map 5 but are not permitted outside the areas indicated.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "7.I",
+      "verbatim_snippet": "the permitted floor space ratio may be relaxed to a maximum of 20% of the permitted floor space ratio or 10,000 square feet, whichever is the lesser.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["qualifying public, social, cultural or recreational facility"]},
+      "numbers": [{"value": 20, "unit": "percent of permitted FSR", "meaning": "maximum relaxation branch"}, {"value": 10000, "unit": "square feet", "meaning": "maximum relaxation branch"}],
+      "cross_refs": ["Development Permit Board need finding", "prior Council approval", "ODP section 3.6(i)"],
+      "status": "uncompiled-advisory",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 23, "snippet": "the permitted floor space ratio may be relaxed to a maximum of 20% of the permitted floor space ratio or 10,000 square feet, whichever is the lesser.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "8 and Map 6 - public-realm spatial context",
+      "verbatim_snippet": "The City has developed plans and guidelines for the design of the public realm for those areas highlighted on Map 6.",
+      "kind": "contextual",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals in Map 6 or another adopted public-realm area"]},
+      "numbers": [],
+      "cross_refs": ["ODP Map 6", "section 8 clause-level requirements"],
+      "status": "uncompiled-map-6-data-needed",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 24, "snippet": "The City has developed plans and guidelines for the design of the public realm for those areas highlighted on Map 6.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "8 - special public-realm design requirement",
+      "verbatim_snippet": "In addition to park designs and the normally required street designs, special public realm designs shall be provided in the denoted areas.",
+      "kind": "declared",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals"], "when": "official Map 6 resolution places the proposal in a denoted area"},
+      "numbers": [],
+      "cross_refs": ["ODP Map 6", "applicable public-realm plans and guidelines"],
+      "status": "uncompiled-mandatory-design-requirement",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 24, "snippet": "In addition to park designs and the normally required street designs, special public realm designs shall be provided in the denoted areas.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "8 - complementary building and open-space design",
+      "verbatim_snippet": "Buildings, semi-public open spaces and setback areas should be designed and detailed to complement the design of the public realm.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals in an applicable public-realm area"]},
+      "numbers": [],
+      "cross_refs": ["applicable public-realm plans, policies and guidelines"],
+      "status": "uncompiled-advisory-design-review",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 24, "snippet": "Buildings, semi-public open spaces and setback areas should be designed and detailed to complement the design of the public realm.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "8 - Council-adopted streetscape route",
+      "verbatim_snippet": "Streetscape designs as outlined in Council-adopted guidelines, manuals, and policies, will form an integral part of development permit applications.",
+      "kind": "delegated",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals in an applicable public-realm area"]},
+      "numbers": [],
+      "cross_refs": ["applicable Council-adopted guidelines, manuals and policies"],
+      "status": "uncompiled-delegated-design-route",
+      "source_locator": {"document": "Downtown Official Development Plan", "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf", "page": 24, "snippet": "Streetscape designs as outlined in Council-adopted guidelines, manuals, and policies, will form an integral part of development permit applications.", "edition": "June 2026"}
+    },
+    {
+      "clause_id": "Downtown Design Guidelines section 1",
+      "verbatim_snippet": "It is important to note that the densities listed in the Official Development Plan are maximums and not always necessarily attainable.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals within guideline boundary"]},
+      "numbers": [],
+      "cross_refs": ["all Downtown Design Guidelines sections", "ODP application and intent"],
+      "status": "uncompiled-guideline-advisory",
+      "source_locator": {"document": "Downtown (Except Downtown South) Design Guidelines", "url": "https://guidelines.vancouver.ca/guidelines-downtown.pdf", "page": 3, "snippet": "It is important to note that the densities listed in the Official Development Plan are maximums and not always necessarily attainable.", "edition": "September 2025"}
+    },
+    {
+      "clause_id": "Public Views Guidelines section 2",
+      "verbatim_snippet": "These guidelines are intended to be used in conjunction with all other applicable policies and guidelines for developments seeking approval through rezoning or development permit, and which are located on sites within the view cone boundaries of a Council-approved public view.",
+      "kind": "contextual",
+      "applies_to": {"subareas": ["C1"], "uses": ["all proposals"], "when": "site or proposal intersects a current Council-approved view cone"},
+      "numbers": [],
+      "cross_refs": ["current technical view-cone geometry", "Higher Buildings Policy"],
+      "status": "uncompiled-spatial-overlay",
+      "source_locator": {"document": "Public Views Guidelines", "url": "https://guidelines.vancouver.ca/guidelines-public-views.pdf", "page": 3, "snippet": "These guidelines are intended to be used in conjunction with all other applicable policies and guidelines for developments seeking approval through rezoning or development permit, and which are located on sites within the view cone boundaries of a Council-approved public view.", "edition": "February 2026"}
+    },
+    {
+      "clause_id": "Higher Buildings Policy sections 1-3",
+      "verbatim_snippet": "These guidelines are to be used in conjunction with all applicable plans and policies for buildings seeking approval through rezoning or development permit, for significant additional height above current zoning and policy, or for those entering into the Queen Elizabeth Park or other Council approved view corridors.",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["qualifying significant-additional-height proposal"]},
+      "numbers": [],
+      "cross_refs": ["Higher Buildings Policy Figure 1", "Public Views Guidelines", "Downtown Rezoning Policy"],
+      "status": "uncompiled-policy-advisory",
+      "source_locator": {"document": "Higher Buildings Policy", "url": "https://guidelines.vancouver.ca/policy-higher-buildings-for-rezonings.pdf", "page": 3, "snippet": "These guidelines are to be used in conjunction with all applicable plans and policies for buildings seeking approval through rezoning or development permit, for significant additional height above current zoning and policy, or for those entering into the Queen Elizabeth Park or other Council approved view corridors.", "edition": "March 2026"}
+    },
+    {
+      "clause_id": "Transfer of Density Policy and Procedure 7(b)(ii)",
+      "verbatim_snippet": "for increases of up to ten percent over the permitted floor space, by the Development Permit Board involving heritage sites located within and between the various zones of the Central Area including: Downtown District ODP",
+      "kind": "discretionary",
+      "applies_to": {"subareas": ["C1"], "uses": ["qualifying heritage-density transfer"]},
+      "numbers": [{"value": 10, "unit": "percent over permitted floor space", "meaning": "Development Permit Board transfer ceiling"}],
+      "cross_refs": ["ODP section 3.14", "Transfer of Density Policy boundary and donor/recipient rules"],
+      "status": "uncompiled-transfer-machinery",
+      "source_locator": {"document": "Transfer of Density Policy and Procedure", "url": "https://guidelines.vancouver.ca/policy-transfer-density-for-rezonings.pdf", "page": 1, "snippet": "for increases of up to ten percent over the permitted floor space, by the Development Permit Board involving heritage sites located within and between the various zones of the Central Area including: Downtown District ODP", "edition": "March 2026"}
+    },
+    {
+      "clause_id": "Downtown Rezoning Policy 4.3",
+      "verbatim_snippet": "Rezonings for development that includes market residential should not be considered throughout the CBD, other than as described in sections 4.3.1 and 4.3.2.",
+      "kind": "uncompiled",
+      "applies_to": {"subareas": ["C1"], "uses": ["market residential through rezoning"]},
+      "numbers": [],
+      "cross_refs": ["Downtown Rezoning Policy sections 3.1.2, 4.3.1 and 4.3.2", "ODP amendment as required"],
+      "status": "routed-rezoning-not-card-a-entitlement",
+      "source_locator": {"document": "Downtown Rezoning Policy", "url": "https://guidelines.vancouver.ca/policy-rezoning-downtown.pdf", "page": 8, "snippet": "Rezonings for development that includes market residential should not be considered throughout the CBD, other than as described in sections 4.3.1 and 4.3.2.", "edition": "March 2026"}
+    }
+  ]
+}

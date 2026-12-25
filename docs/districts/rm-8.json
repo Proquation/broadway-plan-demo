@@ -1,0 +1,3339 @@
+{
+ "district": "RM-8",
+ "depthDatum": "required_front_yard",
+ "massingGrowth": {
+  "minUnitWidthM": 3.0
+ },
+ "source": {
+  "title": "RM-8 and RM-8A Districts Schedule",
+  "edition": "Reconstructed to June 30, 2026 (By-law 14747)",
+  "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+  "lock_method": "May 2026 lock reconstructed with By-law 14747 item 18",
+  "current_text_file": "reference/source-reconstructed-2026-06-30.txt",
+  "amendment_url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+  "amendment_sha256": "dc06460992fa36e09a2db08ff2ca506ed7625790bdd0b87ba3fe6ede4386d1c7",
+  "compiled": "2026-07-14"
+ },
+ "meta": {
+  "source": "Reconstructed to June 30, 2026 (By-law 14747); RM-8 cells",
+  "commonality": "No application-volume data compiled; common ratings left blank rather than guessed.",
+  "disclaimer": "Covers all section 2.1 uses and main rezoning channels. RM-8 and RM-8A Guidelines and Parking By-law are not compiled. SDH-alone and laneway house are regulated by the R1-1 District Schedule (2.2.5/2.2.12) and are listed as delegated pathways. Research demo, not a permitting basis.",
+  "notes": [
+   "Density, form and placement are routed by use through sections 3.1-3.10.",
+   "By-law 14747 repealed share-based density routes, set current density caps, renumbered section 4, and added section 5 relaxations effective June 30, 2026.",
+   "Unknown parcel, neighbour, map, retained-building, or inclusionary facts return Data needed.",
+   "Section 3.10 building depth applies only to dwelling uses."
+  ],
+  "engine_requirements": [
+   "unitsPerHa: floor(site area in hectares × 100 or 145), excluding lock-offs, under the current renumbered clauses",
+   "site_criteria_2_2_2: derived OR of park/school abutment, corner site, and depth >45.7 m",
+   "fsrRearAllocMax: no more than 0.25 FSR to a rear principal/infill building",
+   "RM-8A inclusionary triggers are evaluated separately from pathway eligibility"
+  ]
+ },
+ "attr_label": {
+  "area": "Site area (m²)",
+  "frontage": "Frontage (m)",
+  "has_rear_lane": "Developed rear lane (secondary access)",
+  "is_corner": "Corner lot",
+  "front_doors_face_flanking_street": "Front doors of the building face the flanking street",
+  "entrance_stairs_project_into_courtyard": "Stairs from an entrance at or above 1.5 m of grade, or more than 0.6 m below grade, project into the courtyard",
+  "has_existing_building": "Existing dwelling on site",
+  "building_pre_1940": "Retained building predates Jan 1, 1940",
+  "shape_regular": "Regular shape",
+  "in_srp_transition_area": "In SRP transition area (layer)",
+  "toa_tier": "TOA tier (layer)",
+  "unit_range": "Unit eligibility range",
+  "depth": "Lot depth (m)",
+  "abuts_park_or_school": "Rear or side property line abuts a park or school (lane may intervene)",
+  "site_criteria_2_2_2": "Computed §2.2.2(a)/§2.2.4 site-context gate",
+  "map_1_2_site": "Site is identified in RM-8 Maps 1 or 2",
+  "district_map_eligible": "Selected district has a Map 1/2 site",
+  "address": "Civic address (derives the Map 1/2 test)",
+  "single_lot_pre_2026_06_30": "Single lot on record before June 30, 2026",
+  "west_of_ontario_or_carrall": "West of Ontario Street or Carrall Street centre line",
+  "three_bedroom_unit_pct": "Proposed three-bedroom unit share",
+  "medium_size_unit_pct": "Proposed 83-112 m² unit share excluding lock-offs",
+  "mcd_no_additions": "Two-unit conversion has no additions",
+  "mcd_no_housekeeping_or_sleeping": "Conversion creates no housekeeping or sleeping units",
+  "mcd_form_complies": "Conversion complies with §§3.8.2.6-3.8.2.7 and 4.4",
+  "mcd_other_permits_issuable": "Other design/construction/safety permits are issuable",
+  "building_existing_2018_09_18": "Building existed on September 18, 2018",
+  "mcd_liveability_suitable": "Director liveability/suitability context is satisfied",
+  "mcd_post_1940_additions_within_5m2_exit": "Post-1940 additions are limited to ≤5 m² exits",
+  "mcd_units": "Proposed MCD dwelling units"
+ },
+ "declarables": {
+  "building_pre_1940": [
+   "Retained building predates Jan 1, 1940",
+   "2.2.4/3.7.1.1"
+  ],
+  "has_existing_building": [
+   "Existing dwelling on site",
+   "2.1"
+  ],
+  "in_srp_transition_area": [
+   "In SRP transition area",
+   "SRP guide"
+  ],
+  "abuts_park_or_school": [
+   "Park/school abutment, with or without an intervening lane",
+   "2.2.2(a)(i)/2.2.4(a)"
+  ],
+  "front_doors_face_flanking_street": [
+   "Front doors of the building face the flanking street",
+   "3.1.2.13/3.1.2.14"
+  ],
+  "entrance_stairs_project_into_courtyard": [
+   "Entrance stairs project into the courtyard",
+   "3.1.2.16"
+  ],
+  "map_1_2_site": [
+   "Site is identified in Map 1 or Map 2",
+   "2.2.8(a)"
+  ],
+  "single_lot_pre_2026_06_30": [
+   "Single-lot land-title record date",
+   "3.1.1.3(b)(i)/3.2.1.3(b)(i)"
+  ],
+  "west_of_ontario_or_carrall": [
+   "Inclusionary location limb",
+   "3.1.1.3(b)(iv)/3.2.1.3(b)(iv)"
+  ],
+  "mcd_liveability_suitable": [
+   "Director assessment of liveability, suitability and adjacent-property impact",
+   "2.2.10(a)"
+  ]
+ },
+ "menu": [
+  "townhouse",
+  "rowhouse",
+  "triplex",
+  "duplex",
+  "duplex-suite",
+  "sdh",
+  "sdh-suite",
+  "two-principal",
+  "two-principal-sdh-front",
+  "mixed",
+  "mixed-ngs",
+  "seniors"
+ ],
+ "regimes": {
+  "r31": {
+   "label": "§3.1 Townhouse · Mixed-Use Residential",
+   "fsr": 1.2,
+   "unitsPerHa": {
+    "low": 100,
+    "high": 145,
+    "fsrPivot": 0.9,
+    "clause": "3.1.1.5"
+   },
+   "sb": {
+    "front_street": 3.7,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1.8
+   },
+   "sbCy": {
+    "front_street": 3.7,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1.8
+   },
+   "sbFlankRule": {
+    "m": 2.4,
+    "clause": "3.1.2.13",
+    "requiresCorner": true,
+    "declaredAttr": "front_doors_face_flanking_street"
+   },
+   "depthExemptRule": {
+    "clause": "3.1.2.14",
+    "requiresCorner": true,
+    "declaredAttr": "front_doors_face_flanking_street",
+    "reorient": true
+   },
+   "cornerL": {
+    "breakM": 4.6,
+    "clause": "Guidelines 4.2(e)",
+    "note": "Row along each street with a break at the corner; perpendicular rows are contemplated only as part of an L (Guidelines 4.2(d)).",
+    "minUnitWidthM": 3.9,
+    "minUnitWidthBasis": "Guidelines 4.4(b): 3.6 m clear, internal wall finish to internal wall finish, plus the 0.3 m party wall assumed by the liveability advisory.",
+    "minUnitsPerLeg": 2,
+    "depthPolicy": "Leg depth is the typology seed's authored depth, clamped only by the §3.1.2.9 cap. It is never shrunk to make the L fit: the Guidelines permit narrower units, never shallower ones."
+   },
+   "sepStairRule": {
+    "m": 9.1,
+    "clause": "3.1.2.16",
+    "comp": "courtyard",
+    "declaredAttr": "entrance_stairs_project_into_courtyard"
+   },
+   "hFront": 11.5,
+   "stFront": 3,
+   "hRear": 10.1,
+   "stRear": 3,
+   "partial3Rear": 0.6,
+   "clPartial3Rear": "3.1.2.12",
+   "sep": 7.3,
+   "sepPairs": {
+    "frontage": 3.1,
+    "rear": 3.1,
+    "cross": 7.3,
+    "clause": "3.1.2.11"
+   },
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.1.2.9"
+   },
+   "widthMax": 27,
+   "coverage": 0.55,
+   "imperm": 0.7,
+   "clHeight": "3.1.2.3",
+   "clFsr": "3.1.1.2",
+   "clUnits": "3.1.1.5",
+   "clUnitsCap": "3.1.1.5",
+   "clFront": "3.1.2.4",
+   "clSide": "3.1.2.5",
+   "clRear": "3.1.2.6",
+   "clDims": "3.1.2.9-10",
+   "clSep": "3.1.2.11(c)",
+   "clCov": "3.1.2.7",
+   "clImperm": "3.1.2.8/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 20,
+     "clause": "3.1.1.2",
+     "amending_clause": "18(c)",
+     "snippet": "The maximum floor space ratio is 1.20.",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "unit_density": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 10,
+     "clause": "3.1.1.5",
+     "snippet": "The total number of dwelling units on a site, excluding lock-off units, must not exceed:",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 11,
+     "clause": "3.1.2.8/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "rw": {
+   "label": "§3.2 Freehold Rowhouse",
+   "fsr": 1.2,
+   "unitsPerHa": {
+    "low": 100,
+    "high": 145,
+    "fsrPivot": 0.9,
+    "clause": "3.2.1.5"
+   },
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": null,
+   "hFront": 10.7,
+   "stFront": 3,
+   "partial3": 0.5,
+   "coverage": 0.55,
+   "imperm": 0.7,
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.2.2.9"
+   },
+   "clHeight": "3.2.2.3",
+   "clFsr": "3.2.1.2",
+   "clPartial3": "3.2.2.12",
+   "clFront": "3.2.2.4",
+   "clSide": "3.2.2.5",
+   "clRear": "3.2.2.6",
+   "clCov": "3.2.2.7",
+   "clUnitsCap": "3.2.1.5",
+   "clUnits": "3.2.1.5",
+   "principalBuildingSeparation": {
+    "min_m": 3.1,
+    "clause": "3.2.2.10",
+    "applies_when": "more than one principal building is permitted under 2.2.3"
+   },
+   "clImperm": "3.2.2.8/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 21,
+     "clause": "3.2.1.2",
+     "amending_clause": "18(g)",
+     "snippet": "The maximum floor space ratio is 1.20.",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "separation": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 14,
+     "clause": "3.2.2.10",
+     "snippet": "Minimum separation between principal buildings",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 14,
+     "clause": "3.2.2.8/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "tx": {
+   "label": "§3.3 Triplex",
+   "fsr": 0.9,
+   "unitsPerHa": {
+    "low": 100,
+    "high": 100,
+    "fsrPivot": 99,
+    "clause": "3.3.1.2"
+   },
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": null,
+   "hFront": 10.7,
+   "stFront": 3,
+   "partial3": 0.5,
+   "coverage": 0.55,
+   "imperm": 0.7,
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.3.2.8"
+   },
+   "clHeight": "3.3.2.2",
+   "clFsr": "3.3.1.1",
+   "clPartial3": "3.3.2.10",
+   "clFront": "3.3.2.3",
+   "clSide": "3.3.2.4",
+   "clRear": "3.3.2.5",
+   "clCov": "3.3.2.6",
+   "fsrBySite": {
+    "default_fsr": 0.75,
+    "trigger_fsr": 0.9,
+    "any_of": [
+     {
+      "attr": "area",
+      "op": "<",
+      "value": 445
+     },
+     {
+      "attr": "frontage",
+      "op": "<",
+      "value": 12.8
+     }
+    ],
+    "clause": "3.3.1.1",
+    "unknown_handling": "Data needed when frontage is unknown and area is not below 445 m²"
+   },
+   "clUnitsCap": "3.3.1.2",
+   "clUnits": "3.3.1.2",
+   "clImperm": "3.3.2.7/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 22,
+     "clause": "3.3.1.1",
+     "amending_clause": "18(k)",
+     "snippet": "The maximum floor space ratio is 0.75, except that the maximum floor",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 15,
+     "clause": "3.3.2.7/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "dx": {
+   "label": "§3.4 Duplex",
+   "massingForm": {
+    "source": "Duplex Reference.3dm — owner-supplied Rhino model, read 2026-08-06 over the Rhino MCP bridge (model units METRES; the 2026-07-31 §3.6 reference was centimetres). FORM reference only: every absolute size is re-derived from this schedule, per the owner's standing instruction that a reference model supplies geometry, not dimensions.",
+    "sourceMeasurements": {
+     "frontageM": 9.6,
+     "depthM": 12.0,
+     "partyWallCentreM": 4.8,
+     "principalDoorCentresM": [4.17, 5.43],
+     "suiteDoorCentresM": [1.75, 7.85],
+     "porchWidthM": 3.4,
+     "porchDepthM": 1.96,
+     "porchSoffitAboveDeckM": 2.22,
+     "stoopM": 0.9,
+     "eaveM": 8.25,
+     "ridgeM": 11.85,
+     "note": "Slope taken from the roof face normals (±0.555, 0, 0.832 -> rise/run 0.667), not from the bounding box."
+    },
+    "proportional": {
+     "partyWallAtFrac": 0.5,
+     "principalDoorFracs": [0.381, 0.619],
+     "suiteDoorFracs": [0.182, 0.818],
+     "endBayWidthFrac": 0.274,
+     "balconyWidthFrac": 0.177,
+     "balconyCentreFracs": [0.137, 0.863]
+    },
+    "flanking": {
+     "entryFromFrontFrac": 0.28,
+     "frontDoorReplacedBy": "window",
+     "replacementWindowFrom": {"storey": 1, "axis": "outer"},
+     "clause": "4.7.2(b)",
+     "note": "On a corner site §4.7.2(b) requires one main entrance to face the front street and one the flanking street, so exactly ONE of the pair moves — the unit nearer the flanking street. Its entrance, its portico and its steps all go with it, set toward the FRONT of the flanking elevation (0.28 of the depth) so the door stays visible from the corner and satisfies §4.7.1's \"visible from the street\". The other unit keeps its front entry, so the front elevation still reads as an entrance composition rather than a blank wall. Where the moved door stood, the front elevation takes a large window on the same axis, sized from the storey-1 outer opening — the elevation keeps its rhythm and the unit still gets its light."
+    },
+    "suitePlacement": {
+     "mode": "within_storeys",
+     "sideDoorFromFrontFrac": 0.62,
+     "clause": "Z&D §2 (Secondary Suite) with §4.7.4",
+     "note": "V2 has NO basement — two storeys on a 0.35 m plinth, ground floor 0.35 m above grade. Z&D §2's basement test then leaves at most 0.35 + 1.20 = 1.55 m of headroom before the space stops being a basement, which is not habitable; going deeper makes it a CELLAR, which still escapes the storey count but cannot meet §4.7.4's suite glazing (10% kitchen/living/dining, 5% elsewhere). So the suite sits WITHIN the two storeys and the 2.0 m basement lift is not applied. Nothing requires a secondary suite to be in a basement: §2 asks only for \"a smaller dwelling unit within a larger … Duplex, which must have separate external access\". That access is a door on each unit's OUTER side elevation, set toward the rear — it need not face a street, because §4.7.1's street-facing \"main entrance\" serves §4.7.2(a), which governs PRINCIPAL units only. Dropping the lift is also what makes the form work: with it the eave rises to 7.70 m and a legal 7:12 hip fits only 12 of 24 sampled lots; without it the eave stays 6.30 m and all 24 fit.",
+     "supersedes": "The previous form raised the principal floor to the 2.0 m maximum so the suite stayed a basement and all three storeys remained available. That reasoning was sound for a three-storey form with a garden level; it does not apply to V2, which is two storeys with no basement."
+    },
+    "elevation": {
+     "note": "V2's street elevation runs on TWO vertical axes. OUTER (0.137/0.863) carries a wide ground-floor light with the balcony French door directly above it — the same axis as the balconies, which is why they align. INNER (0.381/0.619) carries the front door with a narrow light above at 0.399/0.601. Axis positions are PROPORTIONAL; opening sizes and sill heights are DIMENSIONAL and are clamped to the unit width so a narrow lot cannot overlap them. This supersedes the previous reference's rule that the ground floor carried the door alone with no window.",
+     "axes": {
+      "outer": [0.137, 0.863],
+      "inner": [0.381, 0.619],
+      "innerUpper": [0.399, 0.601]
+     },
+     "heightNote": "Sill and head are fractions of the STOREY HEIGHT, not absolute metres. The reference is drawn at 3.10 m floor-to-floor; this engine builds 2.85 m. Carrying V2's absolute heights across put a 2.23 m French door with its head at 2.40 m into a storey 0.25 m shorter, so the openings ran into the ceiling and the top-floor windows met the roof. Measured off the model: st1 window sill 0.850 head 2.700, st2 window 0.600/2.100, st2 French door 0.170/2.400, st1 door 0.000/2.270, all above their own storey floor at 0.350 / 3.450. Widths stay DIMENSIONAL (a door does not stretch with the lot) and are clamped to the unit width.",
+     "openings": [
+      {"storey": 1, "axis": "outer", "kind": "window", "wM": 2.3, "sillFrac": 0.2742, "heightFrac": 0.5968},
+      {"storey": 1, "axis": "inner", "kind": "door", "wM": 0.98, "sillFrac": 0, "heightFrac": 0.7323},
+      {"storey": 2, "axis": "outer", "kind": "frenchDoor", "wM": 1.4, "sillFrac": 0.0548, "heightFrac": 0.7194},
+      {"storey": 2, "axis": "innerUpper", "kind": "window", "wM": 1.4, "sillFrac": 0.1935, "heightFrac": 0.4839}
+     ]
+    },
+    "dimensional": {
+     "plinthM": 0.35,
+     "porticoWidthM": 3.21,
+     "porchDepthM": 1.8,
+     "porchSoffitAboveDeckM": 2.63,
+     "endBayDepthM": 0.5,
+     "balconyDepthM": 0.85,
+     "balconySlabM": 0.16,
+     "railHeightM": 1.06,
+     "suiteLandingM": [1.8, 1.05]
+    },
+    "valueKinds": "PROPORTIONAL values divide a given extent and therefore scale with the lot: the party wall at mid-frontage, both door pairs as fractions of the frontage, the porch width as a share of it. DIMENSIONAL values are sized by the human body and must NEVER scale: porch depth, canopy soffit height, the suite landing. Treating a dimensional value as a fraction is the error that produced a 3.86 m-deep porch on the §3.6 build; the split is recorded here so it is not repeated.",
+    "frontPorch": {
+     "projectionM": 1.8,
+     "clause": "4.7.2(c)",
+     "note": "The covered entry is a structure PROJECTING in front of the wall (form taken from Duplex Reference (V2).3dm), and this schedule grants a duplex no projection allowance into the required front yard: §4.3.1 lists townhouses, mixed-use residential buildings, triplexes and freehold rowhouses only, and even for those it permits basement floor area BELOW a porch to project, not the porch itself. So the BODY is held back by this projection and the porch occupies the front-yard line. The figure is the SCHEDULE's §4.7.2(c) minimum covered-entry depth (1.8 m), NOT the reference model's drawn depth — the reference supplies the form, the schedule supplies the dimension. §4.5.1's datum stays the true required front-yard line, so the porch is charged against the depth cap rather than hidden."
+    },
+    "roofRule": {
+     "form": "hip",
+     "minSlope": [7, 12],
+     "maxSlope": [12, 12],
+     "eaveMaxM": 7.9,
+     "clause": "4.7.2(d)",
+     "dormerMinSlope": [4, 12],
+     "dormerMaxWidthFrac": 0.5,
+     "dormerClause": "4.7.2(e)-(f)",
+     "note": "FORM from Duplex Reference (New).3dm (read 2026-08-13, units METRES): a HIP, with the third storey contained INSIDE the roof rather than expressed as a box above the wall plate. DIMENSIONS are the schedule's, not the model's — the reference is drawn at 3.6:12 (upper cap 3.12:12), roughly half of §4.7.2(d)'s minimum, so it is not a legal RM roof and its pitch was NOT taken. Drawn at the 7:12 MINIMUM, which is the shallowest legal slope and therefore the closest lawful reading of the reference's low-roof intent. §4.7.3 would let the Director vary this; that route is not modelled. §4.7.2(d) also pins the roof-to-wall line at or below the lesser of 7.9 m and the attic floor, which is what keeps a 7:12 hip under §3.4.2.2's 10.7 m: springing from the attic floor the apex lands ~10.5 m, not the ~10.8 m it would reach from a raised cornice. Run to the ridge is half the LEAST plan dimension (a hip), where the superseded gable took half the WIDTH."
+    },
+    "storeyRule": "Z&D §2 defines a BASEMENT as a space whose lower floor is less than 1.2 m below finished grade AND whose floor above is not more than 2.0 m above finished grade, and defines a STOREY to exclude a basement. The reference's slab sits at 2.3-2.6 m, so its floor above the suite is at 2.6 m — above the 2.0 m limit — which makes its suite level a STOREY, its building three storeys, and its full-plate top level a breach of §3.4.2.10. We therefore hold the principal floor at the 2.0 m maximum instead: the suite stays a basement, is not a storey, and all three storeys remain available above it. Only the stoop height changes (0.9 -> 2.0 m), which is a dimension.",
+    "notModelled": "The reference's upper-level balcony recess (28% of the frontage, set back 1.6 m) is NOT drawn. A real recess must also reduce footprint and floor area — the lesson of the §3.6 wings, where drawing a subdivision without making it real produced a phantom coverage FAIL — and that is an engine change to foot/gfa, not a render change."
+   },
+   "fsr": 0.75,
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": null,
+   "hFront": 10.7,
+   "stFront": 3,
+   "partial3": 0.5,
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.4.2.8"
+   },
+   "clHeight": "3.4.2.2",
+   "clFsr": "3.4.1.1",
+   "clPartial3": "3.4.2.10",
+   "clFront": "3.4.2.3",
+   "clSide": "3.4.2.4",
+   "clRear": "3.4.2.5",
+   "clCov": "3.4.2.6",
+   "clImperm": "3.4.2.7/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 17,
+     "clause": "3.4.1.1",
+     "snippet": "The maximum floor space ratio is 0.75.",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 17,
+     "clause": "3.4.2.7/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "tp": {
+   "label": "§3.5 Duplex + second principal building",
+   "frontFormFrom": "dx",
+   "frontFormNote": "The FRONT building of §3.5 is a duplex, so it is drawn with the §3.4 duplex's own vocabulary from `Duplex Reference (V2).3dm` — plinth, twin porticos, end bays, balconies and the two-axis opening rhythm — rather than the generic townhouse slicing. The REAR building keeps its own form and is untouched. ⚠️ This is a DRAWING choice, not a compliance one: §4.7.2 opens \"In a duplex or a duplex with secondary suite, on a site with 1 principal building\", and §3.5 puts TWO principal buildings on the site, so §4.7.2's roof pitch, covered-entry and dormer rules do NOT bind here. The form is legal — a 7:12 hip and a 1.8 m covered entry are permitted anywhere — it is simply not compelled, and the check rows must not claim §4.7.2 compliance for this pathway.",
+   "fsr": 0.85,
+   "unitCap": {
+    "max": 4,
+    "clause": "2.2.2(c)"
+   },
+   "fsrRearAllocMax": {
+    "pct": 0.25,
+    "clause": "3.5.1.1"
+   },
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "hFront": 10.7,
+   "stFront": 3,
+   "hRear": 7.7,
+   "stRear": 2,
+   "sep": 4.9,
+   "sepPairs": {
+    "frontage": 4.9,
+    "rear": 4.9,
+    "cross": 4.9,
+    "clause": "3.5.2.8"
+   },
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "clHeight": "3.5.2.2",
+   "clFsr": "3.5.1.1",
+   "clUnits": "2.2.2(c)",
+   "clUnitsCap": "2.2.2(c)",
+   "clFront": "3.5.2.3",
+   "clSide": "3.5.2.4",
+   "clRear": "3.5.2.5",
+   "clSep": "3.5.2.8",
+   "clCov": "3.5.2.6",
+   "clImperm": "3.5.2.7/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 22,
+     "clause": "3.5.1.1",
+     "amending_clause": "18(l)",
+     "snippet": "The maximum floor space ratio is 0.85 where no more than 0.25 floor",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 20,
+     "clause": "3.5.2.7/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "mc": {
+   "label": "§3.8 Multiple Conversion Dwelling",
+   "fsr": 0.75,
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": null,
+   "hFront": 9.5,
+   "stFront": 2,
+   "partial3": null,
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.8.2.8"
+   },
+   "clHeight": "3.8.2.2",
+   "clFsr": "3.8.1.1",
+   "clFront": "3.8.2.3",
+   "clSide": "3.8.2.4",
+   "clRear": "3.8.2.5",
+   "clCov": "3.8.2.6",
+   "fsrRelaxation": {
+    "fsr": 0.9,
+    "trigger": "building_pre_1940 == true",
+    "clause": "3.8.1.2/5.2",
+    "channel": "relax"
+   },
+   "clImperm": "3.8.2.7/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 23,
+     "clause": "3.8.1.2/5.2",
+     "amending_clause": "18(p)/18(q)/18(bb)",
+     "snippet": "Despite section 3.8.1.1 of this schedule, the maximum floor space ratio is",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 25,
+     "clause": "3.8.2.7/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "sn": {
+   "label": "§3.9 Seniors Supportive / Independent Living",
+   "fsr": 1.2,
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": null,
+   "hFront": 9.5,
+   "stFront": 2,
+   "partial3": null,
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.9.2.8"
+   },
+   "clHeight": "3.9.2.2",
+   "clFsr": "3.9.1.1",
+   "clFront": "3.9.2.3",
+   "clSide": "3.9.2.4",
+   "clRear": "3.9.2.5",
+   "clCov": "3.9.2.6",
+   "fsrByFrontage": {
+    "threshold_m": 12.8,
+    "at_or_above_fsr": 1.2,
+    "below_fsr": 0.9,
+    "clause": "3.9.1.1"
+   },
+   "clImperm": "3.9.2.7/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 22,
+     "clause": "3.9.1.1",
+     "amending_clause": "18(r)",
+     "snippet": "The maximum floor space ratio is:",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 28,
+     "clause": "3.9.2.7/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "r32": {
+   "label": "§3.10 Other uses",
+   "fsr": 0.75,
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": null
+   },
+   "sbCy": null,
+   "hFront": 9.5,
+   "stFront": 2,
+   "partial3": null,
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "depthRule": {
+    "pctSiteDepth": 0.4,
+    "clause": "3.10.2.6",
+    "applies_to": [
+     "dwelling_use"
+    ]
+   },
+   "rearYardNote": "No rear-yard clause in 3.10; Section 10 general provisions may govern (10.5.1 not excluded for RM-8) — interpretation gap declared.",
+   "clHeight": "3.10.2.1",
+   "clFsr": "3.10.1.1",
+   "clFront": "3.10.2.2",
+   "clSide": "3.10.2.3",
+   "clRear": null,
+   "clCov": "3.10.2.4",
+   "clImperm": "3.10.2.5/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 29,
+     "clause": "3.10.1.1",
+     "snippet": "The maximum floor space ratio is 0.75.",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    },
+    "depth": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 29,
+     "clause": "3.10.2.6",
+     "snippet": "Maximum building depth for dwelling uses",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 29,
+     "clause": "3.10.2.5/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  },
+  "tp36": {
+   "label": "§3.6 Single Detached House + second principal building",
+   "fsr": 0.85,
+   "unitCap": {
+    "max": 4,
+    "clause": "2.2.2(c)"
+   },
+   "fsrRearAllocMax": {
+    "pct": 0.25,
+    "clause": "3.6.1.1"
+   },
+   "sb": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": {
+    "front_street": 4.9,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "hFront": 9.5,
+   "stFront": 2,
+   "hRear": 7.7,
+   "stRear": 2,
+   "sep": 4.9,
+   "sepPairs": {
+    "frontage": 4.9,
+    "rear": 4.9,
+    "cross": 4.9,
+    "clause": "3.6.2.8"
+   },
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "clHeight": "3.6.2.2",
+   "clFsr": "3.6.1.1",
+   "clUnits": "2.2.2(c)",
+   "clUnitsCap": "2.2.2(c)",
+   "clFront": "3.6.2.3",
+   "clSide": "3.6.2.4",
+   "clRear": "3.6.2.5",
+   "clSep": "3.6.2.8",
+   "clCov": "3.6.2.6",
+   "clImperm": "3.6.2.7/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 22,
+     "clause": "3.6.1.1",
+     "amending_clause": "18(m)",
+     "snippet": "The maximum floor space ratio is 0.85 where no more than 0.25 floor",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 22,
+     "clause": "3.6.2.7/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   },
+   "massingForm": {
+    "kind": "stepped_wings",
+    "appliesToRole": "front",
+    "clause": "3.6.2.2",
+    "basis": "Rhino massing reference (front single detached house), read 2026-07-31. Proportions only — all dimensions derive from the lot and the §3.6 caps.",
+    "roofRule": "None. §4.7.2 binds only a duplex or duplex with secondary suite, and §4.7.3's variance power is likewise duplex-only, so no roof slope applies to a §3.6 house. §3.6.2.2(a)'s 9.5 m and 2 storeys is the governing envelope.",
+    "ridgeToStreet": true,
+    "wings": [
+     {
+      "widthFrac": 0.4,
+      "ridgeFrac": 1.0,
+      "storeyDelta": 0
+     },
+     {
+      "widthFrac": 0.37,
+      "ridgeFrac": 0.79,
+      "storeyDelta": 0
+     },
+     {
+      "widthFrac": 0.23,
+      "ridgeFrac": 0.57,
+      "storeyDelta": -1
+     }
+    ],
+    "entryAtFrac": 0.59,
+    "porch": {
+     "widthFrac": 0.6,
+     "depthFromRecess": true,
+     "canopyAboveBaseM": 2.75,
+     "canopyNote": "The canopy sat 2.30 m above the floor, which is low for a 2.85 m storey and cut through the ground-floor window heads at 3.02 m. A porch roof belongs above the window heads and near the second-floor line (base + 2.85), so 2.75 clears the glazing and reads correctly. Dimensional — a soffit height, set by the storey, not by the lot."
+    },
+    "porchNote": "Rendered, but not added to site coverage. A covered porch would ordinarily count toward §3.6.2.6 coverage measured to the extreme outer limits; coverage is far from binding on every compiled parcel, so this is a stated simplification.",
+    "valueKinds": {
+     "proportional": "Divides a given extent, so it scales: wings[].widthFrac, entryAtFrac, ridgeFrac. A wider lot should give wider wings.",
+     "dimensional": "Sized by human use, so it does NOT scale with the lot: recessM (porch depth), sideWindowSpacingM (room rhythm), windowDropM (sill height). Held in metres."
+    },
+    "recessM": 2.0,
+    "recessBasis": "Rhino reference: wings B and C sit 200 cm behind wing A's front face, holding a 285 cm porch deck with columns. Porch depth is set by use, not by lot depth — as a 0.19 depth fraction it reached 3.86 m on the deep lot, a porch the size of a room.",
+    "recessMinWingDepthM": 6.0,
+    "recessNote": "If applying the full recess would leave a secondary wing shallower than recessMinWingDepthM, the recess is reduced rather than eating the house.",
+    "sideWindowSpacingM": 6.0,
+    "sideWindowMaxPerStorey": 3,
+    "sideWindowNote": "Dimensional, not proportional — window rhythm follows rooms, not how long the wing happens to be. At one bay per 3.6 m the 19.4 m wing carried 5 bays over 2 storeys per flank, which read as an apartment block rather than a house.",
+    "windowDropM": 0.5,
+    "windowDropNote": "Windows sat at 0.55 of the storey height, which put the upper heads 0.07 m above the 6.30 m wall and into the roof, and pushed the ground-floor heads 0.62 m through the porch canopy at 2.90 m. Dropping every opening on the principal house by this amount clears the roof with 0.43 m to spare. Dimensional — a sill height, set by the room behind it."
+   },
+   "rearPlacement": {
+    "mode": "against_rear_yard",
+    "clause": "3.6.2.5",
+    "basis": "The rear principal building sits on its required 1.0 m rear yard, off the lane, rather than immediately behind the §3.6.2.8 separation. §3.6.2.5 sets a MINIMUM rear yard and no maximum, so the 8-12 m rear yard the chain solver produced was an artifact of building front-then-rear, not a requirement. Moving it back only increases the separation, so §3.6.2.8 stays satisfied."
+   },
+   "rearGarage": {
+    "requiresLane": true,
+    "widthM": 3.0,
+    "heightM": 2.3,
+    "clause": "2.2.18/2.2.16(b)",
+    "basis": "§2.2.18 requires accessory parking spaces to comply with §2.2.16(b), which places them within 7.9 m of the ultimate rear property line and at least 3.6 m from the centre line of a rear lane — a rule pushing parking toward the lane. Drawn only where the parcel declares a developed rear lane; without one there is no rear vehicle access.",
+    "notModelled": "Parking counts and stall dimensions are the Parking By-law, not this schedule. §4.1.2(i) excludes at-or-below-base-surface parking from floor area (max 7.3 m per space); FSR here is gross, so a garage can only reduce the real figure."
+   }
+  },
+  "inf": {
+   "label": "§3.7 Infill with retained building",
+   "fsr": 0.9,
+   "fsrTiers": {
+    "base": {
+     "fsr": 0.75,
+     "clause": "3.7.1.1"
+    },
+    "post_1940_retention": {
+     "fsr": 0.85,
+     "clause": "3.7.1.2",
+     "eligibility_note": "does not independently create use eligibility"
+    },
+    "pre_1940_relaxation": {
+     "fsr": 0.9,
+     "clause": "3.7.1.3/5.1",
+     "channel": "relax"
+    }
+   },
+   "fsrRearAllocMax": {
+    "pct": 0.25,
+    "clause": "3.7.1.2/5.1"
+   },
+   "sb": {
+    "front_street": null,
+    "side_flanking": 1.2,
+    "side_interior": 1.2,
+    "rear_lane": 1
+   },
+   "sbCy": null,
+   "hFront": 7.7,
+   "stFront": 2,
+   "partial2": 0.5,
+   "separation": 4.9,
+   "coverage": 0.45,
+   "imperm": 0.7,
+   "clHeight": "3.7.2.2/3.7.2.9",
+   "clFsr": "3.7.1.1/3.7.1.3/5.1",
+   "clSide": "3.7.2.3",
+   "clRear": "3.7.2.4",
+   "clSep": "3.7.2.7",
+   "clCov": "3.7.2.5",
+   "clImperm": "3.7.2.6/4.4.1",
+   "rule_locators": {
+    "fsr": {
+     "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+     "file": "reference/source-amendment-14747.pdf",
+     "page": 23,
+     "clause": "3.7.1.3/5.1",
+     "amending_clause": "18(n)/18(bb)",
+     "snippet": "Despite section 3.7.1.1 of this schedule, the maximum floor space ratio is",
+     "edition": "By-law 14747, effective June 30, 2026"
+    },
+    "impermeability": {
+     "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+     "file": "reference/source-reconstructed-2026-06-30.txt",
+     "page": 23,
+     "clause": "3.7.2.6/4.4.1",
+     "snippet": "Maximum area of impermeable materials",
+     "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+    }
+   }
+  }
+ },
+ "pathways": [
+  {
+   "id": "townhouse",
+   "cat": "Residential · within current zoning",
+   "sub": "Townhouse",
+   "name": "Townhouse (3-storey, courtyard-capable)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Direct maximum FSR 1.20 · 11.5 m/3 st · rear 10.1 m/3 st",
+   "form": "r31",
+   "fsrCap": 1.2,
+   "clauses": "2.2.3/2.2.13/3.1",
+   "note": "Current maximum FSR is 1.20; unit count is capped at 100/145 units per hectare under §3.1.1.5.",
+   "special": "UNITRANGE",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 445,
+     "clause": "3.1.2.1",
+     "label": ""
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 12.8,
+     "clause": "3.1.2.2",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.3/2.2.13/3.1",
+    "snippet": "Townhouse",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "mixed",
+   "cat": "Residential · within current zoning",
+   "sub": "Mixed-use",
+   "name": "Mixed-Use Residential (grocery or drug store, or retail store)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Direct maximum FSR 1.20 · §3.1 envelope",
+   "form": "r31",
+   "fsrCap": 1.2,
+   "clauses": "2.2.7(a)(c)/2.2.8(a)/3.1",
+   "note": "§2.2.8(a): permitted only on sites identified in Map 1 or Map 2 at the end of the schedule. Map membership is not derivable from the schedule text — Maps 1 and 2 are graphics with no site list — so it must be declared. Maps 1 and 2 depict RM-8 sites near Granville and Cartier between W 56th and W 58th, and near Oak and Laurel at W 57th; that locality is context only and does not establish membership.",
+   "special": "UNITRANGE",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 445,
+     "clause": "3.1.2.1",
+     "label": ""
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 12.8,
+     "clause": "3.1.2.2",
+     "label": ""
+    },
+    {
+     "attr": "district_map_eligible",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.8(a)",
+     "label": ""
+    },
+    {
+     "attr": "map_1_2_site",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.8(a)",
+     "label": "declare Map 1 or Map 2 membership"
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 6,
+    "clause": "2.2.8(a)",
+    "snippet": "grocery or drug store, or retail store is only permitted on sites identified in Map 1",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "mixed-ngs",
+   "cat": "Residential · within current zoning",
+   "sub": "Mixed-use",
+   "name": "Mixed-Use Residential (neighbourhood grocery store)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Direct maximum FSR 1.20 · §3.1 envelope",
+   "form": "r31",
+   "fsrCap": 1.2,
+   "clauses": "2.2.7(b)/2.2.8(b)/3.1",
+   "note": "§2.2.8(b): a mixed-use residential building with a neighbourhood grocery store is permitted on all sites — no Map 1 or Map 2 gate applies. §2.2.7 limits the non-dwelling use to a neighbourhood grocery store; adding a grocery or drug store or a retail store moves the proposal to the Map-gated pathway.",
+   "special": "UNITRANGE",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 445,
+     "clause": "3.1.2.1",
+     "label": ""
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 12.8,
+     "clause": "3.1.2.2",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 6,
+    "clause": "2.2.8(b)",
+    "snippet": "neighbourhood grocery store is permitted on all sites",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "rowhouse",
+   "cat": "Residential · within current zoning",
+   "sub": "Rowhouse",
+   "name": "Freehold Rowhouse",
+   "channel": "conditional",
+   "common": "",
+   "regime": "FSR 1.20 · 10.7 m/3 st (3rd partial ≤50%)",
+   "form": "rw",
+   "fsrCap": 1.2,
+   "clauses": "2.2.3/3.2",
+   "note": "Current maximum FSR is 1.20; §3.2.2.10 requires 3.1 m between principal buildings when more than one is permitted.",
+   "special": "UNITRANGE",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 445,
+     "clause": "3.2.2.1",
+     "label": ""
+    },
+    {
+     "attr": "frontage",
+     "op": ">=",
+     "value": 12.8,
+     "clause": "3.2.2.2",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.3/3.2",
+    "snippet": "Freehold Rowhouse",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "triplex",
+   "cat": "Residential · within current zoning",
+   "sub": "Triplex",
+   "name": "Triplex",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Direct maximum FSR 0.90 when area <445 m² or frontage <12.8 m; otherwise 0.75 · 10.7 m/3 st",
+   "form": "tx",
+   "fsrCap": 0.9,
+   "clauses": "3.3",
+   "note": "FSR is 0.90 when area is under 445 m² or frontage is under 12.8 m; otherwise 0.75 (§3.3.1.1).",
+   "special": "",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 303,
+     "clause": "3.3.2.1",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "3.3",
+    "snippet": "Triplex",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "duplex",
+   "cat": "Residential · within current zoning",
+   "sub": "Duplex family",
+   "name": "Duplex",
+   "channel": "outright",
+   "common": "",
+   "regime": "FSR 0.75 · 10.7 m/3 st (3rd partial ≤50%)",
+   "form": "dx",
+   "fsrCap": 0.75,
+   "clauses": "3.4",
+   "note": "",
+   "special": "",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 303,
+     "clause": "3.4.2.1",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "3.4",
+    "snippet": "Duplex",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "duplex-suite",
+   "cat": "Residential · within current zoning",
+   "sub": "Duplex family",
+   "name": "Duplex with Secondary Suite",
+   "channel": "conditional",
+   "common": "",
+   "regime": "FSR 0.75 · 10.7 m/3 st (3rd partial ≤50%)",
+   "form": "dx",
+   "fsrCap": 0.75,
+   "clauses": "2.2.1/3.4",
+   "note": "Max 1 suite per dwelling unit (2.2.1).",
+   "special": "",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 303,
+     "clause": "3.4.2.1",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.1/3.4",
+    "snippet": "Duplex with Secondary Suite",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "two-principal",
+   "cat": "Residential · within current zoning",
+   "sub": "Two principal buildings",
+   "name": "Duplex + rear house (two principal buildings)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "FSR 0.85 (≤0.25 to rear) · front 10.7 m/3 st · rear 7.7 m/2 st",
+   "form": "tp",
+   "fsrCap": 0.85,
+   "clauses": "2.2.2/3.5",
+   "note": "The §2.2.2(a) OR gate is computed from park/school abutment, corner status, and depth >45.7 m; current FSR is 0.85 with ≤0.25 at the rear.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 303,
+     "clause": "3.5.2.1",
+     "label": ""
+    },
+    {
+     "attr": "site_criteria_2_2_2",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.2(a)",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.2/3.5",
+    "snippet": "Duplex, in combination with another principal building",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "two-principal-sdh-front",
+   "cat": "Residential · within current zoning",
+   "sub": "Two principal buildings",
+   "name": "Single Detached House + rear principal building",
+   "channel": "conditional",
+   "common": "",
+   "regime": "FSR 0.85 (≤0.25 to rear) · front 9.5 m/2 st · rear 7.7 m/2 st",
+   "form": "tp36",
+   "fsrCap": 0.85,
+   "clauses": "2.2.2/3.6",
+   "note": "Distinct §3.6 route: front building is limited to 9.5 m / 2 storeys; current FSR is 0.85 with ≤0.25 at the rear.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 303,
+     "clause": "3.6.2.1",
+     "label": ""
+    },
+    {
+     "attr": "site_criteria_2_2_2",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.2(a)",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.2/3.6",
+    "snippet": "Single Detached House, in combination with another principal",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "infill-1940",
+   "cat": "Residential · within current zoning",
+   "sub": "Retention + infill",
+   "name": "Infill behind a pre-1940 building",
+   "channel": "relax",
+   "common": "",
+   "regime": "Site FSR 0.90 with pre-1940 retention (else 0.75/0.85) · infill 7.7 m/2 st",
+   "form": "inf",
+   "fsrCap": 0.9,
+   "clauses": "2.2.4/3.7.1.3/5.1",
+   "note": "Pre-1940 retention routes the 0.90 FSR ceiling through §5.1 as a relaxation, not a by-right density.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "building_pre_1940",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.4",
+     "label": ""
+    },
+    {
+     "attr": "site_criteria_2_2_2",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.4",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.4/3.7.1.3/5.1",
+    "snippet": "Infill Single Detached House, in combination with the retention of a",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "mcd2",
+   "cat": "Residential · within current zoning",
+   "sub": "Conversion",
+   "name": "Multiple Conversion Dwelling (2 units)",
+   "channel": "outright",
+   "common": "",
+   "regime": "Existing building · no additions (2.2.9)",
+   "form": "mc",
+   "fsrCap": 0.75,
+   "clauses": "2.2.9/3.8",
+   "note": "Outright only when every §2.2.9 condition is known and satisfied.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "has_existing_building",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.9",
+     "label": ""
+    },
+    {
+     "attr": "mcd_no_additions",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.9(a)",
+     "label": ""
+    },
+    {
+     "attr": "mcd_no_housekeeping_or_sleeping",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.9(b)",
+     "label": ""
+    },
+    {
+     "attr": "mcd_form_complies",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.9(c)",
+     "label": ""
+    },
+    {
+     "attr": "mcd_other_permits_issuable",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.9(d)",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.9/3.8",
+    "snippet": "Multiple Conversion Dwelling, containing 2 dwelling units",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "mcd",
+   "cat": "Residential · within current zoning",
+   "sub": "Conversion",
+   "name": "Multiple Conversion Dwelling (3 units)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "FSR 0.75 (0.90 with pre-1940 retention) · 9.5 m/2 st",
+   "form": "mc",
+   "fsrCap": 0.75,
+   "clauses": "2.2.10/3.8",
+   "note": "Conditional conversion requires the September 18, 2018 record, liveability/suitability review, post-1940 addition limit, no housekeeping/sleeping units, and ≤3 units.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "building_existing_2018_09_18",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.10",
+     "label": ""
+    },
+    {
+     "attr": "mcd_liveability_suitable",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.10(a)",
+     "label": ""
+    },
+    {
+     "attr": "mcd_post_1940_additions_within_5m2_exit",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.10(b)",
+     "label": ""
+    },
+    {
+     "attr": "mcd_no_housekeeping_or_sleeping",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.10(c)",
+     "label": ""
+    },
+    {
+     "attr": "mcd_units",
+     "op": "<=",
+     "value": 3,
+     "clause": "2.2.10(d)",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.10/3.8",
+    "snippet": "Multiple Conversion Dwelling, not permitted as an outright approval",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "seniors",
+   "cat": "Residential · within current zoning",
+   "sub": "Supportive",
+   "name": "Seniors Supportive / Independent Living",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Direct maximum FSR 1.20 at frontage ≥12.8 m; 0.90 below · 9.5 m/2 st",
+   "form": "sn",
+   "fsrCap": 1.2,
+   "clauses": "3.9",
+   "note": "Current FSR is 1.20 at frontage ≥12.8 m and 0.90 below (§3.9.1.1).",
+   "special": "",
+   "preds": [
+    {
+     "attr": "area",
+     "op": ">=",
+     "value": 445,
+     "clause": "3.9.2.1",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "3.9",
+    "snippet": "Seniors Supportive or Independent Living Housing",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "sdh",
+   "delegates_to": "R1-1",
+   "form_from": "tp36",
+   "cat": "Residential · within current zoning",
+   "sub": "Single detached",
+   "name": "Single Detached House (alone on site)",
+   "channel": "outright",
+   "common": "",
+   "regime": "Regulated by the R1-1 District Schedule (2.2.12)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.2.12",
+   "note": "Cross-schedule delegation: when SDH(-suite) is the only principal building, the R1-1 schedule governs entirely.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.12",
+    "snippet": "Single Detached House",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "sdh-suite",
+   "delegates_to": "R1-1",
+   "form_from": "tp36",
+   "cat": "Residential · within current zoning",
+   "sub": "Single detached",
+   "name": "Single Detached House with Secondary Suite (alone on site)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Regulated by the R1-1 District Schedule (2.2.12)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.1/2.2.12",
+   "note": "Conditional use in the RM use table; the R1-1 District Schedule supplies the density, form and placement rules.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/2.2.12",
+    "snippet": "Single Detached House with Secondary Suite",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "laneway",
+   "cat": "Residential · within current zoning",
+   "sub": "Laneway",
+   "name": "Laneway House (with SDH only)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Regulated by the R1-1 District Schedule (2.2.5)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.2.5",
+   "note": "Only in combination with an SDH(-suite) or child day care facility as the sole principal building.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "has_rear_lane",
+     "op": "==",
+     "value": true,
+     "clause": "Section 11",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.5",
+    "snippet": "Laneway House",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "lockoff",
+   "cat": "Residential · within current zoning",
+   "sub": "Lock-off",
+   "name": "Principal Dwelling Unit with Lock-Off Unit",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Within townhouse / mixed / triplex / rowhouse (2.2.11)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.2.11",
+   "note": "1 lock-off per 3 principal units (townhouse/mixed/triplex); 1 per rowhouse. Excluded from unit caps.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.2.11",
+    "snippet": "Principal Dwelling Unit with Lock-Off Unit",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "care-a",
+   "cat": "Institutional",
+   "sub": "Care",
+   "name": "Community Care / Assisted Living - Class A",
+   "channel": "outright",
+   "common": "",
+   "regime": "Complies with R1-1 regulations for this use (2.2.14)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.2.14",
+   "note": "Outright; cross-district reference to the R1-1 rules.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.2.14",
+    "snippet": "Community Care or Assisted Living Facility - Class A",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "nr-inst-0",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Ambulance Station",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Ambulance Station",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-1",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Child Day Care Facility",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Child Day Care Facility",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-2",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Child Day Care Facility Conversion Dwelling",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Child Day Care Facility Conversion Dwelling",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-3",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Church",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Church",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-4",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Community Care / Assisted Living - Class B",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Community Care or Assisted Living Facility - Class B",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-5",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Group Residence",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Group Residence",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-6",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Hospital",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Hospital",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-7",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Public Authority Use (essential)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Public Authority Use, essential in these districts",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-8",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "School - Elementary or Secondary",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "School - Elementary or Secondary",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-inst-9",
+   "cat": "Institutional",
+   "sub": "",
+   "name": "Social Service Centre",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Social Service Centre",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-cul-0",
+   "cat": "Cultural / Recreational / Agricultural",
+   "sub": "",
+   "name": "Club",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/3.10",
+    "snippet": "Club",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-cul-1",
+   "cat": "Cultural / Recreational / Agricultural",
+   "sub": "",
+   "name": "Community Centre or Neighbourhood House",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/3.10",
+    "snippet": "Community Centre or Neighbourhood House",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-cul-2",
+   "cat": "Cultural / Recreational / Agricultural",
+   "sub": "",
+   "name": "Library (with Community Centre)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§3.10 envelope",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/3.10",
+    "snippet": "Library, in combination with Community Centre",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-cul-3",
+   "cat": "Cultural / Recreational / Agricultural",
+   "sub": "",
+   "name": "Park or Playground",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/3.10",
+    "snippet": "Park or Playground",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-cul-4",
+   "cat": "Cultural / Recreational / Agricultural",
+   "sub": "",
+   "name": "Plaza",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/3.10",
+    "snippet": "Plaza",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-cul-5",
+   "cat": "Cultural / Recreational / Agricultural",
+   "sub": "",
+   "name": "Urban Farm - Class A",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 3,
+    "clause": "2.1/3.10",
+    "snippet": "Urban Farm - Class A",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-0",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Farmers' Market",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.2.15/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.2.15/3.10",
+    "snippet": "Farmers’ Market",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-1",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Grocery or Drug Store (in mixed-use, Map 1-2 sites)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.2.6/2.2.8/3.10",
+   "note": "Positive eligibility requires both an RM-8 district context and known Map 1/2 membership; unknown membership returns Data needed.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "district_map_eligible",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.8(a)",
+     "label": ""
+    },
+    {
+     "attr": "map_1_2_site",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.8(a)",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.2.6/2.2.8/3.10",
+    "snippet": "Grocery or Drug Store",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-2",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Neighbourhood Grocery Store",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Neighbourhood Grocery Store",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-3",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Public Bike Share",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Public Bike Share",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-4",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Retail Store (in mixed-use, Map 1-2 sites)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.2.6/2.2.8/3.10",
+   "note": "Positive eligibility requires both an RM-8 district context and known Map 1/2 membership; unknown membership returns Data needed.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "district_map_eligible",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.8(a)",
+     "label": ""
+    },
+    {
+     "attr": "map_1_2_site",
+     "op": "==",
+     "value": true,
+     "clause": "2.2.8(a)",
+     "label": ""
+    }
+   ],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.2.6/2.2.8/3.10",
+    "snippet": "Retail Store",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-5",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Shared E-Scooter System",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Shared E-Scooter System",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-6",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Bed and Breakfast Accommodation",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Bed and Breakfast Accommodation",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-ret-7",
+   "cat": "Retail / Service",
+   "sub": "",
+   "name": "Short Term Rental Accommodation",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Short Term Rental Accommodation",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-oth-0",
+   "cat": "Other",
+   "sub": "",
+   "name": "Public Utility",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/3.10",
+    "snippet": "Public Utility",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-oth-1",
+   "cat": "Other",
+   "sub": "",
+   "name": "Deposition or Extraction of Material",
+   "channel": "conditional",
+   "common": "",
+   "regime": "use-level",
+   "form": "r32",
+   "fsrCap": 0.75,
+   "clauses": "2.1/3.10",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 5,
+    "clause": "2.1/3.10",
+    "snippet": "Deposition or extraction of material",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   },
+   "use_kind": "non_dwelling_use"
+  },
+  {
+   "id": "nr-oth-2",
+   "cat": "Other",
+   "sub": "",
+   "name": "Accessory Building - non-townhouse family (outright)",
+   "channel": "outright",
+   "common": "",
+   "regime": "≤4.6 m high · rear 7.9 m zone · ≤48 m² · 3.7 m from residential buildings (2.2.16)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.1/2.2.16",
+   "note": "Outright accessory-building channel only; dimensional envelope remains declared uncompiled.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/2.2.16",
+    "snippet": "Accessory Buildings, customarily ancillary to any use listed in this",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "accessory-building-nonfamily-conditional",
+   "cat": "Other",
+   "sub": "Accessory",
+   "name": "Accessory Building - non-townhouse family (conditional)",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Use-table conditional fallback",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.1",
+   "note": "Separate use-table channel for accessory buildings not permitted outright.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1",
+    "snippet": "Accessory Buildings, customarily ancillary to any use listed in this",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "accessory-building-townhouse-family",
+   "cat": "Other",
+   "sub": "Accessory",
+   "name": "Accessory Building - townhouse/mixed/triplex/rowhouse",
+   "channel": "conditional",
+   "common": "",
+   "regime": "§2.2.17 accessory envelope",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.1/2.2.17",
+   "note": "Conditional channel with 30% rear-width base and Director variations up to the stated limits.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/2.2.17",
+    "snippet": "Accessory Buildings, customarily ancillary to Townhouse, Mixed-Use",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "accessory-use-outright",
+   "cat": "Other",
+   "sub": "Accessory",
+   "name": "Accessory Use ancillary to an outright use",
+   "channel": "outright",
+   "common": "",
+   "regime": "Channel follows the principal use",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.1/2.2.18",
+   "note": "Separate outright accessory-use channel.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 4,
+    "clause": "2.1/2.2.18",
+    "snippet": "Accessory Uses, customarily ancillary to any outright approval use",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "accessory-use-conditional",
+   "cat": "Other",
+   "sub": "Accessory",
+   "name": "Accessory Use ancillary to a conditional use",
+   "channel": "conditional",
+   "common": "",
+   "regime": "Channel follows the principal use",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "2.1",
+   "note": "Separate conditional accessory-use channel.",
+   "special": "",
+   "preds": [],
+   "source_locator": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+    "file": "reference/source-reconstructed-2026-06-30.txt",
+    "page": 5,
+    "clause": "2.1",
+    "snippet": "Accessory Uses, customarily ancillary to any conditional approval",
+    "edition": "Reconstructed to June 30, 2026 (By-law 14747)"
+   }
+  },
+  {
+   "id": "srp",
+   "cat": "Rezoning channels",
+   "sub": "",
+   "name": "Secured Rental Policy rezoning",
+   "channel": "rezoning",
+   "common": "",
+   "regime": "4-6 storey secured rental in transition areas (policy)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "SRP policy",
+   "note": "Layer-dependent.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "in_srp_transition_area",
+     "op": "==",
+     "value": true,
+     "clause": "SRP policy",
+     "label": ""
+    }
+   ],
+   "source_locator": null,
+   "governing_reference": "SRP policy",
+   "locator_status": "External instrument; no RM-schedule page or snippet claimed."
+  },
+  {
+   "id": "toa",
+   "cat": "Rezoning channels",
+   "sub": "",
+   "name": "Transit-Oriented Area uplift",
+   "channel": "rezoning",
+   "common": "",
+   "regime": "Provincial TOA floors by tier (B.C. Reg. 265/2023)",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "TOA legislation",
+   "note": "Layer-dependent.",
+   "special": "",
+   "preds": [
+    {
+     "attr": "toa_tier",
+     "op": "!=",
+     "value": "none",
+     "clause": "B.C. Reg. 265/2023",
+     "label": ""
+    }
+   ],
+   "source_locator": null,
+   "governing_reference": "TOA legislation",
+   "locator_status": "External instrument; no RM-schedule page or snippet claimed."
+  },
+  {
+   "id": "social",
+   "cat": "Rezoning channels",
+   "sub": "",
+   "name": "Social / supportive housing rezoning",
+   "channel": "rezoning",
+   "common": "",
+   "regime": "Policy-dependent",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "council policy",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": null,
+   "governing_reference": "council policy",
+   "locator_status": "External instrument; no RM-schedule page or snippet claimed."
+  },
+  {
+   "id": "cd1",
+   "cat": "Rezoning channels",
+   "sub": "",
+   "name": "Site-specific CD-1 rezoning",
+   "channel": "rezoning",
+   "common": "",
+   "regime": "Negotiated",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "rezoning",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": null,
+   "governing_reference": "rezoning",
+   "locator_status": "External instrument; no RM-schedule page or snippet claimed."
+  },
+  {
+   "id": "text",
+   "cat": "Legislative",
+   "sub": "",
+   "name": "Text amendment",
+   "channel": "legislative",
+   "common": "",
+   "regime": "Council legislative action",
+   "form": null,
+   "fsrCap": null,
+   "clauses": "-",
+   "note": "",
+   "special": "",
+   "preds": [],
+   "source_locator": null,
+   "governing_reference": "-",
+   "locator_status": "External instrument; no RM-schedule page or snippet claimed."
+  }
+ ],
+ "typo": {
+  "triplex": {
+   "units": 3,
+   "comp": "single",
+   "front": {
+    "slices": 1,
+    "w_u": 7.5,
+    "d": 12.5,
+    "stacked": true,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  "duplex": {
+   "units": 2,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": false,
+    "roof": "hip",
+    "storeys": 2,
+    "partial3": false
+   }
+  },
+  "duplex-suite": {
+   "units": 4,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 5.6,
+    "d": 11.5,
+    "stacked": true,
+    "roof": "hip",
+    "storeys": 2,
+    "partial3": false
+   }
+  },
+  "two-principal": {
+   "units": 3,
+   "comp": "courtyard",
+   "front": {
+    "slices": 2,
+    "w_u": 5.4,
+    "d": 11,
+    "stacked": false,
+    "roof": "hip",
+    "storeys": 2,
+    "partial3": false
+   },
+   "rear": {
+    "units": 1,
+    "w_u": 6.4,
+    "d": 7.5,
+    "roof": "flat_deck",
+    "storeys": 2
+   }
+  },
+  "seniors": {
+   "units": 4,
+   "comp": "single",
+   "front": {
+    "slices": 2,
+    "w_u": 6.4,
+    "d": 13,
+    "stacked": true,
+    "roof": "hip",
+    "storeys": 2,
+    "partial3": false
+   }
+  },
+  "two-principal-sdh-front": {
+   "units": 3,
+   "comp": "courtyard",
+   "front": {
+    "slices": 1,
+    "w_u": 8,
+    "d": 11,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 2,
+    "partial3": false
+   },
+   "rear": {
+    "units": 1,
+    "w_u": 6.4,
+    "d": 7.5,
+    "roof": "flat_deck",
+    "storeys": 2
+   }
+  }
+ },
+ "scenarios": [
+  {
+   "id": "mx_base3",
+   "pathway": "mixed",
+   "title": "Retail base + 2 residential storeys",
+   "units": 6,
+   "rental": false,
+   "comp": "single",
+   "massingFormRef": "mixed_retail_base",
+   "front": {
+    "slices": 3,
+    "w_u": 4.5,
+    "d": 20,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 3
+   },
+   "frontNote": "slices is dwellings per RESIDENTIAL floor, not entrances across the frontage: the ground floor is retail and carries two doors only, the store and the residential lobby. stacked is false because that flag drives an exterior walk-up to upper units, which a mixed-use building reaches from an internal lobby instead.",
+   "note": "Retail on the ground floor with residential above, per Guidelines 3.3. The schedule caps no non-dwelling floor area for a grocery or drug store or a retail store, so the base fills the buildable footprint."
+  },
+  {
+   "id": "mx_base3_ngs",
+   "pathway": "mixed-ngs",
+   "title": "Corner store + 2 residential storeys",
+   "units": 4,
+   "rental": false,
+   "comp": "single",
+   "massingFormRef": "ngs_corner_store",
+   "front": {
+    "slices": 2,
+    "w_u": 6.0,
+    "d": 14,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 3
+   },
+   "frontNote": "Sized for a SINGLE STANDARD LOT, not a consolidation: 11.8.2.2 caps site frontage at 15.3 m, so the seed that fits the Map 1/2 retail sites (27 m wide, 20 m deep) cannot place here at all - it returned 'No joint position fits front' on 115 W 44TH AV. slices is dwellings per residential floor, and the ground floor adds none of its own: store plus lobby, no dwelling. Dwelling units are the RESIDENTIAL STOREYS ONLY - slices x the residential band's storeys. The ground floor contributes NO units: it is the store plus lobby and circulation by owner decision (see massingForms.ngs_corner_store.commercialCapNote), so there is no ground-oriented dwelling to count and no liveability test to apply to the residual area.",
+   "note": "Same envelope as the retail variant. Z&D 11.8.2.3 caps a neighbourhood grocery store's retail and storage space at 110 m2, which is a fit-out limit inside the base rather than a massing limit. 11.8.2.2's 15.3 m site-frontage cap is NOT modelled - section 11 is on hold (register item 18) - so this scenario is offered on sites wider than 15.3 m where that clause likely forbids it."
+  },
+  {
+   "id": "th4_row",
+   "pathway": "townhouse",
+   "title": "4 townhouses · row",
+   "units": 4,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 4,
+    "w_u": 5,
+    "d": 12,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   }
+  },
+  {
+   "id": "th5_row",
+   "pathway": "townhouse",
+   "title": "5 townhouses · row",
+   "units": 5,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 5,
+    "w_u": 4.8,
+    "d": 12,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   }
+  },
+  {
+   "id": "th6_court",
+   "pathway": "townhouse",
+   "title": "6 townhouses · courtyard",
+   "units": 6,
+   "rental": false,
+   "comp": "courtyard",
+   "front": {
+    "slices": 4,
+    "w_u": 4.8,
+    "d": 11,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   },
+   "rear": {
+    "units": 2,
+    "w_u": 5,
+    "d": 7,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "th8_rental",
+   "pathway": "townhouse",
+   "title": "8 townhouses · rental courtyard",
+   "units": 8,
+   "rental": true,
+   "comp": "courtyard",
+   "front": {
+    "slices": 5,
+    "w_u": 4.6,
+    "d": 11,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   },
+   "rear": {
+    "units": 3,
+    "w_u": 4.8,
+    "d": 7,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "th12_court",
+   "pathway": "townhouse",
+   "title": "12 townhouses · courtyard",
+   "units": 12,
+   "rental": false,
+   "comp": "courtyard",
+   "front": {
+    "slices": 6,
+    "w_u": 4.5,
+    "d": 11,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   },
+   "rear": {
+    "units": 6,
+    "w_u": 4.5,
+    "d": 7,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "th12_cornerL",
+   "pathway": "townhouse",
+   "title": "12 townhouses · corner L",
+   "units": 12,
+   "rental": false,
+   "comp": "single",
+   "requiresFlankingDeclaration": true,
+   "front": {
+    "slices": 12,
+    "w_u": 4.5,
+    "d": 12,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   }
+  },
+  {
+   "id": "th8_cornerL",
+   "pathway": "townhouse",
+   "title": "8 townhouses · corner L",
+   "units": 8,
+   "rental": false,
+   "comp": "single",
+   "requiresFlankingDeclaration": true,
+   "front": {
+    "slices": 8,
+    "w_u": 4.5,
+    "d": 13,
+    "stacked": false,
+    "roof": "gable",
+    "storeys": 3
+   }
+  },
+  {
+   "id": "rw4_row",
+   "pathway": "rowhouse",
+   "title": "4 rowhouses",
+   "units": 4,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 4,
+    "w_u": 5,
+    "d": 12,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "rw5_row",
+   "pathway": "rowhouse",
+   "title": "5 rowhouses",
+   "units": 5,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 5,
+    "w_u": 4.8,
+    "d": 12,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "rw6_row",
+   "pathway": "rowhouse",
+   "title": "6 rowhouses",
+   "units": 6,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 6,
+    "w_u": 4.6,
+    "d": 11.5,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "rw3_row",
+   "pathway": "rowhouse",
+   "title": "3 rowhouses",
+   "units": 3,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 3,
+    "w_u": 4.2,
+    "d": 12,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "tx3_row",
+   "pathway": "triplex",
+   "title": "3 units · side by side",
+   "units": 3,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 3,
+    "w_u": 5.6,
+    "d": 12,
+    "stacked": false,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  },
+  {
+   "id": "tx3_stack",
+   "pathway": "triplex",
+   "title": "3 units · stacked",
+   "units": 3,
+   "rental": false,
+   "comp": "single",
+   "front": {
+    "slices": 1,
+    "w_u": 7.5,
+    "d": 12.5,
+    "stacked": true,
+    "roof": "flat_deck",
+    "storeys": 2,
+    "partial3": true
+   }
+  }
+ ],
+ "uncompiled": [
+  {
+   "scope": "Floor-area exclusions and double-height counting",
+   "governed_by": "4.1 (including 4.1.1(c))",
+   "handling": "Gross floor area is used; exclusions and tall-floor surcharge are not itemized."
+  },
+  {
+   "scope": "Lock-off ratios",
+   "governed_by": "2.2.11",
+   "handling": "Ratio is declared; principal units, lock-offs and suites require separate proposal inputs."
+  },
+  {
+   "scope": "Map 1/2 geometry and site lookup",
+   "governed_by": "2.2.8(a) and Maps 1-2",
+   "handling": "Compiled as an explicit context gate; unknown membership returns Data needed and no positive result is asserted."
+  },
+  {
+   "scope": "Impermeability and landscape measurement",
+   "governed_by": "Exact regime impermeability clauses + 4.4.1",
+   "handling": "Each regime carries clImperm; landscape/material area is not measured in the massing workbench."
+  },
+  {
+   "scope": "Basement front-yard projection",
+   "governed_by": "4.3.1",
+   "handling": "Up to 1.8 m is declared; basement/entry/porch geometry is not modeled."
+  },
+  {
+   "scope": "Building-height measurement basis and accessory roof measurement",
+   "governed_by": "Zoning and Development By-law definitions; 2.2.16(a)/2.2.17(a)",
+   "handling": "Base surface, storey, and roof-specific accessory height measurement require proposal geometry not compiled here."
+  },
+  {
+   "scope": "Site-area, form, height and separation variations",
+   "governed_by": "3.1.2.17-18; 3.2.2.11/13; 3.3.2.9/11; 3.4.2.9/11; 3.5.2.9/11; 3.6.2.9/11; 3.7.2.8/10/11",
+   "handling": "Registered as discretionary; failure of the measured base does not imply that a relaxation will be granted."
+  },
+  {
+   "scope": "Orientation-conditioned townhouse rules",
+   "governed_by": "3.1.2.13/3.1.2.14/3.1.2.16",
+   "handling": "Requires flanking-street, door-facing, entrance-grade and stair-projection inputs enumerated in context_bundle."
+  },
+  {
+   "scope": "Duplex design, natural light and glazing",
+   "governed_by": "4.6-4.7",
+   "handling": "Typology seeds are illustrative; room/window/roof/entry checks are not compiled."
+  },
+  {
+   "scope": "Retained-building massing",
+   "governed_by": "2.2.4; 3.7; 3.8; 5.1-5.2",
+   "handling": "Routes and density tiers are compiled; retained-building geometry remains unmodeled."
+  },
+  {
+   "scope": "Accessory-building dimensional envelopes",
+   "governed_by": "2.2.16-2.2.18",
+   "handling": "Outright/conditional channels are split; accessory massing and Director variations remain uncompiled."
+  },
+  {
+   "scope": "3.10 rear yard",
+   "governed_by": "Section 10 general provisions",
+   "handling": "Interpretation gap remains; the RM schedule has no §3.10 rear-yard clause."
+  },
+  {
+   "scope": "External rezoning pathways",
+   "governed_by": "SRP / TOA / Council rezoning instruments",
+   "handling": "Taxonomy retained without fabricated RM-schedule pages or snippets."
+  },
+  {
+   "scope": "SDH-alone, SDH-with-suite, laneway and Class A care form",
+   "governed_by": "2.2.5/2.2.12/2.2.14 → R1-1 District Schedule",
+   "handling": "Approval channels are separate; RM envelope is not substituted for delegated R1-1 rules."
+  },
+  {
+   "scope": "RM-8N / RM-8AN rental districts",
+   "governed_by": "Separate district schedule",
+   "handling": "Outside this family rulepack."
+  }
+ ],
+ "typo_note": "Typology seeds are our own massing choices sized to this schedule's caps: rowhouse 2 storeys + partial third; triplex is a stacked single volume (2 storeys + partial, three visual bands) (flat parapet, 10.7 m cap; sloped-roof partial-3rd seeds top out over the cap); duplex 2-storey gable (4.8.2 requires 7:12-12:12 hip/gable); two-principal rear building 2 storeys ≤7.7 m; townhouse rows 3 full storeys gable under 11.5 m.",
+ "map_1_2_sites": {
+  "clause": "2.2.8(a)",
+  "derived_from": "official schedule PDF vector layer",
+  "source_pdf_sha256": "6a601462d7be6e7f126c3423356bcf11038e8b3c5b6b1c0920944c85642e094e",
+  "source_edition": "June 2026",
+  "method": "Maps 1 and 2 carry no address list, no lot/block/plan table and no site schedule: a site is identified by a SHADED POLYGON on a drawing, which text extraction cannot reach. The shaded fills (RGB 0.482/0.565/0.635) were read out of the vector layer of pages 35-36 of the official PDF and georeferenced against City of Vancouver public-streets centrelines. Re-derive with model/extract_map_sites.py.",
+  "identification_basis": "Identification rests on polygon DIMENSIONS against the parcel fabric, not on absolute position. The four scale factors derived independently per axis per page (1.060/0.996 m per point on Map 1, 0.967/0.976 on Map 2) agree with the printed 100 m scale bar, and every shaded polygon depth matches its parcel to within 0.4 m. The absolute fix carries about 16 m of eastward label-anchor error, because street labels sit beside their centrelines rather than on them.",
+  "legend_exclusion": "Both legends read \"permitted in RM-8 district\", so no RM-8A site can qualify. Two parcels that bled into polygon edges under that 16 m tolerance, 1489 W 58TH AV and 972 W 57TH AV, are R1-1 and are excluded by the legend. That exclusion is also the check that the tolerance is not hiding a mis-assignment: the method's error mode is visible and self-disqualifying.",
+  "applies_in_workbench": "false - the workbench runs synthetic PRESETS with no civic address, so map_1_2_site stays a declaration there. Only the map adapter, which has a real parcel address, derives it.",
+  "sites": [
+   {
+    "address": "7302 GRANVILLE ST",
+    "map": 1,
+    "frontage_m": 33.41,
+    "depth_m": 58.42,
+    "area_m2": 1948.0
+   },
+   {
+    "address": "1508 W 57TH AV",
+    "map": 1,
+    "frontage_m": 30.41,
+    "depth_m": 55.57,
+    "area_m2": 1686.1
+   },
+   {
+    "address": "982 W 57TH AV",
+    "map": 2,
+    "frontage_m": 17.91,
+    "depth_m": 43.42,
+    "area_m2": 777.0
+   },
+   {
+    "address": "996 W 57TH AV",
+    "map": 2,
+    "frontage_m": 21.2,
+    "depth_m": 43.43,
+    "area_m2": 822.3
+   },
+   {
+    "address": "1010 W 57TH AV",
+    "map": 2,
+    "frontage_m": 20.23,
+    "depth_m": 46.58,
+    "area_m2": 846.3
+   },
+   {
+    "address": "1028 W 57TH AV",
+    "map": 2,
+    "frontage_m": 19.76,
+    "depth_m": 46.6,
+    "area_m2": 919.7
+   }
+  ]
+ },
+ "massingForms": {
+  "ngs_corner_store": {
+   "unitsFromResidentialArea": {
+   "avgUnitM2": 97.5,
+   "minUnits": 1,
+   "clause": "3.1.1.3(a) · 3.1.1.5",
+   "basis": "97.5 m2 carried across from RM-8A's 3.1.1.3(a) band midpoint (83-112 m2). RM-8 sets NO unit-size requirement of its own, so this is an INFERENCE, not a compiled rule: it sizes the derived unit count and nothing else. Using the RM-8A figure keeps the two districts' mixed-use forms comparable; a reviewer who wants RM-8 units sized differently should change this number, not the geometry.",
+   "countsGroundFloor": false,
+   "countsGroundFloorNote": "Only the residential BANDS are counted. The ground floor of a retail_base form is store, lobby and circulation - never a dwelling - so it contributes no units and no liveability test applies to it."
+  },
+  "kind": "retail_base",
+   "appliesToRole": "front",
+   "clause": "3.1 · 11.8.2 · Guidelines 2.2.2",
+   "basis": "Rhino massing reference `Mixed Residential (NGS) Reference.3dm` (metres), read 2026-08-11. A neighbourhood-grocery mixed-use building is a DIFFERENT TYPE from the Map 1/2 retail one, not a smaller version of it: 11.8.2.2 caps site frontage at 15.3 m so it only ever sits on a single standard lot, and 11.8.2.3 caps the store at 110 m2 so the shop is a tenancy inside the ground floor rather than a podium under the housing. PROPORTIONS ONLY - the reference block is 15.0 x 18.0 m on a 15 x 30 lot, which breaks the front and side yards, the 40% depth cap, coverage and FSR; it is stretched to fit, not reproduced.",
+   "bands": [
+    {
+     "use": "store_and_lobby",
+     "storeys": 1,
+     "insetM": 0.0,
+     "floorToFloorM": 4.2
+    },
+    {
+     "use": "residential",
+     "storeys": 2,
+     "insetM": 0.0,
+     "floorToFloorM": 3.0
+    }
+   ],
+   "corniceBandM": 0.0,
+   "corniceOversailM": 0.0,
+   "corniceNote": "No cornice band at the shop/housing junction, unlike mixed_retail_base: the upper block starts flush at 4.2 m and the SIGNAGE FASCIA (3.20-4.05 m) does that work instead. Recorded because it is the visible difference between the two types.",
+   "parapet": {
+    "mode": "fixed_clamped_to_cap",
+    "refM": 1.0,
+    "minM": 0.45,
+    "stepFracs": [
+     1.0
+    ],
+    "balconyBayFrac": 1.0,
+    "note": "The reference already fits 3.1.2.3(a): 4.2 + 6.0 + 1.0 = 11.20 m against an 11.5 m cap, so the parapet is held at its reference 1.0 m rather than inflated into the residual the way mixed_retail_base's is. It only compresses, down to minM, if a tighter cap ever applies. One step, not three - the articulation here is the plan break, not the roofline."
+   },
+   "zones": [
+    {
+     "kind": "shop",
+     "widthFrac": 0.7067
+    },
+    {
+     "kind": "lobby",
+     "widthFrac": 0.2933,
+     "frontSetbackM": 0.25
+    }
+   ],
+   "zonesNote": "Two blocks, not five: a 10.6 m shop block and a 4.4 m lobby block on a 15.0 m frontage, with the lobby block set back 0.25 m from the street. That break is the whole articulation and it expresses the use split below it - shopfront under block A, residential entrance under block B.",
+   "commercialCapM2": 110,
+   "commercialCapNote": "11.8.2.3 caps all retail AND storage space at 110 m2, wherever it sits - putting storage in a basement does not buy shop floor. DESCRIPTIVE ONLY: it sizes the drawn shop, it is NOT compiled as a check, because Z&D section 11 is on hold (register item 18). OWNER DECISION 2026-08-11: the balance of the ground floor is LOBBY AND CIRCULATION, not a dwelling. Z&D section 2 would permit a dwelling there - a mixed-use residential building needs only 'at least 1 principal dwelling unit and at least 1 non-dwelling use', and nothing requires the store to fill the floor - but on the median eligible lot the residual is about 47 m2, which is barely over section 11.3.1.2(a)'s 37 m2 minimum dwelling area and would have to carry full liveability. Taking it as lobby avoids that, and it keeps the RM-8A unit-mix rules clean: a 47 m2 unit sits below 3.1.1.3(a)'s 83-112 m2 band and would have dragged the 45% share on a building of only four units.",
+   "storefront": {
+    "onZone": "shop",
+    "bays": [
+     {
+      "kind": "display",
+      "refM": 2.95
+     },
+     {
+      "kind": "entry_retail",
+      "refM": 2.5,
+      "toGrade": true
+     },
+     {
+      "kind": "display",
+      "refM": 2.95
+     }
+    ],
+    "piersM": [
+     0.5,
+     0.5
+    ],
+    "endMarginM": [
+     0.6,
+     0.6
+    ],
+    "basePanelM": 0.45,
+    "headM": 3.1,
+    "lightModuleM": 1.5,
+    "minDisplayBayM": 1.2,
+    "fasciaM": [
+     3.2,
+     4.05
+    ],
+    "note": "Three bays measured at x 0.6-3.55, 4.05-6.55 and 7.05-10.0 within the 10.6 m shop block, piers 0.5 m. The centre bay is the shop entrance and is glazed to grade; the two display bays sit on a 0.45 m base panel. Entrance and piers are dimensional, display bays stretch - the same rule as mixed_retail_base."
+   },
+   "lobby": {
+    "onZone": "lobby",
+    "widthM": 3.4,
+    "headM": 3.35,
+    "endMarginM": [
+     0.4,
+     0.6
+    ],
+    "note": "Dimensional. A door, a stair and a mailbox wall do not scale with the lot, so the lobby is held at 3.4 m and the shop block absorbs the compression."
+   },
+   "window": {
+    "openingM": [
+     1.3,
+     1.7
+    ],
+    "sillAboveFloorM": 0.85,
+    "headAboveFloorM": 2.55,
+    "perZone": [
+     5,
+     2
+    ],
+    "sideWindowSpacingM": 6.0,
+    "sideWindowMarginM": 2.0,
+    "narrowOpeningM": 0.45,
+    "rearWindowSpacingM": 3.5,
+    "rearWindowMarginM": 2.0,
+    "note": "1.30 x 1.70 m openings - NARROWER and slightly taller than mixed_retail_base's 2.60 x 1.60, which is what makes this read as the domestic one of the two. Sill 0.85 and head 2.55 above each residential floor, the same on every elevation. Front 5 on the shop block and 2 on the lobby block; rear on a 3.5 m module (4 across 15 m, matching the reference); flanks on a 6.0 m module using the 0.45 m narrow opening the reference uses there. The reference's LEFT flank is blank, a party-wall assumption that does not hold in RM - 3.1.2.5 requires a 1.2 m side yard on both sides, so both flanks are fenestrated here."
+   },
+   "corbelCourse": {
+    "onZone": "shop",
+    "belowParapetM": 0.35,
+    "heightM": 0.2,
+    "projectionM": 0.09,
+    "note": "Over the shop block only, which is how the reference marks it."
+   },
+   "valueKinds": {
+    "proportional": [
+     "zones[].widthFrac",
+     "storefront.bays[kind=display].refM",
+     "window.perZone"
+    ],
+    "dimensional": [
+     "bands[].floorToFloorM",
+     "parapet.refM",
+     "zones[].frontSetbackM",
+     "storefront.bays[kind=entry_retail].refM",
+     "storefront.piersM",
+     "storefront.endMarginM",
+     "storefront.basePanelM",
+     "storefront.headM",
+     "storefront.fasciaM",
+     "lobby.widthM",
+     "lobby.headM",
+     "window.openingM",
+     "window.sillAboveFloorM",
+     "window.headAboveFloorM",
+     "window.narrowOpeningM",
+     "corbelCourse.*"
+    ],
+    "note": "Same split as every other RM form. The two things most likely to be got wrong here: the LOBBY is dimensional (a door and a stair), and the SHOP block is what stretches - the opposite of treating the shop as the fixed thing because it is the point of the building."
+   }
+  },
+  "mixed_retail_base": {
+   "unitsFromResidentialArea": {
+   "avgUnitM2": 97.5,
+   "minUnits": 1,
+   "clause": "3.1.1.3(a) · 3.1.1.5",
+   "basis": "97.5 m2 carried across from RM-8A's 3.1.1.3(a) band midpoint (83-112 m2). RM-8 sets NO unit-size requirement of its own, so this is an INFERENCE, not a compiled rule: it sizes the derived unit count and nothing else. Using the RM-8A figure keeps the two districts' mixed-use forms comparable; a reviewer who wants RM-8 units sized differently should change this number, not the geometry.",
+   "countsGroundFloor": false,
+   "countsGroundFloorNote": "Only the residential BANDS are counted. The ground floor of a retail_base form is store, lobby and circulation - never a dwelling - so it contributes no units and no liveability test applies to it."
+  },
+  "kind": "retail_base",
+   "appliesToRole": "front",
+   "clause": "3.1 · Guidelines 2.2.2/3.3",
+   "basis": "Rhino massing reference `Mixed Residential Reference.3dm` (metres), read 2026-08-11. Guidelines 3.3 puts retail on the ground floor with residential above, and 2.2.2 says a mixed-use residential building is 'similar to a stacked townhouse development but with a mix of dwelling and non-dwelling uses'. PROPORTIONS ONLY — every absolute size below that is marked dimensional is a human-scaled figure, and every extent is supplied by the lot and the section 3.1 caps. The reference block is 34.0 x 22.0 m and 12.45 m tall, which exceeds 3.1.2.10 (27 m width) and 3.1.2.3(a) (11.5 m); it is stretched to fit, not reproduced.",
+   "bands": [
+    {
+     "use": "retail",
+     "storeys": 1,
+     "insetM": 0.0,
+     "floorToFloorM": 4.0
+    },
+    {
+     "use": "residential",
+     "storeys": 2,
+     "insetM": 0.6,
+     "floorToFloorM": 3.0
+    }
+   ],
+   "corniceBandM": 0.45,
+   "corniceOversailM": 0.25,
+   "parapet": {
+    "mode": "residual_of_height_cap",
+    "minM": 0.45,
+    "stepFracs": [
+     0.688,
+     0.781,
+     1.0
+    ],
+    "balconyBayFrac": 0.469,
+    "note": "The reference parapet steps 1.10 / 1.25 / 1.60 m up the frontage, with the two balcony bays dropping to 0.75. Those are recorded as fractions of the TALLEST step so the roofline keeps its articulation at any height cap. The tallest step takes whatever the cap leaves after the retail storey, the cornice band and the residential storeys: on 3.1.2.3(a)'s 11.5 m that is 4.00 + 0.45 + 6.00 + 1.05 = 11.50 m exactly."
+   },
+   "zones": [
+    {
+     "kind": "solid",
+     "widthFrac": 0.2378,
+     "step": 0
+    },
+    {
+     "kind": "balcony",
+     "widthFrac": 0.1098
+    },
+    {
+     "kind": "solid",
+     "widthFrac": 0.2378,
+     "step": 1
+    },
+    {
+     "kind": "balcony",
+     "widthFrac": 0.1098
+    },
+    {
+     "kind": "solid",
+     "widthFrac": 0.3048,
+     "step": 2
+    }
+   ],
+   "zonesNote": "Three solid blocks separated by two recessed balcony bays, measured off the reference's parapet segments (7.8 / 3.6 / 7.8 / 3.6 / 10.0 m on a 32.8 m residential width). The fractions sum to 1.0 and are applied to whatever width 3.1.2.10 and the lot allow.",
+   "balconyRecessM": 1.2,
+   "storefront": {
+    "spanFrac": [
+     0.0294,
+     0.9382
+    ],
+    "bays": [
+     {
+      "kind": "display",
+      "refM": 3.4
+     },
+     {
+      "kind": "entry_retail",
+      "refM": 3.4,
+      "toGrade": true
+     },
+     {
+      "kind": "display",
+      "refM": 6.0
+     },
+     {
+      "kind": "display",
+      "refM": 6.0
+     },
+     {
+      "kind": "display",
+      "refM": 6.0
+     },
+     {
+      "kind": "entry_residential",
+      "refM": 2.0,
+      "toGrade": true
+     }
+    ],
+    "piersM": [
+     0.8,
+     1.0,
+     0.9,
+     0.9,
+     0.5
+    ],
+    "endMarginM": [
+     1.0,
+     2.1
+    ],
+    "basePanelM": 0.55,
+    "headM": 3.95,
+    "lightModuleM": 1.5,
+    "minDisplayBayM": 1.5,
+    "retailEntryAtFrac": 0.203,
+    "residentialEntryAtFrac": 0.909,
+    "note": "Six bays measured off the reference at x 1.0-4.4, 5.2-8.6, 9.6-15.6, 16.5-22.5, 23.4-29.4 and 29.9-31.9 on a 34 m frontage, with 0.8 / 1.0 / 0.9 / 0.9 / 0.5 m piers between them. The two ENTRANCE bays and the piers are dimensional - a door and a structural pier do not stretch - so they are reserved first and the four DISPLAY bays share whatever width is left, in the reference's 3.4 : 6.0 : 6.0 : 6.0 ratio. At 34 m that reproduces the reference exactly; at 3.1.2.10's 27 m cap the display bays come back to 2.29 / 4.04 / 4.04 / 4.04. A display bay narrower than minDisplayBayM is dropped rather than drawn as a slot. Lights within a bay follow a 1.5 m module: the reference runs 2 lights in the 3.4 m bays, 4 in the 6.0 m bays and 2 in the 2.0 m lobby.",
+    "rhythmNote": "The storefront rhythm is deliberately NOT aligned with the residential blocks above - piers at 0.5 / 4.8 / 9.1 / 16.05 / 22.95 / 29.65 / 32.95 against block breaks at 8.4 / 12.0 / 19.8 / 23.4. Do not 'fix' that by snapping one to the other."
+   },
+   "canopy": {
+    "widthOverBayM": 0.4,
+    "projectionM": 1.3,
+    "aboveBaseM": 3.18,
+    "thicknessM": 0.25
+   },
+   "window": {
+    "sillAboveFloorM": 0.9,
+    "headAboveFloorM": 2.5,
+    "openingM": [
+     2.6,
+     1.6
+    ],
+    "perSolidZone": [
+     2,
+     2,
+     3
+    ],
+    "sideWindowSpacingM": 5.0,
+    "sideWindowMarginM": 2.5,
+    "note": "Sill and head are the SAME on every elevation in the reference - both bands run 5.75-7.35 and 8.75-10.35, i.e. 0.90 m and 2.50 m above each residential floor - so the flanks and rear match the front by construction rather than by a separate rule. What differs is only the rhythm: the front is composed against the solid blocks (2 / 2 / 3), while the flanks and rear run a plain ~5 m module. Measured left flank y-centres 4.0 / 9.0 / 14.0 / 18.8 on a 20.8 m depth and rear x-centres 3.0 / 7.0 / 12.0 / 17.0 / 25.0 / 29.8 on a 32.8 m width; spacing 5.0 with a 2.5 m end margin, taken with floor() rather than round(), reproduces those counts exactly; the reference also carries an 8 m gap across the rear for a service core that is not modelled. Spacing and margin are dimensional - a room rhythm, not a fraction of the wall - mirroring tp36's sideWindowSpacingM.",
+    "retailFaceNote": "Storefront glazing is FRONT ONLY in the reference (6 of 6 bays on the street face, none on the flanks or rear), so the retail base stays solid on the other three sides. Only the residential storeys are fenestrated all round."
+   },
+   "valueKinds": {
+    "proportional": [
+     "zones[].widthFrac",
+     "storefront.glazedFrac",
+     "storefront.retailEntryAtFrac",
+     "storefront.residentialEntryAtFrac",
+     "parapet.stepFracs",
+     "parapet.balconyBayFrac"
+    ],
+    "dimensional": [
+     "bands[].floorToFloorM",
+     "bands[].insetM",
+     "corniceBandM",
+     "corniceOversailM",
+     "balconyRecessM",
+     "storefront.basePanelM",
+     "storefront.headM",
+     "canopy.projectionM",
+     "canopy.aboveBaseM",
+     "canopy.thicknessM",
+     "window.sillAboveFloorM",
+     "window.headAboveFloorM",
+     "parapet.minM"
+    ],
+    "note": "The split that the 3.6 house cost us once already: a fraction divides whatever extent the lot gives, a metre figure is set by a human body or a storey and must never scale. Floor-to-floor heights, sill and head heights, the balcony recess and the canopy projection are all the second kind."
+   }
+  }
+ },
+ "context_bundle": {
+  "retail_map_site_derivation": {
+   "clause": "2.2.8(a)",
+   "derived_attr": "map_1_2_site",
+   "any_of": [
+    {
+     "attr": "address",
+     "op": "in",
+     "value": [
+      "7302 GRANVILLE ST",
+      "1508 W 57TH AV",
+      "982 W 57TH AV",
+      "996 W 57TH AV",
+      "1010 W 57TH AV",
+      "1028 W 57TH AV"
+     ],
+     "source": "schedule Map 1/2 shaded polygons, vector-extracted"
+    }
+   ],
+   "unknown_handling": "A parcel with a known address that is not in the list derives FALSE, not Data needed: absence from the shaded set is a determination, not a gap. Only a parcel with no address at all returns unknown."
+  },
+  "two_principal_and_infill_site_gate": {
+   "clauses": "2.2.2(a)/2.2.4",
+   "derived_attr": "site_criteria_2_2_2",
+   "any_of": [
+    {
+     "attr": "abuts_park_or_school",
+     "op": "==",
+     "value": true,
+     "source": "neighbour context"
+    },
+    {
+     "attr": "is_corner",
+     "op": "==",
+     "value": true,
+     "source": "parcel geometry"
+    },
+    {
+     "attr": "depth",
+     "op": ">",
+     "value": 45.7,
+     "source": "parcel geometry"
+    }
+   ],
+   "unknown_handling": "If no known limb is true and any limb is unknown, return Data needed."
+  },
+  "retail_map_gate": {
+   "clause": "2.2.8(a)",
+   "all_of": [
+    "district_map_eligible",
+    "map_1_2_site"
+   ],
+   "unknown_handling": "Unknown map membership returns Data needed; RM-8A district eligibility is false because Maps 1 and 2 identify RM-8 sites."
+  },
+  "orientation_inputs": {
+   "clauses": "3.1.2.13/3.1.2.14/3.1.2.16",
+   "inputs": [
+    "flanking_street_side_yard",
+    "front_doors_face_flanking_street",
+    "entrance_grade_and_stair_projection"
+   ],
+   "unknown_handling": "Base envelope only; orientation-conditioned result is Data needed until typology inputs are supplied."
+  }
+ },
+ "_vendored": "from decoding-urban-form-vancouver districts/rm-family/model/district-rm-8.json (2026-08-06). Source of truth lives there; do not edit here — re-copy to update."
+}

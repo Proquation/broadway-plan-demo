@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "updated": "2026-10-27",
+  "statuses": [
+    "registered",
+    "prototype",
+    "under-review",
+    "reviewed",
+    "map-integrated",
+    "deferred"
+  ],
+  "units": [
+    {
+      "id": "r1-1",
+      "members": [
+        "R1-1"
+      ],
+      "status": [
+        "prototype",
+        "map-integrated"
+      ],
+      "workbench": "districts/r1-1/R1-1_Workbench_v1.html"
+    },
+    {
+      "id": "rt-family",
+      "members": [
+        "RT-7",
+        "RT-9"
+      ],
+      "status": [
+        "prototype",
+        "under-review",
+        "map-integrated"
+      ],
+      "workbench": "districts/rt-family/RT_Family_Workbench_v1.html"
+    },
+    {
+      "id": "rm-family",
+      "members": [
+        "RM-8",
+        "RM-8A"
+      ],
+      "status": [
+        "prototype",
+        "under-review",
+        "map-integrated"
+      ],
+      "workbench": "districts/rm-family/RM_Family_Workbench_v1.html"
+    },
+    {
+      "id": "i-2",
+      "members": [
+        "I-2"
+      ],
+      "status": [
+        "prototype",
+        "map-integrated"
+      ],
+      "workbench": "districts/i-2/I-2_Workbench_v1.html",
+      "note": "Wired into the Map Explorer 2026-10-27 (apps/map-explorer/static/i2.js over the vendored core, labelled prototype in the panel and plan tooltips). Map 1 sub-area is not digitized, so the map routes conservatively until it is declared; the floor-area ledger is not run on the map."
+    },
+    {
+      "id": "dd",
+      "members": [
+        "DD"
+      ],
+      "status": [
+        "prototype",
+        "under-review"
+      ],
+      "workbench": "districts/dd/DD_ViewCone_Probe_v2.html",
+      "note": "Active PI workstream alongside Map Explorer planning mode."
+    },
+    {
+      "id": "c-2-family",
+      "members": [
+        "C-2",
+        "C-2A",
+        "C-2B",
+        "C-2C",
+        "C-2C1"
+      ],
+      "status": [
+        "prototype",
+        "under-review",
+        "map-integrated"
+      ],
+      "note": "C-2 and C-2C rulepacks under active RA regulatory review. C-2A, C-2B and C-2C1 are unverified draft prototypes (May 2026 schedules; rulepack, workbench and tests restored 2026-10-02 from archive/c2-conrad-2026-08; wired into the Map Explorer 2026-10-27 with the workbench facade, labelled under review in the panel and plan tooltips, as C-2 is labelled under RA review). Pending before they count as verified: byte-verify the official PDFs against districts/sources.lock.json, Card A reconciliation of clause labels, Card B independent review for C-2B and C-2C1, author sign-off.",
+      "workbenches": [
+        {
+          "label": "C-2",
+          "path": "districts/c-2-family/c-2/C-2_Workbench_v1.html"
+        },
+        {
+          "label": "C-2A",
+          "path": "districts/c-2-family/c-2a/C-2A_Workbench_v1.html",
+          "draft": true
+        },
+        {
+          "label": "C-2B",
+          "path": "districts/c-2-family/c-2b/C-2B_Workbench_v1.html",
+          "draft": true
+        },
+        {
+          "label": "C-2C",
+          "path": "districts/c-2-family/c-2c/C-2C_Workbench_v1.html"
+        },
+        {
+          "label": "C-2C1",
+          "path": "districts/c-2-family/c-2c1/C-2C1_Workbench_v1.html",
+          "draft": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1899 @@
+{
+  "district": "RT-7",
+  "source": {
+    "title": "RT-7 District Schedule",
+    "edition": "June 2026",
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+    "fetched": "2026-07-14",
+    "compiled": "2026-07-14",
+    "retrieval_method": "direct official PDF, HTTP 200, Safari 18.5 UA, cache-busting query; pdftotext -layout",
+    "pdf_sha256": "d67057c6494c7fdac02d7aeea555afe0788c1cc1431be2259cc2b32776cd501a",
+    "text_sha256": "2eb015af17d4cd1b3340233fe442562bb58e9dc57a9bb89f2803add8f39edc9d",
+    "text_lock": "reference/source-rt-7.txt"
+  },
+  "meta": {
+    "source": "RT-7 District Schedule (June 2026); Section 10 checked for yard defaults (10.5.1 excludes RT-7/RT-9)",
+    "commonality": "No application-volume data compiled for RT-7; common ratings left blank rather than guessed.",
+    "disclaimer": "Current June 2026 district schedule compiled. External policies, design guidelines, Parking By-law, delegated R1-1 care rules, and detailed floor-area exclusions remain explicitly uncompiled. Research demo, not a permitting basis.",
+    "notes": [
+      "RT-7 has no Laneway House use; generic Infill routes by site total: §3.1 at 3+ units, §3.2 below 3.",
+      "Section 3.2 has no numeric rear-yard minimum; Section 10.5.1 excludes RT-7 and RT-9.",
+      "No unit-eligibility frontage minimum occurs in the June 2026 schedule.",
+      "RT-7 alone has the §3.2.1.2 185 m² permitted-floor-area floor."
+    ],
+    "engine_requirements": [
+      "§3.1 FSR is a flat measured cap of 1.00; there are no Director-may density lift routes in June 2026.",
+      "§3.1.1.2 caps non-100%-rental schemes at 6 units and 100%-residential-rental schemes at 8; §3.1.1.3 permits one registered-owner-occupied unit in the rental case.",
+      "Unit eligibility uses site area only: 3 units max 463 m²; 4-6 min 280 m²; 7-8 min 557 m²; no frontage gates.",
+      "Dynamic Infill and conditional MCD routes require site_total_units; unknown must produce Data needed.",
+      "Rear-height lift requires has_developed_secondary_access independent of lane presence; unknown must produce Data needed.",
+      "§3.2 proportional side yard uses legal site width, not frontage; unknown site width must produce Data needed.",
+      "§3.2 permitted floor area is max(0.60 × site area, 185 m²)."
+    ],
+    "rulepack_metadata": {
+      "section_3_1_comparison": {
+        "claim": "not verbatim-identical",
+        "regulatory_effect": "same measured numbers and tenure caps",
+        "differences": [
+          "§3.1.2.1 area glyph: RT-7 uses m2; RT-9 uses m² for 463.",
+          "§3.1.2.2(a) area glyph: RT-7 uses m²; RT-9 uses m2 for 557.",
+          "RT-7 numbers corner-depth, separation-measurement, and other-regulation discretion as §§3.1.3, 3.1.3.1, 3.1.3.2; RT-9 uses §§3.1.2.12, 3.1.2.13, 3.1.2.14."
+        ]
+      },
+      "negative_retests": {
+        "frontage_gates": {
+          "result": "absent",
+          "edition": "June 2026"
+        },
+        "section_3_2_rear_yard_minimum": {
+          "result": "absent",
+          "edition": "June 2026",
+          "diagram_caveat": "diagram label has no numeric governing provision"
+        }
+      }
+    }
+  },
+  "attr_label": {
+    "area": "Site area (m²)",
+    "frontage": "Frontage (m)",
+    "has_rear_lane": "Rear lane present (not a secondary-access proxy)",
+    "is_corner": "Corner lot",
+    "has_character_house": "Character house present",
+    "has_existing_building": "Existing dwelling on site",
+    "shape_regular": "Regular shape",
+    "front_yard_avg_m": "Adjacent front yards, average (m)",
+    "in_srp_transition_area": "In SRP transition area (layer)",
+    "toa_tier": "TOA tier (layer)",
+    "unit_range": "Unit eligibility range",
+    "site_width_m": "Legal site width (m)",
+    "has_developed_secondary_access": "Developed secondary access"
+  },
+  "regimes": {
+    "r31": {
+      "label": "§3.1 Multiple dwelling · infill ≥3 units · conversion ≥3 units",
+      "fsr": 1,
+      "unitLadder": [
+        {
+          "unitsMin": 3,
+          "unitsMax": 3,
+          "siteMin": null,
+          "siteMax": 463,
+          "frontageMin": null,
+          "rentalOnly": false,
+          "clauses": [
+            "3.1.2.1",
+            "3.1.2.2(c)"
+          ]
+        },
+        {
+          "unitsMin": 4,
+          "unitsMax": 6,
+          "siteMin": 280,
+          "siteMax": null,
+          "frontageMin": null,
+          "rentalOnly": false,
+          "clauses": [
+            "3.1.2.2(b)"
+          ]
+        },
+        {
+          "unitsMin": 7,
+          "unitsMax": 8,
+          "siteMin": 557,
+          "siteMax": null,
+          "frontageMin": null,
+          "rentalOnly": true,
+          "clauses": [
+            "3.1.2.2(a)",
+            "3.1.1.2"
+          ]
+        }
+      ],
+      "strataMax": 6,
+      "rentalMax": 8,
+      "sb": {
+        "front_street": 4.9,
+        "side_flanking": 1.2,
+        "side_interior": 1.2,
+        "rear_lane": 10.7
+      },
+      "sbCy": {
+        "front_street": 4.9,
+        "side_flanking": 1.2,
+        "side_interior": 1.2,
+        "rear_lane": 0.9
+      },
+      "hFront": 11.5,
+      "stFront": 3,
+      "hRear": 8.5,
+      "stRear": 2,
+      "rearLift": {
+        "areaLt": 306,
+        "orNoSecondaryAccess": true,
+        "h": 11.5,
+        "st": 3,
+        "clause": "3.1.2.11",
+        "accessAttr": "has_developed_secondary_access",
+        "accessBranches": {
+          "false": "lift",
+          "true": "base",
+          "unknown": "data_needed"
+        },
+        "unknown": "data_needed"
+      },
+      "sep": 6.1,
+      "sepPairs": {
+        "frontage": 2.4,
+        "rear": 2.4,
+        "cross": 6.1,
+        "clause": "3.1.2.10",
+        "execution": {
+          "frontage": "uncompiled",
+          "rear": "uncompiled",
+          "cross": "measured"
+        },
+        "uncompiled_reason": "Canonical scenarios model only one frontage building and one rear building; same-band pairs are not silently treated as passed."
+      },
+      "minSiteDepthCourtyard": 33.5,
+      "clMinSiteDepthCourtyard": "3.1.2.3(a)",
+      "depthMax": 19.8,
+      "widthMax": 17.4,
+      "coverage": null,
+      "clHeight": "3.1.2.4",
+      "clYards": "3.1.2.5-7",
+      "clFsr": "3.1.1.1",
+      "clDepth": "3.1.2.8",
+      "clWidth": "3.1.2.9",
+      "clSep": "3.1.2.10(c)",
+      "clUnits": "3.1.2.1-2",
+      "clUnitsCap": "3.1.1.2",
+      "clFront": "3.1.2.5",
+      "clSide": "3.1.2.6",
+      "clRear": "3.1.2.7",
+      "clDims": "3.1.2.8-9",
+      "tenureRule": {
+        "kind": "measured",
+        "clause": "3.1.1.2",
+        "rental_definition": "100% residential rental tenure",
+        "rental_max": 8,
+        "other_tenure_max": 6,
+        "registered_owner_exception": {
+          "max_units": 1,
+          "clause": "3.1.1.3"
+        }
+      },
+      "source_locators": {
+        "fsr": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 7,
+          "clause": "3.1.1.1",
+          "snippet": "The maximum floor space ratio is 1.00."
+        },
+        "tenure": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 7,
+          "clause": "3.1.1.2",
+          "snippet": "If the form of tenure for the residential floor area:"
+        },
+        "owner_exception": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 7,
+          "clause": "3.1.1.3",
+          "snippet": "1 of the dwelling units may be occupied by a registered owner of the site."
+        },
+        "site_area_3": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 7,
+          "clause": "3.1.2.1",
+          "snippet": "Maximum site area for a site containing a combined total of 3"
+        },
+        "site_area_4_8": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 7,
+          "clause": "3.1.2.2",
+          "snippet": "Minimum site area for a site containing a combined total of:"
+        },
+        "courtyard_depth": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 7,
+          "clause": "3.1.2.3",
+          "snippet": "Minimum site depth for:"
+        },
+        "height": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.4",
+          "snippet": "(a) rear buildings 8.5 m and 2 storeys (b) all other buildings 11.5 m and 3 storeys"
+        },
+        "front_yard": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.5",
+          "snippet": "Minimum front yard depth"
+        },
+        "side_yard": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.6",
+          "snippet": "Minimum side yard width"
+        },
+        "rear_yard": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.7",
+          "snippet": "Minimum rear yard depth for:"
+        },
+        "building_depth": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.8",
+          "snippet": "Maximum building depth"
+        },
+        "building_width": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.9",
+          "snippet": "Maximum building width"
+        },
+        "separations": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.10",
+          "snippet": "Minimum separation between:"
+        },
+        "rear_height_lift": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 8,
+          "clause": "3.1.2.11",
+          "snippet": "no developed secondary access"
+        },
+        "corner_depth_discretion": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 9,
+          "clause": "3.1.3",
+          "snippet": "For corner sites, the Director of Planning may"
+        },
+        "separation_measurement": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 9,
+          "clause": "3.1.3.1",
+          "snippet": "Minimum separation between buildings must be"
+        },
+        "yards_depth_discretion": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 9,
+          "clause": "3.1.3.2",
+          "snippet": "For multiple conversion dwelling containing 3 or"
+        }
+      }
+    },
+    "r32": {
+      "label": "§3.2 Other uses",
+      "fsr": 0.6,
+      "floorAreaFloorM2": 185,
+      "clFloorAreaFloor": "3.2.1.2",
+      "sb": {
+        "front_street": null,
+        "side_flanking": null,
+        "side_interior": null,
+        "rear_lane": null
+      },
+      "sbFrontRule": {
+        "kind": "contextual_avg_adjacent",
+        "declaredAttr": "front_yard_avg_m",
+        "cornerRule": "where the site is adjacent to a flanking street or lane, the depth must equal the single adjacent site",
+        "clause": "3.2.2.2",
+        "edgeCases": {
+          "vacant": "use next adjacent non-vacant site",
+          "different_street": "exclude",
+          "street_or_lane_intervention": "exclude",
+          "director_accepted_anomaly": "exclude",
+          "flanking": "use the single adjacent site"
+        }
+      },
+      "sideRule": {
+        "widthThreshold": 15,
+        "pctIfLe": 0.1,
+        "fixedIfOver": 1.5,
+        "clause": "3.2.2.3",
+        "measurementBasis": "site_width",
+        "declaredAttr": "site_width_m",
+        "unknown": "data_needed"
+      },
+      "rearYard": null,
+      "rearYardNote": "No numeric rear-yard minimum exists in RT-7 §3.2; the diagram label supplies no value and Section 10.5.1 excludes RT-7/RT-9.",
+      "sbCy": null,
+      "hFront": 10.7,
+      "stFront": 3,
+      "partial3": null,
+      "coverage": 0.45,
+      "imperm": null,
+      "depthRule": {
+        "pctSiteDepth": 0.5,
+        "clause": "3.2.2.5"
+      },
+      "clHeight": "3.2.2.1",
+      "clYards": "3.2.2.2-3",
+      "clFsr": "3.2.1.1",
+      "clCov": "3.2.2.4",
+      "clFront": "3.2.2.2",
+      "clSide": "3.2.2.3",
+      "clRear": null,
+      "source_locators": {
+        "fsr": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.1.1",
+          "snippet": "The maximum floor space ratio is 0.60."
+        },
+        "floor_area_floor": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.1.2",
+          "snippet": "the maximum permitted floor area is 185 m2."
+        },
+        "height": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.1",
+          "snippet": "Maximum building height 10.7 m and 3 storeys"
+        },
+        "front_yard": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.2",
+          "snippet": "Minimum front yard depth"
+        },
+        "side_yard": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.3",
+          "snippet": "Minimum side yard width where the site width:"
+        },
+        "coverage": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.4",
+          "snippet": "Maximum site coverage for all buildings"
+        },
+        "depth": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.5",
+          "snippet": "Maximum building depth 50% of the site depth"
+        },
+        "front_context": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.6",
+          "snippet": "Despite the minimum front yard depth in"
+        },
+        "shallow_discretion": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2.2.7",
+          "snippet": "the Director of Planning may decrease the minimum front yard"
+        },
+        "rear_yard_negative": {
+          "lock": "reference/source-rt-7.txt",
+          "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+          "edition": "June 2026",
+          "page": 11,
+          "clause": "3.2",
+          "snippet": "Uses not regulated by section 3.1 of this schedule are subject to the following regulations."
+        }
+      }
+    }
+  },
+  "pathways": [
+    {
+      "id": "sdh",
+      "cat": "Residential · within current zoning",
+      "sub": "Single detached",
+      "name": "Single Detached House",
+      "channel": "outright",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": true,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Single Detached House"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "sdh-suite",
+      "cat": "Residential · within current zoning",
+      "sub": "Single detached",
+      "name": "Single Detached House with Secondary Suite",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": true,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Single Detached House with Secondary Suite"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "duplex",
+      "cat": "Residential · within current zoning",
+      "sub": "Duplex",
+      "name": "Duplex",
+      "channel": "outright",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": true,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Duplex"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "duplex-suite",
+      "cat": "Residential · within current zoning",
+      "sub": "Duplex",
+      "name": "Duplex with Secondary Suite",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": true,
+      "clauses": "2.1/2.2.1-2.2.3/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Duplex with Secondary Suite"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "mplx",
+      "cat": "Residential · within current zoning",
+      "sub": "Multiplex",
+      "name": "Multiple Dwelling",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.1; flat FSR 1.00; 6 units unless 100% residential rental (8)",
+      "form": "r31",
+      "geometry_model": true,
+      "clauses": "2.1/2.2.2-2.2.3/2.2.7/3.1",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Multiple Dwelling"
+      },
+      "fsrCap": 1,
+      "discretion": {
+        "kind": "discretionary",
+        "clause": "2.2.7",
+        "scope": "more than 1 principal building on a site"
+      }
+    },
+    {
+      "id": "infill",
+      "cat": "Residential · within current zoning",
+      "sub": "Infill",
+      "name": "Infill",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.1 at 3+ total units; §3.2 below 3 total units",
+      "form": "dynamic",
+      "geometry_model": false,
+      "clauses": "2.1/2.2.2-2.2.3/3.1|3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Infill"
+      },
+      "routing": {
+        "kind": "unit_count",
+        "unit_count_attr": "site_total_units",
+        "branches": [
+          {
+            "when": "site_total_units >= 3",
+            "form": "r31"
+          },
+          {
+            "when": "site_total_units < 3",
+            "form": "r32"
+          }
+        ],
+        "unknown": "data_needed"
+      }
+    },
+    {
+      "id": "mcd2",
+      "cat": "Residential · conversion",
+      "sub": "Conversion",
+      "name": "Multiple Conversion Dwelling, containing 2 dwelling units",
+      "channel": "outright",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.2.5",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Multiple Conversion Dwelling, containing 2 dwelling units"
+      },
+      "fsrCap": 0.6,
+      "approval_conditions": [
+        {
+          "kind": "declared",
+          "clause": "2.2.5(a)",
+          "condition": "no additions to the building"
+        },
+        {
+          "kind": "declared",
+          "clause": "2.2.5(b)",
+          "condition": "no housekeeping or sleeping units created"
+        },
+        {
+          "kind": "delegated",
+          "clause": "2.2.5(c)",
+          "condition": "requisite permits under other building design, construction and safety by-laws are issuable"
+        }
+      ]
+    },
+    {
+      "id": "mcd",
+      "cat": "Residential · conversion",
+      "sub": "Conversion",
+      "name": "Multiple Conversion Dwelling, not permitted as an outright approval use",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.1 at 3+ total units; §3.2 below 3 total units",
+      "form": "dynamic",
+      "geometry_model": false,
+      "clauses": "2.1/2.2.6/3.1|3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Multiple Conversion Dwelling, not permitted as an outright approval"
+      },
+      "routing": {
+        "kind": "unit_count",
+        "unit_count_attr": "site_total_units",
+        "branches": [
+          {
+            "when": "site_total_units >= 3",
+            "form": "r31"
+          },
+          {
+            "when": "site_total_units < 3",
+            "form": "r32"
+          }
+        ],
+        "unknown": "data_needed"
+      },
+      "approval_conditions": [
+        {
+          "kind": "discretionary",
+          "clause": "2.2.6",
+          "condition": "no housekeeping or sleeping units"
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "cat": "Residential · within current zoning",
+      "sub": "Mixed use",
+      "name": "Mixed-Use Residential Building",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.2.4/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Mixed-Use Residential Building"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "seniors",
+      "cat": "Residential · within current zoning",
+      "sub": "Seniors",
+      "name": "Seniors Supportive or Independent Living Housing",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Seniors Supportive or Independent Living Housing"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "care-a",
+      "cat": "Institutional",
+      "sub": "Care",
+      "name": "Community Care or Assisted Living Facility - Class A",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.2.8",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Community Care or Assisted Living Facility - Class A"
+      },
+      "fsrCap": 0.6,
+      "delegation": {
+        "kind": "delegated",
+        "to": "R1-1 district schedule",
+        "clause": "2.2.8",
+        "execution": "uncompiled_data_needed"
+      }
+    },
+    {
+      "id": "nr-inst-0",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Ambulance Station",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Ambulance Station"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-1",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Child Day Care Facility",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Child Day Care Facility"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-2",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Child Day Care Facility Conversion Dwelling",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.2.12",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Child Day Care Facility Conversion Dwelling"
+      },
+      "fsrCap": 0.6,
+      "delegation": {
+        "kind": "delegated",
+        "to": "single detached house or single detached house with secondary suite regulations",
+        "clause": "2.2.12"
+      }
+    },
+    {
+      "id": "nr-inst-3",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Church",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Church"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-4",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Community Care or Assisted Living Facility - Class B",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Community Care or Assisted Living Facility - Class B"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-5",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Group Residence",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Group Residence"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-6",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Hospital",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Hospital"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-7",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Public Authority Use, essential in this district",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Public Authority Use, essential in this district"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-8",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "School - Elementary or Secondary",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "School - Elementary or Secondary"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-inst-9",
+      "cat": "Institutional",
+      "sub": "Other",
+      "name": "Social Service Centre",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Social Service Centre"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-cul-0",
+      "cat": "Cultural and recreational",
+      "sub": "Other",
+      "name": "Community Centre or Neighbourhood House",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Community Centre or Neighbourhood House"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-cul-1",
+      "cat": "Cultural and recreational",
+      "sub": "Other",
+      "name": "Library, in combination with Community Centre",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Library, in combination with Community Centre"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-cul-2",
+      "cat": "Cultural and recreational",
+      "sub": "Other",
+      "name": "Park or Playground",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Park or Playground"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-cul-3",
+      "cat": "Agricultural",
+      "sub": "Other",
+      "name": "Urban Farm - Class A",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 2,
+        "clause": "2.1",
+        "snippet": "Urban Farm - Class A"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-ret-0",
+      "cat": "Retail",
+      "sub": "Other",
+      "name": "Farmers’ Market",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.2.9",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Farmers’ Market"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-ret-1",
+      "cat": "Retail",
+      "sub": "Other",
+      "name": "Neighbourhood Grocery Store",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Neighbourhood Grocery Store"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-ret-2",
+      "cat": "Retail",
+      "sub": "Other",
+      "name": "Public Bike Share",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Public Bike Share"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-ret-3",
+      "cat": "Retail",
+      "sub": "Other",
+      "name": "Shared E-Scooter System",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Shared E-Scooter System"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-ret-4",
+      "cat": "Service",
+      "sub": "Other",
+      "name": "Bed and Breakfast Accommodation",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Bed and Breakfast Accommodation"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-ret-5",
+      "cat": "Service",
+      "sub": "Other",
+      "name": "Short Term Rental Accommodation",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Short Term Rental Accommodation"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-oth-0",
+      "cat": "Office",
+      "sub": "Other",
+      "name": "Temporary Sales Office",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Temporary Sales Office"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-oth-1",
+      "cat": "Utility and communication",
+      "sub": "Other",
+      "name": "Public Utility",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Public Utility"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "nr-oth-2",
+      "cat": "Accessory and other",
+      "sub": "Other",
+      "name": "Deposition or extraction of material, which alters the configuration of the land",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Deposition or extraction of material, which alters the configuration of"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "accessory-building-outright",
+      "cat": "Accessory and other",
+      "sub": "Accessory",
+      "name": "Accessory Buildings, customarily ancillary to any use listed in section 2.1",
+      "channel": "outright",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/2.2.10-2.2.11/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Accessory Buildings, customarily ancillary to any use listed in this"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "accessory-building-conditional",
+      "cat": "Accessory and other",
+      "sub": "Accessory",
+      "name": "Accessory Buildings, not permitted as an outright approval use",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/2.2.10-2.2.11/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "section 2.1 and not permitted as an outright approval use"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "accessory-use-outright",
+      "cat": "Accessory and other",
+      "sub": "Accessory",
+      "name": "Accessory Uses, ancillary to an outright approval use",
+      "channel": "outright",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Accessory Uses, customarily ancillary to any outright approval use"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "accessory-use-conditional",
+      "cat": "Accessory and other",
+      "sub": "Accessory",
+      "name": "Accessory Uses, ancillary to a conditional approval use",
+      "channel": "conditional",
+      "common": "",
+      "regime": "§3.2; FSR 0.60",
+      "form": "r32",
+      "geometry_model": false,
+      "clauses": "2.1/3.2",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 3,
+        "clause": "2.1",
+        "snippet": "Accessory Uses, customarily ancillary to any conditional approval"
+      },
+      "fsrCap": 0.6
+    },
+    {
+      "id": "srp",
+      "cat": "Rezoning channels",
+      "sub": "",
+      "name": "Secured Rental Policy rezoning",
+      "channel": "rezoning",
+      "common": "",
+      "regime": "4-6 storey secured rental in transition areas (policy)",
+      "form": null,
+      "fsrCap": null,
+      "clauses": "SRP policy",
+      "note": "Layer-dependent: requires the site to fall in an SRP transition area.",
+      "special": "",
+      "preds": [
+        {
+          "attr": "in_srp_transition_area",
+          "op": "==",
+          "value": true,
+          "clause": "SRP policy",
+          "label": ""
+        }
+      ],
+      "provenance_scope": "external_policy_uncompiled"
+    },
+    {
+      "id": "toa",
+      "cat": "Rezoning channels",
+      "sub": "",
+      "name": "Transit-Oriented Area uplift",
+      "channel": "rezoning",
+      "common": "",
+      "regime": "Provincial TOA floors by tier (B.C. Reg. 265/2023)",
+      "form": null,
+      "fsrCap": null,
+      "clauses": "TOA legislation",
+      "note": "Layer-dependent: requires a TOA tier.",
+      "special": "",
+      "preds": [
+        {
+          "attr": "toa_tier",
+          "op": "!=",
+          "value": "none",
+          "clause": "B.C. Reg. 265/2023",
+          "label": ""
+        }
+      ],
+      "provenance_scope": "external_policy_uncompiled"
+    },
+    {
+      "id": "social",
+      "cat": "Rezoning channels",
+      "sub": "",
+      "name": "Social / supportive housing rezoning",
+      "channel": "rezoning",
+      "common": "",
+      "regime": "Policy-dependent",
+      "form": null,
+      "fsrCap": null,
+      "clauses": "council policy",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "provenance_scope": "external_policy_uncompiled"
+    },
+    {
+      "id": "cd1",
+      "cat": "Rezoning channels",
+      "sub": "",
+      "name": "Site-specific CD-1 rezoning",
+      "channel": "rezoning",
+      "common": "",
+      "regime": "Negotiated",
+      "form": null,
+      "fsrCap": null,
+      "clauses": "rezoning",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "provenance_scope": "external_policy_uncompiled"
+    },
+    {
+      "id": "text",
+      "cat": "Legislative",
+      "sub": "",
+      "name": "Text amendment",
+      "channel": "legislative",
+      "common": "",
+      "regime": "Council legislative action",
+      "form": null,
+      "fsrCap": null,
+      "clauses": "-",
+      "note": "",
+      "special": "",
+      "preds": [],
+      "provenance_scope": "external_policy_uncompiled"
+    }
+  ],
+  "typo": {
+    "sdh": {
+      "units": 1,
+      "comp": "single",
+      "front": {
+        "slices": 1,
+        "w_u": 8.6,
+        "d": 11,
+        "stacked": false,
+        "roof": "gable",
+        "storeys": 2,
+        "partial3": false
+      }
+    },
+    "sdh-suite": {
+      "units": 2,
+      "comp": "single",
+      "front": {
+        "slices": 1,
+        "w_u": 8.6,
+        "d": 11,
+        "stacked": true,
+        "roof": "gable",
+        "storeys": 2,
+        "partial3": false
+      }
+    },
+    "duplex": {
+      "units": 2,
+      "comp": "single",
+      "front": {
+        "slices": 2,
+        "w_u": 5.6,
+        "d": 11.5,
+        "stacked": false,
+        "roof": "gable",
+        "storeys": 2,
+        "partial3": false
+      }
+    },
+    "duplex-suite": {
+      "units": 4,
+      "comp": "single",
+      "front": {
+        "slices": 2,
+        "w_u": 5.6,
+        "d": 11.5,
+        "stacked": true,
+        "roof": "gable",
+        "storeys": 2,
+        "partial3": false
+      }
+    },
+    "mixed": {
+      "units": 2,
+      "comp": "single",
+      "front": {
+        "slices": 2,
+        "w_u": 5.6,
+        "d": 11.5,
+        "stacked": false,
+        "roof": "hip",
+        "storeys": 2,
+        "partial3": false
+      }
+    },
+    "seniors": {
+      "units": 2,
+      "comp": "single",
+      "front": {
+        "slices": 2,
+        "w_u": 5.6,
+        "d": 11.5,
+        "stacked": false,
+        "roof": "hip",
+        "storeys": 2,
+        "partial3": false
+      }
+    },
+    "care-a": {
+      "units": 1,
+      "comp": "single",
+      "front": {
+        "slices": 1,
+        "w_u": 8.6,
+        "d": 11,
+        "stacked": false,
+        "roof": "gable",
+        "storeys": 2,
+        "partial3": false
+      }
+    }
+  },
+  "typo_note": "Typology seeds carried over from the R1-1 reference set (massing seeds, not rules), with partial-3rd storeys removed: this schedule's 3.2 height cap is 10.7 m and states no partial-storey fraction, and the standard 2-storey + partial seed tops out at 11.2 m. Seeds are 2 full storeys; the editor can add a third and the checker will judge it against 10.7 m / 3 storeys.",
+  "scenarios": [
+    {
+      "id": "u3_row",
+      "title": "3 units · rowhouse",
+      "units": 3,
+      "rental": false,
+      "comp": "single",
+      "front": {
+        "slices": 3,
+        "w_u": 4.7,
+        "d": 11,
+        "stacked": false,
+        "roof": "gable"
+      }
+    },
+    {
+      "id": "u4_stack",
+      "title": "4 units · stacked",
+      "units": 4,
+      "rental": false,
+      "comp": "single",
+      "front": {
+        "slices": 2,
+        "w_u": 6,
+        "d": 11.5,
+        "stacked": true,
+        "roof": "gable"
+      }
+    },
+    {
+      "id": "u4_court",
+      "title": "4 units · courtyard",
+      "units": 4,
+      "rental": false,
+      "comp": "courtyard",
+      "front": {
+        "slices": 2,
+        "w_u": 5.2,
+        "d": 9.5,
+        "stacked": false,
+        "roof": "hip"
+      },
+      "rear": {
+        "units": 2,
+        "w_u": 4.8,
+        "d": 6,
+        "roof": "flat_deck"
+      }
+    },
+    {
+      "id": "u5_court",
+      "title": "5 units · courtyard",
+      "units": 5,
+      "rental": false,
+      "comp": "courtyard",
+      "front": {
+        "slices": 3,
+        "w_u": 4.6,
+        "d": 10,
+        "stacked": false,
+        "roof": "gable"
+      },
+      "rear": {
+        "units": 2,
+        "w_u": 4.8,
+        "d": 6,
+        "roof": "flat_deck"
+      }
+    },
+    {
+      "id": "u6_stack",
+      "title": "6 units · stacked",
+      "units": 6,
+      "rental": false,
+      "comp": "single",
+      "front": {
+        "slices": 3,
+        "w_u": 4.7,
+        "d": 12,
+        "stacked": true,
+        "roof": "gable"
+      }
+    },
+    {
+      "id": "u6_court",
+      "title": "6 units · courtyard",
+      "units": 6,
+      "rental": false,
+      "comp": "courtyard",
+      "front": {
+        "slices": 2,
+        "w_u": 6.6,
+        "d": 11,
+        "stacked": true,
+        "roof": "gable"
+      },
+      "rear": {
+        "units": 2,
+        "w_u": 5,
+        "d": 7,
+        "roof": "flat_deck"
+      }
+    },
+    {
+      "id": "u7_court",
+      "title": "7 units · courtyard (rental)",
+      "units": 7,
+      "rental": true,
+      "comp": "courtyard",
+      "front": {
+        "slices": 3,
+        "w_u": 4.7,
+        "d": 11,
+        "stacked": true,
+        "roof": "gable"
+      },
+      "rear": {
+        "units": 1,
+        "w_u": 5,
+        "d": 7,
+        "roof": "flat_deck"
+      }
+    },
+    {
+      "id": "u8_court",
+      "title": "8 units · courtyard (rental)",
+      "units": 8,
+      "rental": true,
+      "comp": "courtyard",
+      "front": {
+        "slices": 3,
+        "w_u": 4.7,
+        "d": 11,
+        "stacked": true,
+        "roof": "gable"
+      },
+      "rear": {
+        "units": 2,
+        "w_u": 5,
+        "d": 7,
+        "roof": "flat_deck"
+      }
+    }
+  ],
+  "uncompiled": [
+    {
+      "scope": "Same-band frontage/frontage and rear/rear separation execution",
+      "governed_by": "3.1.2.10(a)-(b)",
+      "handling": "typed at 2.4 m; explicit uncompiled result because canonical scenarios contain no same-band pairs"
+    },
+    {
+      "scope": "Delegated R1-1 community-care rules",
+      "governed_by": "2.2.8",
+      "handling": "route and delegation typed; R1-1 rule execution is Data needed"
+    },
+    {
+      "scope": "Detailed floor-area exclusions",
+      "governed_by": "4.1.2",
+      "handling": "gross floor computed; exclusions not itemized; district-specific parking tests retained in provenance"
+    },
+    {
+      "scope": "Building-height finished-grade measurement basis",
+      "governed_by": "Section 2 definitions",
+      "handling": "uncompiled; massing height is indicative"
+    },
+    {
+      "scope": "Parking-area site coverage 30%",
+      "governed_by": "4.2.1",
+      "handling": "surface parking geometry not modeled"
+    },
+    {
+      "scope": "External design details",
+      "governed_by": "4.4.1-4.4.3",
+      "handling": "grade/stair/outdoor-space details are declared or uncompiled at this LOD"
+    },
+    {
+      "scope": "External policy pathways",
+      "governed_by": "SRP/TOA/social-housing/CD-1 sources",
+      "handling": "listed for navigation only; outside the district-schedule rulepack and not given schedule locators"
+    },
+    {
+      "scope": "Design guidelines",
+      "governed_by": "Guidelines for Additions, Infill and MCD in R1-1, RT-7 and RT-9 Zones",
+      "handling": "flagged, not checked"
+    }
+  ],
+  "menu": [
+    "mplx",
+    "infill",
+    "mcd",
+    "duplex",
+    "duplex-suite",
+    "sdh",
+    "sdh-suite",
+    "mixed",
+    "seniors",
+    "care-a"
+  ],
+  "declarables": {
+    "has_character_house": [
+      "Character house present",
+      "2.1"
+    ],
+    "has_existing_building": [
+      "Existing dwelling on site",
+      "2.1"
+    ],
+    "in_srp_transition_area": [
+      "In SRP transition area",
+      "SRP guide"
+    ],
+    "front_yard_avg_m": [
+      "Adjacent front yards, average (m)",
+      "3.2.2.2",
+      "number"
+    ],
+    "site_total_units": [
+      "Combined total dwelling units on site",
+      "3.1 chapeau",
+      "number"
+    ],
+    "site_width_m": [
+      "Legal site width (m)",
+      "3.2.2.3",
+      "number"
+    ],
+    "has_developed_secondary_access": [
+      "Developed secondary access",
+      "3.1.2.11",
+      "boolean_or_unknown"
+    ]
+  },
+  "accessory_rules": {
+    "kind": "measured",
+    "applies_to": "accessory-building-outright",
+    "clause": "2.2.10",
+    "flat_roof_height_m": 3.1,
+    "pitched_roof_mean_height_m": 3.5,
+    "absolute_height_m": 4,
+    "rear_zone_or_permitted_depth_m": 6.7,
+    "lane_centreline_setback_m": 3.1,
+    "flanking_street_setback_m": 1.5,
+    "total_floor_area_max_m2": 48,
+    "rear_width_max_ratio": 0.8,
+    "deck_depth_threshold_m": 30.5,
+    "source_locator": {
+      "lock": "reference/source-rt-7.txt",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+      "edition": "June 2026",
+      "page": 5,
+      "clause": "2.2.10",
+      "snippet": "Accessory buildings customarily ancillary to"
+    },
+    "relaxation": {
+      "kind": "discretionary",
+      "clause": "2.2.11",
+      "site_depth_lt_m": 36.6,
+      "source_locator": {
+        "lock": "reference/source-rt-7.txt",
+        "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-7.pdf",
+        "edition": "June 2026",
+        "page": 6,
+        "clause": "2.2.11",
+        "snippet": "The Director of Planning may vary the floor area and site coverage regulations for accessory buildings"
+      }
+    }
+  }
+}

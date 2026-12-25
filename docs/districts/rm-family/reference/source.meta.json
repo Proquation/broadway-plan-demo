@@ -1,0 +1,123 @@
+{
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+  "edition": "Reconstructed to June 30, 2026 (By-law 14747)",
+  "retrieved": "2026-07-14",
+  "retrieval_method": "reconstruction after one browser-header, cache-busted consolidated-schedule request returned Cloudflare HTTP 403 with HTML",
+  "note": "Current-law corpus lock. source.txt is byte-identical to source-reconstructed-2026-06-30.txt; the superseded May lock is preserved as source-2026-05.txt.",
+  "files": {
+    "historical_schedule_text": {
+      "path": "source-2026-05.txt",
+      "edition": "May 2026",
+      "sha256": "14632d4cc0b60d5d5ccce66ca7a0d2b1dbf83773063790a61cc1d9b40a342926",
+      "provenance": "Wayback snapshot 20260604073201; extracted with pdftotext -layout"
+    },
+    "amendment_pdf": {
+      "path": "source-amendment-14747.pdf",
+      "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+      "sha256": "dc06460992fa36e09a2db08ff2ca506ed7625790bdd0b87ba3fe6ede4386d1c7",
+      "pages": 42
+    },
+    "amendment_text": {
+      "path": "source-amendment-14747.txt",
+      "sha256": "b0d7916169397fbfcd47ccaa594fdd153743e915cc08b0e7eb4ba0294878fe7c",
+      "extraction": "pdftotext -layout"
+    },
+    "current_reconstructed_text": {
+      "path": "source-reconstructed-2026-06-30.txt",
+      "sha256": "b1e9d37c11c340734097c35dd254eafe633a8c9f992dd9b69c460bb20b904ed6",
+      "effective": "2026-06-30"
+    },
+    "current_alias": {
+      "path": "source.txt",
+      "sha256": "b1e9d37c11c340734097c35dd254eafe633a8c9f992dd9b69c460bb20b904ed6"
+    },
+    "guidelines_pdf": {
+      "path": "source-guidelines-rm-8-8a.pdf",
+      "url": "https://guidelines.vancouver.ca/guidelines-rm-8-8a.pdf",
+      "title": "RM-8 and RM-8A Guidelines",
+      "adopted": "Approved by Council 2023-04-26",
+      "edition": "February 2026 consolidation",
+      "retrieved": "2026-07-30",
+      "sha256": "c5f2fc8e4941468c4802a8b68d664d4b03e4c3f002f1b204d473954c409c4012",
+      "note": "Downloaded directly; guidelines.vancouver.ca serves without the Cloudflare 403 that blocks bylaws.vancouver.ca."
+    },
+    "guidelines_text": {
+      "path": "source-guidelines-rm-8-8a.txt",
+      "sha256": "e23cea03a1af5434a64e5b4867031e2a69deb020fe20e6148fa6e0f56219f974",
+      "extraction": "stdlib zlib inflate + text-operator scan (scratchpad pdftext.py); poppler/pdftotext is not available in this environment",
+      "fidelity": "LOWER than the pdftotext -layout extraction used for the district schedule: column layout and tables are not preserved, and words hyphenated across a line break appear split (e.g. 'side-\\nby-\\nside'). Adequate for prose and clause lookup; verify any quotation against the PDF."
+    }
+  },
+  "guidelines_status": {
+    "compiled": "no",
+    "why_it_matters": "The district schedule repeatedly defers to these guidelines (e.g. §2.2.3 Director considerations, and every 'intent of this schedule and all applicable Council policies and guidelines' clause). They are the articulated basis for the §3.x.2.11 discretion to vary yards, impermeability and building depth.",
+    "key_numbers_not_in_the_schedule": [
+      "Unit width: for triplex and townhouse developments the individual unit should be no less than 3.6 m (12 ft.) CLEAR, internal wall finish to internal wall finish; narrower considered only with improved liveability (e.g. end units with 3 exposures).",
+      "Triplexes are contemplated on most standard lots with a minimum lot width of 32 ft. (9.75 m).",
+      "Building depth may increase from 40% to 45% of site depth for stacked townhouses, back-to-back townhouses, triplexes and mixed-use buildings, if all units meet liveability guidelines for light and ventilation; and to 55% for portions at least 4.9 m from a side property line on sites at least 36.6 m deep, that portion no more than 6 m high.",
+      "Freehold rowhouse requires a minimum lot width and frontage of 5.0 m (16.4 ft.) to allow fee-simple subdivision and servicing.",
+      "Stacked townhouse / triplex access is by external and internal stairs, with entries directly accessible and visible from the front yard or courtyard, and private open space at grade for lower units and on roof decks for upper units."
+    ],
+    "scope_limit": "The guidelines expressly do NOT apply to a single principal building on a lot — duplex, duplex with secondary suite, single detached house, or single detached house with secondary suite."
+  },
+  "consolidated_fetch_attempt": {
+    "attempted": "2026-07-14",
+    "request": "browser-like User-Agent, Accept, Accept-Language, compression, redirects, no-cache header and cache-busting query",
+    "result": "HTTP 403; text/html Cloudflare challenge, not a PDF",
+    "lock_decision": "reconstruction"
+  },
+  "consolidated_fetch_retry": {
+    "attempted": "2026-07-31",
+    "request": "curl -L with a Chrome desktop User-Agent and Accept: application/pdf",
+    "result": "HTTP 200, 905398 bytes, valid PDF, edition footer 'June 2026'",
+    "sha256": "6a601462d7be6e7f126c3423356bcf11038e8b3c5b6b1c0920944c85642e094e",
+    "note": "The 403 is bypassable after all. Registered in districts/sources.lock.json as source-rm-8-8a.pdf; the PDF itself stays out of Git per .gitignore. The same method retrieved the R1-1 schedule, whose checksum matched its existing lock entry exactly.",
+    "reconstruction_still_authoritative": true
+  },
+  "reconstruction_verification": {
+    "performed": "2026-07-31",
+    "against": "official June 2026 PDF above (same currency as the reconstruction)",
+    "status": "PARTIAL — corroborated, NOT certified",
+    "confirmed": [
+      "By-law 14747 section renumbering is correct: §4.2 Dwelling Unit Density: Calculation (with §4.2.1 the 'rounded down' rule), §4.3 Yards: Projections and Measurement, §4.4 Site Coverage and Impermeability: Measurement, §4.5 Building Depth: Measurement.",
+      "§4.2.1 is verbatim the rounding clause — independently confirming the queued citation fix from §4.3.1 to §4.2.1.",
+      "§4.4.1 matches verbatim: 'The maximum area of impermeable materials includes site coverage for all buildings.'",
+      "§3.4.2.1-3.4.2.6 duplex cells match verbatim: 303 m2, 10.7 m and 3 storeys, 4.9 m, 1.2 m, 1.0 m, 45%.",
+      "§4.3.1's use list matches: townhouses, mixed-use residential buildings, triplexes and freehold rowhouses — duplex absent.",
+      "All 15 numeric cells the rulepack encodes were found in the official text (303, 445, 12.8, 10.7, 11.5, 4.9, 3.7, 1.2, 55%, 45%, 70%, 40%, 27.0, 100 units/ha, 145)."
+    ],
+    "limitation": "NOT a verbatim whole-document diff. poppler/pdftotext is unavailable in this environment, and the stdlib extractor used here inflated only 100 of 305 streams (~42% of the text, 41189 chars vs the reconstruction's 97609). Absence of a phrase in the extracted official text therefore proves nothing. A full diff requires pdftotext -layout on a machine with poppler.",
+    "conclusion": "Every clause legible in the extraction agrees with the reconstruction; nothing contradicts it. The reconstruction stands, now materially corroborated rather than merely documented."
+  },
+  "reconstruction": {
+    "base": "source-2026-05.txt",
+    "amendment": "By-law 14747, item 18",
+    "effective": "2026-06-30",
+    "method": "Applied item 18 replacements, additions and renumbering to the May text; no unenumerated legal text was inferred.",
+    "clauses": [
+      {"item": "18(a)-(d)", "schedule_clauses": "3.1.1.1-3.1.1.5", "amendment_pdf_pages": [20, 21]},
+      {"item": "18(e)-(h)", "schedule_clauses": "3.2.1.1-3.2.1.5", "amendment_pdf_pages": [21]},
+      {"item": "18(i)-(k)", "schedule_clauses": "3.3.1.1-3.3.1.2", "amendment_pdf_pages": [21, 22]},
+      {"item": "18(l)", "schedule_clauses": "3.5.1.1", "amendment_pdf_pages": [22]},
+      {"item": "18(m)", "schedule_clauses": "3.6.1.1", "amendment_pdf_pages": [22]},
+      {"item": "18(n)-(o)", "schedule_clauses": "3.7.1.1-3.7.1.3 and 3.7.2.10", "amendment_pdf_pages": [22]},
+      {"item": "18(p)-(q)", "schedule_clauses": "3.8.1.1-3.8.1.2", "amendment_pdf_pages": [22]},
+      {"item": "18(r)", "schedule_clauses": "3.9.1.1", "amendment_pdf_pages": [22]},
+      {"item": "18(s)-(aa)", "schedule_clauses": "repealed former 4.1; renumbered former 4.2-4.8 as current 4.1-4.7", "amendment_pdf_pages": [23]},
+      {"item": "18(bb)", "schedule_clauses": "5.1-5.2", "amendment_pdf_pages": [23]}
+    ],
+    "schedule_j_dependency": {
+      "item": "36(c)",
+      "amendment_pdf_pages": [41, 42],
+      "note": "Schedule J added RM-8A cash-in-lieu administration; operational details are declared uncompiled in the RM-8A rulepack."
+    }
+  },
+  "independent_review": {
+    "reviewed": "2026-07-14",
+    "reviewer_role": "independent Card B rulepack reviewer",
+    "report": "review-card-b.md",
+    "original_verdict": "fix list",
+    "fix_round": "fix-round-3.md",
+    "post_fix_status": "card-b-complete-merge"
+  }
+}

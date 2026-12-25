@@ -1,0 +1,393 @@
+{
+  "district": "DD",
+  "status": "partial routing inventory; numeric compilation limited to C1 pilot",
+  "last_verified": "2026-07-14",
+  "routing_principle": "A DD result requires composition of independent spatial and documentary predicates. A lettered Map 1 area determines the land-use and density route; a numbered Map 3 area determines the base height route; frontage, view-cone, public-realm, heritage, and guideline boundaries are additional overlays.",
+  "spatial_predicates": [
+    {
+      "id": "dd_membership",
+      "question": "Is the parcel in the DD zoning district?",
+      "preferred_source": "official-map",
+      "source": "DD District Schedule, attached zoning plan and current Digital Zoning Map",
+      "handling_without_geometry": "declarable",
+      "unknown_result": "Data needed"
+    },
+    {
+      "id": "map1_subarea",
+      "question": "Which ODP Map 1 lettered area contains the parcel?",
+      "preferred_source": "official-map",
+      "source": "Downtown ODP Map 1 - Areas",
+      "handling_without_geometry": "declarable",
+      "unknown_result": "Data needed",
+      "source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 8,
+        "snippet": "Downtown District Map 1 - Areas",
+        "edition": "June 2026"
+      }
+    },
+    {
+      "id": "map3_height_area",
+      "question": "Which ODP Map 3 numbered height area contains the building footprint?",
+      "preferred_source": "official-map",
+      "source": "Downtown ODP Map 3 - Building Height Limits",
+      "handling_without_geometry": "declarable",
+      "unknown_result": "Data needed",
+      "source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 18,
+        "snippet": "Map 3",
+        "edition": "June 2026"
+      }
+    },
+    {
+      "id": "retail_frontage_class",
+      "question": "How does ODP Map 2 classify each street frontage?",
+      "preferred_source": "official-map",
+      "source": "Downtown ODP Map 2 - Retail Uses",
+      "handling_without_geometry": "declarable-per-frontage",
+      "unknown_result": "Data needed"
+    },
+    {
+      "id": "view_cone_intersection",
+      "question": "Does any part of the proposal intersect an ODP Map 4 or Council-approved public-view cone?",
+      "preferred_source": "official-map",
+      "source": "Downtown ODP section 4 and Map 4 plus current Public Views Guidelines technical view-cone geometry",
+      "handling_without_geometry": "declarable; no permissive default",
+      "unknown_result": "Data needed"
+    },
+    {
+      "id": "guideline_area",
+      "question": "Which Council-approved guideline boundary contains the site?",
+      "preferred_source": "official-map",
+      "source": "The boundary figure in each applicable guideline; the ODP Map 1 code is not a substitute",
+      "handling_without_geometry": "document-library and official-map review required",
+      "unknown_result": "Data needed"
+    }
+  ],
+  "subarea_partition": {
+    "count": 19,
+    "codes": ["A", "B", "C1", "C2", "C3", "C4", "E", "F", "G", "H", "J", "K1", "K2", "K3", "L1", "L2", "M", "N", "O"],
+    "count_method": "Unique lettered area codes enumerated across ODP sections 1 and 3 and drawn on Map 1.",
+    "geometry_reference": "Downtown ODP Map 1, PDF page 8",
+    "naming_note": "The ODP defines regulatory areas by code, not by an official precinct name. Policy group labels below come from the Downtown Rezoning Policy and must not be confused with separate, approximate character-area boundaries.",
+    "areas": [
+      {
+        "code": "A",
+        "name": null,
+        "policy_group": "Central Business District",
+        "use_rules": ["ODP section 1.1", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area A", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion in area A; quoted applicability: “in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation if use authority exists; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4 when applicable", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines where its boundary applies", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "B",
+        "name": null,
+        "policy_group": "Central Business District",
+        "use_rules": ["ODP section 1.1", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area B", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion in area B; quoted applicability: “in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation if use authority exists; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4 when applicable", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines where its boundary applies", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "C1",
+        "name": null,
+        "policy_group": "Central Business District",
+        "use_rules": ["ODP section 1.1", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area C1", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion in area C1; quoted applicability: “in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation if use authority exists; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1, Map 3 height area 4", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"],
+        "numeric_compilation": "Card A pilot"
+      },
+      {
+        "code": "C2",
+        "name": null,
+        "policy_group": null,
+        "use_rules": ["ODP sections 1.3-1.5", "ODP section 1.7", "Zoning and Development By-law section 11 for live-work and micro dwelling", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in C2; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area C2", "ODP section 3.2(a) dwelling/social-housing density route", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4 residential subcap, including the C2 section 3.2 exception", "ODP section 3.5 live-work/residential combined cap; quoted applicability: “in the area denoted by the letter ‘C2’ or ‘C4’ on Map 1”", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.12 — live-work eligibility for sections 3.6, 3.7 and 3.11; quoted applicability: “Live-work floor space is eligible for floor space exclusions under subsections 6, 7, and 11 of this Section 3.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Independent guideline-boundary check; Map 1 membership alone is insufficient"]
+      },
+      {
+        "code": "C3",
+        "name": null,
+        "policy_group": "Central Business District Shoulder",
+        "use_rules": ["ODP sections 1.3-1.5", "Zoning and Development By-law section 11 for live-work", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in C3; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area C3", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion in area C3; quoted applicability: “in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.12 — live-work eligibility for sections 3.6, 3.7 and 3.11; quoted applicability: “Live-work floor space is eligible for floor space exclusions under subsections 6, 7, and 11 of this Section 3.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Independent guideline-boundary check; Map 1 membership alone is insufficient"]
+      },
+      {
+        "code": "C4",
+        "name": null,
+        "policy_group": null,
+        "use_rules": ["ODP section 1.3", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in C4; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area C4", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4 residential subcap", "ODP section 3.5 live-work/residential combined cap; quoted applicability: “in the area denoted by the letter ‘C2’ or ‘C4’ on Map 1”", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4 when applicable", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Independent Downtown South, Granville Street, bridgehead, and public-realm boundary checks are required; no guideline is assigned from C4 membership alone"]
+      },
+      {
+        "code": "E",
+        "name": null,
+        "policy_group": null,
+        "use_rules": ["ODP sections 1.1-1.2", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies only to dwelling uses existing as of March 26, 2015 under section 1.2; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area E", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4 residential subcap where the existing-dwelling route applies", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation if use authority exists; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines where its boundary applies", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "F",
+        "name": null,
+        "policy_group": "Central Business District",
+        "use_rules": ["ODP section 1.1", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area F", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion in area F; quoted applicability: “in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation if use authority exists; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "G",
+        "name": null,
+        "policy_group": null,
+        "use_rules": ["ODP section 1.3", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in G; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area G", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4(a) — G is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion on G sites fronting Georgia Street; quoted applicability: “in the area denoted by the letter ‘G’ on Map 1 on sites fronting Georgia Street”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines", "Character Area Descriptions", "West Georgia Street and other address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "H",
+        "name": null,
+        "policy_group": "Central Business District Shoulder",
+        "use_rules": ["ODP section 1.3", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in H; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area H", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "J",
+        "name": null,
+        "policy_group": null,
+        "use_rules": ["ODP section 1.3", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in J; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area J", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines where its boundary applies", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      },
+      {
+        "code": "K1",
+        "name": null,
+        "policy_group": "Granville Street Entertainment District, area K",
+        "use_rules": ["ODP sections 1.6, 1.10 and 1.11", "ODP section 1.18 → Zoning and Development By-law section 11; applies because section 1.10 permits Retail Uses, which include Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area K", "ODP section 3.4(a) — K1 is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K heritage/replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3, Table 1 and Figure 1 after Map 3 lookup", "ODP section 4.4 and Map 4 when applicable", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Granville Street (Downtown South) Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "K2",
+        "name": null,
+        "policy_group": "Granville Street Entertainment District, area K",
+        "use_rules": ["ODP sections 1.6, 1.10 and 1.12", "ODP section 1.18 → Zoning and Development By-law section 11; applies because section 1.10 permits Retail Uses, which include Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.12 permits Dwelling Uses in K2; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area K", "ODP section 3.4(a) — K2 is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K heritage/replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3, Table 1 and Figure 1 after Map 3 lookup", "ODP section 4.4 and Map 4 when applicable", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Granville Street (Downtown South) Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "K3",
+        "name": null,
+        "policy_group": "Granville Street Entertainment District, area K",
+        "use_rules": ["ODP sections 1.6, 1.10 and 1.13", "ODP section 1.18 → Zoning and Development By-law section 11; applies because section 1.10 permits Retail Uses, which include Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.13 permits Dwelling Uses in K3; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area K", "ODP section 3.4(a) — K3 is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K heritage/replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3, Table 1 and Figure 1 after Map 3 lookup", "ODP section 4.4 and Map 4 when applicable", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Granville Street (Downtown South) Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "L1",
+        "name": null,
+        "policy_group": "Downtown South",
+        "use_rules": ["ODP sections 1.6, 1.8-1.9 and 1.14", "Zoning and Development By-law section 11 for live-work", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.14 permits Dwelling Uses in L1; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.18 does not route: section 1.14 limits Retail Uses to Grocery or Drug Store and Retail Store, while Zoning By-law section 2 lists Cannabis Store separately from Retail Store"],
+        "density_rules": ["ODP section 3.1, area L", "ODP section 3.2(b) dwelling/social-housing density route", "ODP section 3.4(a) — L1 is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K-to-L/M/N replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.12 — live-work eligibility for sections 3.6, 3.7 and 3.11; quoted applicability: “Live-work floor space is eligible for floor space exclusions under subsections 6, 7, and 11 of this Section 3.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4", "Public Views Guidelines"],
+        "guideline_routing": ["Downtown South Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "L2",
+        "name": null,
+        "policy_group": "Downtown South",
+        "use_rules": ["ODP sections 1.6 and 1.15-1.16", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.15 permits Dwelling Uses in L2; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.18 does not route: sections 1.15-1.16 use limited Retail Uses lists, and Zoning By-law section 2 lists Cannabis Store separately from each named retail use"],
+        "density_rules": ["ODP section 3.1, area L and the L2 existing-building rule", "ODP section 3.2(b) dwelling/social-housing density route", "ODP section 3.4(a) — L2 is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K-to-L/M/N replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4", "Public Views Guidelines"],
+        "guideline_routing": ["Downtown South Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "M",
+        "name": null,
+        "policy_group": "Downtown South",
+        "use_rules": ["ODP sections 1.6, 1.8-1.9 and 1.17", "Zoning and Development By-law section 11 for live-work", "ODP section 1.18 → Zoning and Development By-law section 11; applies because section 1.17 permits Retail Uses except two named uses, and Cannabis Store is not excluded; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.17 permits Dwelling Uses in M; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area M", "ODP section 3.2(b) dwelling/social-housing density route", "ODP section 3.4(a) — M is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K-to-L/M/N replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.12 — live-work eligibility for sections 3.6, 3.7 and 3.11; quoted applicability: “Live-work floor space is eligible for floor space exclusions under subsections 6, 7, and 11 of this Section 3.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4", "Public Views Guidelines"],
+        "guideline_routing": ["Downtown South Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "N",
+        "name": null,
+        "policy_group": "Downtown South",
+        "use_rules": ["ODP sections 1.6, 1.8-1.9 and 1.14", "Zoning and Development By-law section 11 for live-work", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.14 permits Dwelling Uses in N; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.18 does not route: section 1.14 limits Retail Uses to Grocery or Drug Store and Retail Store, while Zoning By-law section 2 lists Cannabis Store separately from Retail Store"],
+        "density_rules": ["ODP section 3.1, area N", "ODP section 3.4(a) — N is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.10 — K-to-L/M/N replacement-housing relaxation route", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.12 — live-work eligibility for sections 3.6, 3.7 and 3.11; quoted applicability: “Live-work floor space is eligible for floor space exclusions under subsections 6, 7, and 11 of this Section 3.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "ODP section 4.4 and Map 4", "Public Views Guidelines"],
+        "guideline_routing": ["Downtown South Guidelines where its boundary applies; identified but not fetched", "Downtown Rezoning Policy for rezoning only"]
+      },
+      {
+        "code": "O",
+        "name": null,
+        "policy_group": null,
+        "use_rules": ["ODP section 1.3", "ODP section 1.18 → Zoning and Development By-law section 11; applies because Retail Commercial includes Retail Uses, including Cannabis Store; quoted applicability: “Cannabis Store use is subject to the provisions of section 11 of the Zoning and Development By-law.”", "ODP section 1.19 → Zoning and Development By-law section 11; applies because section 1.3 permits Dwelling Uses in O; quoted applicability: “In all areas where Dwelling Uses are permitted, Temporary Modular Housing is permitted subject to the provisions of section 11 of the Zoning and Development By-law.”"],
+        "density_rules": ["ODP section 3.1, area O", "ODP section 3.3 residential substitution; quoted applicability: “Except in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘F’, ‘K1’, ‘K2’, ‘K3’, ‘L1’, ‘L2’, ‘M’ and ‘N’ on Map 1, residential floor area may be substituted for non-residential floor area.”", "ODP section 3.4(a) — O is excepted from the 3.00 residential subcap", "ODP section 3.6 — mandatory exclusions when an enumerated floor-area fact exists; quoted applicability: “The following shall be excluded in the computation of floor space ratio.”", "ODP section 3.7(a)-(b) — potential residential-balcony or interior-public-space exclusions when the use, design and approval facts exist; quoted applicability: “The following may be excluded in the computation of floor space ratio.”", "ODP section 3.7(c) — possible hotel-accessory exclusion in area O; quoted applicability: “in the areas denoted by the letters ‘A’, ‘B’, ‘C1’, ‘C3’, ‘F’ and ‘O’ on Map 1”", "ODP section 3.8 — above-grade parking weighting; quoted applicability: “each square foot of floor area for above-grade parking shall be counted as 0.70 square feet.”", "ODP section 3.9 — discretionary heritage-restoration increase when the heritage facts and approvals exist; quoted applicability: “for a development which includes the restoration of an existing building, site, landmark or feature”", "ODP section 3.11 — excluded-floor-space use restriction; quoted applicability: “Floor space excluded pursuant to subsection 6 or as provided for in the definition of “floor space ratio” shall not be put to any use other than that which justified the exclusion.”", "ODP section 3.13 — discretionary social-housing relaxation; quoted applicability: “other than in the areas marked ‘K1’, ‘K2’, and ‘K3’ on Map 1”", "ODP section 3.14 — discretionary heritage floor-space transfer; quoted applicability: “for any use where the increase results from a transfer of heritage floor space”"],
+        "height_rules": ["ODP sections 4.2-4.3 and Table 1 after Map 3 height-area lookup", "Public Views Guidelines when a current view cone intersects"],
+        "guideline_routing": ["Downtown (Except Downtown South) Design Guidelines where its boundary applies", "Character Area Descriptions and address-specific public-realm guidelines where their independent boundaries apply"]
+      }
+    ]
+  },
+  "document_graph": [
+    {
+      "question": "district membership and broad permitted-use authority",
+      "governing_documents": [
+        {"document": "DD Downtown District Schedule", "sections": ["2-3"], "tier": "statutory"},
+        {"document": "Downtown Official Development Plan", "sections": ["Application and Intent", "section 1", "Map 1"], "tier": "statutory"},
+        {"document": "Zoning and Development By-law", "sections": ["section 2", "section 11 where cross-referenced"], "tier": "statutory"}
+      ],
+      "resolution": "DD Schedule establishes the district and broad categories; ODP Map 1 and section 1 narrow the uses by subarea; by-law definitions and use-specific regulations still apply. ODP uses are conditional on Development Permit Board requirements."
+    },
+    {
+      "question": "density",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["section 3", "Map 1"], "tier": "statutory"},
+        {"document": "Downtown Official Development Plan", "sections": ["section 7"], "tier": "statutory", "modality": "discretionary — Development Permit Board relaxation subject to prior Council approval"},
+        {"document": "Schedule J - Affordable Housing Schedule", "sections": ["all, when the ODP route invokes Schedule J"], "tier": "statutory"},
+        {"document": "Transfer of Density Policy and Procedure", "sections": ["all, for transfer route"], "tier": "policy"},
+        {"document": "Downtown Rezoning Policy", "sections": ["applicable rezoning area"], "tier": "policy"}
+      ],
+      "resolution": "ODP section 3 supplies subarea caps and statutory exclusions/relaxation hooks. Heritage transfer, social-housing increases, amenity increases, and rezoning density are separate discretionary machines, not additions to the base cap by default.",
+      "source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 12,
+        "snippet": "Subject to conformity with the guidelines and subject to subsections 2, 3 and 4, the maximum permitted density (floor space ratio) shall in no case exceed the amount shown for each of the density areas within the district as illustrated on Map 1 and described below",
+        "edition": "June 2026"
+      }
+    },
+    {
+      "question": "height",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["Interpretation", "section 4", "Table 1", "Map 3", "Map 4", "Figure 1 where mapped"], "tier": "statutory-interpretive"},
+        {"document": "Public Views Guidelines", "sections": ["sections 2-3 and current technical view-cone geometry"], "tier": "guideline"},
+        {"document": "Higher Buildings Policy", "sections": ["sections 1-3 for qualifying significant additional height"], "tier": "policy"}
+      ],
+      "resolution": "Map 3 height-area membership is independent of Map 1 subarea membership. The base maximum is measurable after the map lookup; any increased maximum is a Development Permit Board advisory route. View-cone limits are an additional spatial overlay.",
+      "source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 17,
+        "snippet": "The height of a building in a numbered area shown on Map 3 must not exceed the basic maximum height in Column 2 of Table 1 opposite the corresponding numbered area in Column 1 unless",
+        "edition": "June 2026"
+      }
+    },
+    {
+      "question": "setbacks, street walls, massing, and public realm",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["section 4 Figure 1 where mapped"], "tier": "statutory-interpretive"},
+        {"document": "Downtown Official Development Plan", "sections": ["section 8 — special public-realm designs", "Map 6"], "tier": "statutory", "modality": "mandatory — ‘shall be provided’ in denoted areas"},
+        {"document": "Downtown Official Development Plan", "sections": ["section 8 — complementary building/open-space design"], "tier": "statutory", "modality": "advisory — ‘should be designed’"},
+        {"document": "Downtown Official Development Plan", "sections": ["section 8 — streetscape designs"], "tier": "statutory", "modality": "delegated — Council-adopted guidelines, manuals and policies form part of permit applications"},
+        {"document": "Downtown (Except Downtown South) Design Guidelines", "sections": ["sections 2-6 where its boundary applies"], "tier": "guideline"},
+        {"document": "Downtown South Guidelines", "sections": ["boundary-dependent; identified-not-fetched"], "tier": "guideline"},
+        {"document": "Granville Street (Downtown South) Guidelines", "sections": ["boundary-dependent; identified-not-fetched"], "tier": "guideline"},
+        {"document": "Central Area Pedestrian Weather Protection", "sections": ["boundary-dependent"], "tier": "guideline"}
+      ],
+      "resolution": "The ODP does not provide one district-wide numeric setback table. Section 8 is mixed-modality: special public-realm designs are mandatory in Map 6 areas, complementary building/open-space design is advisory, and streetscape detail is delegated to adopted guidelines, manuals and policies. For non-Downtown-South sites the design guidelines expressly replace schedule-style yard, light-angle, and daylight-obstruction controls with discretionary design review. Guideline boundaries require their own official maps.",
+      "source_locator": {
+        "document": "Downtown (Except Downtown South) Design Guidelines",
+        "url": "https://guidelines.vancouver.ca/guidelines-downtown.pdf",
+        "page": 3,
+        "snippet": "The design guidelines replace the yard requirements, the light angle controls and daylight obstruction angle requirements associated with regulatory Zoning District Schedules.",
+        "edition": "September 2025"
+      }
+    },
+    {
+      "question": "retail frontage continuity",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["section 2", "Map 2"], "tier": "statutory"},
+        {"document": "Applicable downtown design guideline", "sections": ["retail and frontage design sections"], "tier": "guideline"}
+      ],
+      "resolution": "Classify each street edge from Map 2 before applying required, some-required, permitted, or prohibited frontage rules. Waivers remain discretionary."
+    },
+    {
+      "question": "view corridors",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["section 4.4", "Map 4"], "tier": "statutory-interpretive"},
+        {"document": "Public Views Guidelines", "sections": ["sections 2-3"], "tier": "guideline"},
+        {"document": "Higher Buildings Policy", "sections": ["qualifying exceptional-height route"], "tier": "policy"}
+      ],
+      "resolution": "A current technical view-cone intersection is required. No view result may be inferred from subarea code alone.",
+      "source_locator": {
+        "document": "Public Views Guidelines",
+        "url": "https://guidelines.vancouver.ca/guidelines-public-views.pdf",
+        "page": 3,
+        "snippet": "When a development proposal intersects with a view cone, all parts of the building are expected to be located outside of the view cone boundaries to mitigate the risk that the protected views are sequentially compromised.",
+        "edition": "February 2026"
+      }
+    },
+    {
+      "question": "discretionary review and relaxations",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["Application and Intent", "Interpretation", "specific Board and Director clauses"], "tier": "statutory"},
+        {"document": "Zoning and Development By-law", "sections": ["sections 3-5"], "tier": "statutory"},
+        {"document": "All applicable Council-approved policies and guidelines", "sections": ["site and proposal dependent"], "tier": "policy-or-guideline"}
+      ],
+      "resolution": "Development Permit Board and Director judgments are typed as discretionary advisories. They never return measured PASS/FAIL and never overwrite the base numeric rule.",
+      "source_locator": {
+        "document": "Downtown Official Development Plan",
+        "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+        "page": 3,
+        "snippet": "A significant degree of discretion is also given to the Development Permit Board in the interpretation of regulations, policies and guidelines.",
+        "edition": "June 2026"
+      }
+    },
+    {
+      "question": "parking and loading",
+      "governing_documents": [
+        {"document": "Downtown Official Development Plan", "sections": ["section 6", "Map 5"], "tier": "statutory"},
+        {"document": "Parking By-law No. 6059", "sections": ["proposal-dependent"], "tier": "statutory"}
+      ],
+      "resolution": "The ODP only routes non-accessory parking-garage location; the current section-by-section Parking By-law governs detailed supply, loading, bicycle, and passenger-space rules."
+    }
+  ],
+  "discretionary_architecture": {
+    "decision_makers": ["Development Permit Board", "Director of Planning", "Council where prior approval or rezoning is required"],
+    "measured_register": [
+      "Map 1 subarea membership once resolved from official geometry",
+      "ODP base density caps and use-specific subcaps",
+      "ODP basic maximum height once Map 3 height-area membership is resolved",
+      "explicit site/frontage thresholds where all inputs are known"
+    ],
+    "advisory_register": [
+      "whether an ODP-permitted use is approved and under what conditions",
+      "ODP section 2.1(c) retail/service waiver where pedestrian interest and convertibility findings are made",
+      "ODP section 3.6(a) Director of Planning similarity and amenity/environment finding, separate from the measured 8% ceiling",
+      "ODP section 5.4 horizontal-angle-of-daylight variation, separate from the measured geometry and contextual adjoining-site buildout",
+      "height increase from a basic to an increased maximum",
+      "guideline conformance and attainable density",
+      "waiver or variation of retail continuity, daylight, and other requirements",
+      "heritage, social/cultural amenity, social-housing, and transfer-of-density increases",
+      "rezoning density and significant additional height"
+    ],
+    "tier_rule": "A numeric ceiling inside a guideline or policy is not a statutory entitlement. A statutory discretionary ceiling is stored separately from the base measured rule and is rendered only as an advisory opportunity.",
+    "source_locator": {
+      "document": "Downtown Official Development Plan",
+      "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+      "page": 3,
+      "snippet": "Guidelines approved by Council form an integral part of the development control procedure for the Downtown District.",
+      "edition": "June 2026"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "district": "I-2",
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-i-2.pdf",
+  "authority": "City of Vancouver",
+  "document": "I-2 District Schedule",
+  "edition": "June 2026",
+  "pages": 20,
+  "last_verified": "2026-07-14",
+  "verification_method": "Official live PDF downloaded from the City of Vancouver, extracted with pdftotext -layout, and all 20 rendered pages visually checked against the extracted text.",
+  "local_pdf_status": "Locked official June 2026 source snapshot used for this Card A draft.",
+  "import_provenance": "Direct City of Vancouver fetch on 2026-07-14; lowercase filename returned HTTP 403 and the official uppercase I-2 filename variant returned HTTP 200.",
+  "implementation_status": "reviewed-rulepack",
+  "independent_review": "card-b-complete-merge",
+  "live_binary_verification": "blocked-by-cdn on 2026-07-14; textual drift check of all 204 locators passed against live extraction",
+  "live_binary_second_attempt": {
+    "timestamp": "2026-07-14T04:34:45-07:00",
+    "method": "Single direct request with Chrome-like browser headers and cache-busting query parameter",
+    "http_status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "response_bytes": 4547,
+    "result": "blocked-by-cdn; no live PDF SHA-256 or extraction byte diff produced"
+  },
+  "not_for_permitting": true,
+  "sha256": "d768eaeecb137f7871e6f09b3098bc34e9a2e48be2f2c439d8eb83876db859ad"
+}

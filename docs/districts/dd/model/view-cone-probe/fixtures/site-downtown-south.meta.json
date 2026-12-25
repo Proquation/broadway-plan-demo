@@ -1,0 +1,58 @@
+{
+  "zoning_at_point": [
+    "DD"
+  ],
+  "click": [
+    -123.1233,
+    49.2762
+  ],
+  "queries": {
+    "zoning": {
+      "dataset": "zoning-districts-and-labels",
+      "where": "intersects(geom, POINT(-123.1233 49.2762))",
+      "limit": 5
+    },
+    "parcel": {
+      "dataset": "property-parcel-polygons",
+      "where": "intersects(geom, POINT(-123.1233 49.2762))",
+      "limit": 1
+    },
+    "neighbours": {
+      "dataset": "property-parcel-polygons",
+      "where": "within_distance(geom, POINT(-123.1233 49.2762), 100m)",
+      "cap": 150
+    },
+    "streets": {
+      "dataset": "public-streets",
+      "where": "within_distance(geom, POINT(-123.1233 49.2762), 160m)",
+      "cap": 120
+    },
+    "lanes": {
+      "dataset": "lanes",
+      "where": "within_distance(geom, POINT(-123.1233 49.2762), 160m)",
+      "cap": 120
+    },
+    "contours": {
+      "dataset": "elevation-contour-lines-1-metre-contours",
+      "where": "within_distance(geom, POINT(-123.1233 49.2762), 250m)",
+      "cap": 300,
+      "post_filter": "polyline runs clipped to 280 m of the click point"
+    },
+    "addresses": {
+      "dataset": "property-addresses",
+      "where": "within_distance(geom, POINT(-123.1233 49.2762), 60m)",
+      "cap": 80
+    }
+  },
+  "post_processing": "fields reduced to KEEP_FIELDS; coordinates rounded to 7 decimals",
+  "counts": {
+    "parcel": 1,
+    "neighbours": 22,
+    "streets": 24,
+    "lanes": 5,
+    "contours": 41,
+    "addresses": 4
+  },
+  "fetched": "2026-07-16T11:21:44.870604+00:00",
+  "api": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/{ds}/records"
+}

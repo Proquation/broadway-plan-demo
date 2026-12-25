@@ -1,0 +1,960 @@
+{
+  "meta": {
+    "probe": "DD view cone probe (geometry-first)",
+    "source_reconciliation": "Claude.ai export imported 2026-07-16; ODP rules reconciled to the June 2026 consolidation before activation",
+    "sources": [
+      "DD District Schedule, By-law 4911, Nov 2022 consolidation (complete text fetched 2026-07-15)",
+      "Downtown Official Development Plan, By-law 4912, June 2026 consolidation (official active source lock verified 2026-07-16)",
+      "Public Views Guidelines, approved 2024-07-10, last amended 2026-02-04 (complete text fetched 2026-07-15)",
+      "City of Vancouver Open Data: view-cones (24 plan polygons, ingested 2026-07-16), property-parcel-polygons, public-streets, lanes, elevation-contour-lines-1-metre-contours (baked site fixtures and live queries); the view-cones dataset carries no height attributes, so geodetic ceilings remain declared inputs"
+    ],
+    "disclaimer": "Probe, not a permitting basis. ODP Maps 1 and 3 and Figure 1 are graphics: area letters, height areas and Figure 1 planes are DECLARED (demo and site parcels alike) and flagged on every dependent row. On site-mode parcels the cone PLAN extents, parcel rings, areas, edge adjacency and ground elevations come from City of Vancouver open data (parcel fabric, view-cones polygons, 1 m contours); cone GEODETIC CEILINGS are not published as data and remain declared inputs. Verbatim from the by-laws: the selected density table values used here, height Table 1, the +10% cone band, the heritage-transfer ceiling, daylight angles, retail continuity, exclusions, and all Public Views Guidelines mechanics. FSR here is gross to outer walls with exclusions not itemized. The Higher Buildings Policy, Transfer of Density Policy, and design guidelines are declared, not compiled.",
+    "self_declared": {
+      "regulations": "land use; maximum and minimum standards for building density (FSR); maximum standards for parking and minimum requirements for loading",
+      "interpretive": "permitted height of buildings; social and recreational amenities and facilities - variations are permitted",
+      "relax": "DP Board may relax any provision on unnecessary hardship; heritage relaxation procedure with Heritage Commission advice, neighbour notice, Council referral on significant objection"
+    }
+  },
+  "fsr_areas": {
+    "A": {
+      "fsr": 11.0
+    },
+    "B": {
+      "fsr": 9.0
+    },
+    "C1": {
+      "fsr": 7.0
+    },
+    "C2": {
+      "fsr": 5.0
+    },
+    "C3": {
+      "fsr": 5.0,
+      "nonres_min": 2.0
+    },
+    "C4": {
+      "fsr": 5.0
+    },
+    "E": {
+      "fsr_nonres": 3.0
+    },
+    "F": {
+      "fsr": 9.0
+    },
+    "G": {
+      "fsr": 6.0,
+      "office_max": 5.0
+    },
+    "H": {
+      "fsr": 6.0,
+      "res_max": 3.0,
+      "nonres_min": 2.0
+    },
+    "J": {
+      "fsr": 3.0
+    },
+    "K1": {
+      "fsr": 3.5
+    },
+    "K2": {
+      "fsr": 3.5
+    },
+    "K3": {
+      "fsr": 3.5
+    },
+    "L1": {
+      "fsr": 3.0,
+      "social_fsr": 5.0,
+      "bigsite_fsr": 5.0,
+      "office_inst_cult_hotel_max": 1.0
+    },
+    "L2": {
+      "fsr": 3.0,
+      "social_fsr": 5.0,
+      "bigsite_fsr": 5.0
+    },
+    "M": {
+      "fsr": 3.0,
+      "social_fsr": 5.0,
+      "bigsite_fsr": 5.0
+    },
+    "N": {
+      "fsr": 5.0,
+      "office_inst_cult_max": 1.0
+    },
+    "O": {
+      "fsr": 7.0,
+      "office_max": 6.0
+    }
+  },
+  "bigsite": {
+    "corner": {
+      "frontage_ft": 175,
+      "area_sf": 21000
+    },
+    "interior": {
+      "frontage_ft": 200,
+      "area_sf": 24000
+    },
+    "cl": "3.1 L/M",
+    "source": "Downtown ODP s.3.1, areas L and M paragraph, June 2026 consolidation"
+  },
+  "res_cap": {
+    "v": 3.0,
+    "cl": "3.4",
+    "exempt": [
+      "G",
+      "K1",
+      "K2",
+      "K3",
+      "L1",
+      "L2",
+      "M",
+      "N",
+      "O"
+    ],
+    "c2_uplift": {
+      "v": 6.0,
+      "cl": "3.2(a)",
+      "frontage_max_m": 23.0,
+      "cond": "site frontage <= 23 m and residential floor area is either 100% secured rental tenure or at least 67% social housing"
+    }
+  },
+  "channels": [
+    {
+      "id": "heritage_transfer",
+      "cl": "3.14",
+      "label": "Transfer of heritage floor space: max +10% over permitted FSR (Transfer of Density Policy areas); excluded if hotel accessory floor space is already increased under 3.7(c)",
+      "cap_pct": 0.1
+    },
+    {
+      "id": "social_housing_relaxation",
+      "cl": "3.13",
+      "label": "Separate discretionary social-housing floor-area relaxation; Housing Agreement and Council approval required; not in K1/K2/K3",
+      "unbounded": true
+    }
+  ],
+  "excl": {
+    "balcony_pct": 0.08,
+    "enclosed_balcony_half": true,
+    "atria": {
+      "pct": 0.1,
+      "sf": 6000
+    },
+    "storage_m2": 3.7,
+    "parking_above_grade_factor": 0.7,
+    "amenity": {
+      "pct": 0.2,
+      "sf": 10000
+    },
+    "hotel_accessory": {
+      "pct": 0.2,
+      "areas": [
+        "A",
+        "B",
+        "C1",
+        "C3",
+        "F",
+        "O",
+        "G-georgia"
+      ]
+    },
+    "cl": "3.6/3.7/3.8/7.I"
+  },
+  "assumptions": {
+    "podium_f2f_m": 4.2,
+    "tower_f2f_m": 3.05,
+    "basis": "scheme assumption for the massing sketch; not a by-law value; declared in the FSR-basis row"
+  },
+  "h_areas": {
+    "1": {
+      "basic": 22.9,
+      "inc": 32.0,
+      "inc_cond": "100% residential rental tenure or at least 67% of residential floor area as social housing",
+      "inc_process": false
+    },
+    "2": {
+      "basic": 21.3,
+      "inc": 137.2,
+      "inc_cond": "DP Board after considering the criteria"
+    },
+    "3": {
+      "basic": null,
+      "basic_note": "Figure 1 planes (Granville Street envelope) - graphic, declared per parcel",
+      "inc": 27.4,
+      "inc_cond": "DP Board after considering Council policies and guidelines"
+    },
+    "4": {
+      "basic": 45.7,
+      "inc": 137.2,
+      "inc_cond": "DP Board after considering the criteria"
+    },
+    "5": {
+      "basic": 91.4,
+      "inc": 137.2,
+      "inc_cond": "DP Board after considering the criteria"
+    },
+    "6": {
+      "basic": 91.4,
+      "small_site_basic": 21.3,
+      "small_site": "corner frontage < 53.3 m or interior frontage < 61 m",
+      "inc": 36.6,
+      "inc_cond": "social housing extra density; DP Board"
+    },
+    "7": {
+      "basic": 91.4,
+      "inc": null
+    },
+    "8": {
+      "basic": 137.2,
+      "inc": null
+    }
+  },
+  "h_criteria": "size and location of the site; relationship with nearby residential areas; intent of the Plan; Council policies and guidelines; bulk, location and overall design; effect on site, surrounding buildings, streets and existing views; open space; general amenity; pedestrian amenities and public realm; character; overshadowing and view obstruction; environmental criteria; advisory submissions",
+  "cone_bonus": {
+    "pct": 0.1,
+    "cl": "ODP 4.4",
+    "who": "Development Permit Board, after considering Council policies and guidelines"
+  },
+  "daylight": {
+    "angle_single": 50,
+    "angle_sum": 70,
+    "dist": 24.0,
+    "vary_min": 3.7,
+    "cl": "ODP 5"
+  },
+  "retail": {
+    "trigger_frontage_ft": 75,
+    "min_pct": 0.25,
+    "entrance_cap_ft": 25,
+    "cl": "ODP 2 / definitions"
+  },
+  "pvg": {
+    "edition": "Approved 2024-07-10, last amended 2026-02-04",
+    "mechanics": "A protected view = origin point + view cone(s) + subject. A cone has two vertical boundaries (plan spread) and a horizontal lower boundary: the maximum geodetic height permitted.",
+    "encroach": {
+      "hard": "no part of the building, including appurtenances, within the cone (3.1.1)",
+      "minor": "rooftop amenity safety elements, vegetation, climate tech may be considered (3.1.2); low-profile or translucent (3.1.3); open-sided (3.1.4); max 2 m only on demonstrated hardship (3.1.5)",
+      "max_m": 2.0,
+      "max_m_cl": "PVG 3.1.5"
+    },
+    "view_shadow": "new elements within an existing encroachment's view shadow should align with its profile (3.3)",
+    "exceptional": {
+      "min_site_m2": 8000,
+      "views": [
+        "3 (QE Park)",
+        "B1",
+        "B2",
+        "D",
+        "12.2"
+      ],
+      "note": "Higher Buildings Policy process; maintain views to the Two Sisters (3.4)"
+    },
+    "views": [
+      [
+        "A",
+        "Seawall below Alder Terrace",
+        "Mount Seymour"
+      ],
+      [
+        "B1",
+        "Charleson Seawall",
+        "The Lions"
+      ],
+      [
+        "B2",
+        "Charleson Seawall",
+        "Crown/Grouse + Hotel Vancouver roof"
+      ],
+      [
+        "D",
+        "Leg-in-Boot Square",
+        "The Lions"
+      ],
+      [
+        "E",
+        "Cambie Bridge seawall stair",
+        "Mount Seymour"
+      ],
+      [
+        "G1",
+        "Olympic Shipyard Pier",
+        "North Shore Mountains"
+      ],
+      [
+        "G2",
+        "Olympic Shipyard Pier",
+        "North Shore Mountains"
+      ],
+      [
+        "H",
+        "Olympic Village Plaza stage",
+        "North Shore Mountains"
+      ],
+      [
+        "J1",
+        "Creekside Park north path",
+        "The Lions"
+      ],
+      [
+        "J2",
+        "Creekside Park north path",
+        "North Shore Mountains"
+      ],
+      [
+        "K",
+        "Seawall near Drake Street",
+        "City Hall"
+      ],
+      [
+        "3.2.1-3.2.4",
+        "QE Park viewing platform",
+        "North Shore Mountains"
+      ],
+      [
+        "9.1",
+        "Cambie at City Hall NW stairs",
+        "The Lions"
+      ],
+      [
+        "9.2",
+        "Cambie at City Hall NW stairs",
+        "North Shore Mountains"
+      ],
+      [
+        "10",
+        "Granville Island seawall west",
+        "Hollyburn Mountain"
+      ],
+      [
+        "20",
+        "Granville at W Broadway",
+        "North Shore Mountains"
+      ],
+      [
+        "21",
+        "Commercial at E Broadway",
+        "North Shore Mountains"
+      ],
+      [
+        "22",
+        "Mt Pleasant Clock, Main and Kingsway",
+        "North Shore Mountains"
+      ],
+      [
+        "27.1",
+        "Trout Lake south shore",
+        "The Lions"
+      ],
+      [
+        "27.2",
+        "Trout Lake south shore",
+        "North Shore Mountains"
+      ],
+      [
+        "28",
+        "Clinton Park south berm",
+        "North Shore Mountains"
+      ]
+    ]
+  },
+  "census": {
+    "measured": [
+      "residential FSR cap 3.00 (3.4) where applicable",
+      "non-residential FSR minimum 2.00 in C3/H",
+      "balcony exclusion 8% (3.6a)",
+      "enclosed balcony: half of 8% (3.7a)",
+      "atria lesser of 10% / 6000 sf (3.7b)",
+      "residential storage 3.7 m2 (3.6d)",
+      "above-grade parking counts 0.70 (3.8)",
+      "amenity exclusion lesser of 20% / 10000 sf (7.I)",
+      "basic height Column 2 (4.2)",
+      "view cone geodetic ceiling (4.4 + PVG)",
+      "retail continuity 75 ft trigger, 25% frontage, 25 ft entrances (2.1)",
+      "big-site thresholds 175/200 ft, 21000/24000 sf (3.1 L/M)",
+      "C2 dwelling-density pathway gate: frontage <= 23 m (3.2a)",
+      "Exceptional Downtown Site gate: 8000 m2 (PVG 3.4.1)"
+    ],
+    "eligible_ceiling": [
+      "area FSR maxima A 11.00 through J 3.00 (3.1): a ceiling to seek under, never an entitlement",
+      "height band between basic and increased maximum (Table 1 Column 3)",
+      "view cone +10% band (4.4)",
+      "heritage transfer +10% (3.14)",
+      "social housing 5.00 in L1/L2/M (3.2b)",
+      "big-site 5.00 in L1/L2/M (3.1)",
+      "C2 dwelling density 6.00 when the frontage and tenure gates are met (3.2a)"
+    ],
+    "interpretive": [
+      "uses 'similar to the foregoing' (1.x, 3.6c)",
+      "live-work qualifying conditions (1.4/1.8)",
+      "encroachment 'minor' classification (PVG 3.1.2-3.1.5)",
+      "view shadow profile alignment (PVG 3.3)",
+      "patio/roof deck exclusion on privacy review (3.6b)",
+      "daylight plane test 50 deg / sum 70 deg / 24.0 m (5.2-5.3): mechanics verbatim, per-window test not compiled; the probe shows an exploratory gap proxy"
+    ],
+    "discretionary": [
+      "height increases on the criteria (4.2-4.3)",
+      "social housing relaxation (3.13)",
+      "C2 dwelling-density pathway to 6.00 (3.2a)",
+      "heritage restoration bonus (3.9)",
+      "K-area SRO transfer (3.10)",
+      "amenity facility bonus (7.II)",
+      "retail continuity waivers (2.1c/2.4/2.5)",
+      "hardship relaxation (Interpretation)",
+      "daylight variance to 3.7 m (5.4)",
+      "cone encroachment 2 m hardship (PVG 3.1.5)"
+    ],
+    "process": [
+      "DP Board approval required for every development permit (S1 s.5)",
+      "guidelines: Board satisfied of spirit and intent (Intent)",
+      "heritage relaxation: Commission advice, neighbour notice, Council referral (Interpretation)",
+      "Council approval prior to permit for 3.13 and 7.II bonuses",
+      "Higher Buildings Policy path for Exceptional Sites (PVG 3.4)"
+    ]
+  },
+  "parcels": {
+    "d1": {
+      "id": "d1",
+      "label": "Granville strip mid-block (Downtown South)",
+      "attrs": {
+        "frontage": 22.0,
+        "depth": 36.0,
+        "area": 792.0,
+        "ground_geodetic": 21.0,
+        "fsr_area": "C4",
+        "h_area": "3",
+        "is_corner": false,
+        "frontage_ft": 72.2,
+        "area_sf": 8525.0
+      },
+      "cones": [
+        {
+          "id": "20",
+          "subject": "North Shore Mountains",
+          "origin": "Granville at W Broadway",
+          "ceiling_geodetic": 68.0,
+          "bearing": 8,
+          "edge_offset": -6.0,
+          "prov": "declared"
+        }
+      ],
+      "notes": "Height area 3: the basic maximum is the Figure 1 Granville envelope (graphic); this demo declares 18.3 m street-wall planes. Increase ceiling 27.4 m is verbatim.",
+      "figure1_declared": 18.3,
+      "declared": [
+        "fsr_area (ODP Map 1)",
+        "h_area (ODP Map 3)",
+        "ground_geodetic (survey stand-in)",
+        "cone plan extent and geodetic ceiling (ODP Map 4 / PVG sheets / open-data polygons pending)"
+      ]
+    },
+    "d2": {
+      "id": "d2",
+      "label": "Downtown South residential tower site",
+      "attrs": {
+        "frontage": 50.0,
+        "depth": 60.0,
+        "area": 3000.0,
+        "ground_geodetic": 6.0,
+        "fsr_area": "L1",
+        "h_area": "4",
+        "is_corner": true,
+        "frontage_ft": 164.0,
+        "area_sf": 32292.0
+      },
+      "cones": [
+        {
+          "id": "3.2.2",
+          "subject": "North Shore Mountains",
+          "origin": "QE Park viewing platform",
+          "ceiling_geodetic": 112.0,
+          "bearing": -14,
+          "edge_offset": 18.0,
+          "prov": "declared"
+        }
+      ],
+      "notes": "L1 ladder: 3.00 base, 5.00 where at least 67% of residential floor area is social housing or on a qualifying big site; office, institutional, cultural and hotel capped at 1.00 combined.",
+      "declared": [
+        "fsr_area (ODP Map 1)",
+        "h_area (ODP Map 3)",
+        "ground_geodetic (survey stand-in)",
+        "cone plan extent and geodetic ceiling (ODP Map 4 / PVG sheets / open-data polygons pending)"
+      ]
+    },
+    "d3": {
+      "id": "d3",
+      "label": "CBD core office site (east of Cambie)",
+      "attrs": {
+        "frontage": 40.0,
+        "depth": 55.0,
+        "area": 2200.0,
+        "ground_geodetic": 15.0,
+        "fsr_area": "A",
+        "h_area": "8",
+        "is_corner": false,
+        "frontage_ft": 131.2,
+        "area_sf": 23681.0
+      },
+      "cones": [
+        {
+          "id": "9.2",
+          "subject": "North Shore Mountains",
+          "origin": "Cambie at City Hall NW stairs",
+          "ceiling_geodetic": 142.0,
+          "bearing": 3,
+          "edge_offset": 10.0,
+          "prov": "declared"
+        }
+      ],
+      "notes": "Area A: FSR 11.00 ceiling, all-uses; dwelling uses are not in the s.1.1 permitted list (Central Business District core excludes residential).",
+      "declared": [
+        "fsr_area (ODP Map 1)",
+        "h_area (ODP Map 3)",
+        "ground_geodetic (survey stand-in)",
+        "cone plan extent and geodetic ceiling (ODP Map 4 / PVG sheets / open-data polygons pending)"
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "pod_low",
+      "title": "Podium only (street-wall)",
+      "pod": 5,
+      "tw": 0,
+      "plate": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "mid",
+      "title": "Podium + mid tower",
+      "pod": 3,
+      "tw": 12,
+      "plate": [
+        24,
+        20
+      ]
+    },
+    {
+      "id": "tall",
+      "title": "Podium + tall tower",
+      "pod": 3,
+      "tw": 32,
+      "plate": [
+        22,
+        18
+      ]
+    },
+    {
+      "id": "cone_test",
+      "title": "Tower pushed to the cone",
+      "pod": 2,
+      "tw": 24,
+      "plate": [
+        20,
+        16
+      ]
+    }
+  ],
+  "uses": {
+    "d1": [
+      [
+        "office",
+        "Office Commercial",
+        true
+      ],
+      [
+        "retail",
+        "Retail Commercial",
+        true
+      ],
+      [
+        "hotel",
+        "Hotel",
+        true
+      ],
+      [
+        "res",
+        "Dwelling Uses",
+        true
+      ],
+      [
+        "lw",
+        "Live-work (Map 1A site, street conditions)",
+        null
+      ]
+    ],
+    "d2": [
+      [
+        "res",
+        "Dwelling Uses",
+        true
+      ],
+      [
+        "office",
+        "Office Uses (<= 1.00 FSR combined)",
+        true
+      ],
+      [
+        "retail",
+        "Retail (corner site, 2500 sf cap)",
+        true
+      ],
+      [
+        "hotel",
+        "Hotel (<= 1.00 combined cap)",
+        true
+      ]
+    ],
+    "d3": [
+      [
+        "office",
+        "Office Commercial",
+        true
+      ],
+      [
+        "retail",
+        "Retail Commercial",
+        true
+      ],
+      [
+        "hotel",
+        "Hotel",
+        true
+      ],
+      [
+        "res",
+        "Dwelling Uses",
+        false
+      ],
+      [
+        "li",
+        "Light Industrial (DP Board compatibility)",
+        null
+      ]
+    ]
+  },
+  "use_regimes": {
+    "A": {
+      "cl": "ODP 1.1",
+      "dwelling": "not_listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "B": {
+      "cl": "ODP 1.1",
+      "dwelling": "not_listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "C1": {
+      "cl": "ODP 1.1",
+      "dwelling": "not_listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "E": {
+      "cl": "ODP 1.1 + 1.2",
+      "dwelling": "existing_2015",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ],
+      "note": "Dwelling uses existing as of March 26, 2015 may be permitted (1.2)."
+    },
+    "F": {
+      "cl": "ODP 1.1",
+      "dwelling": "not_listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "C2": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)",
+        "Micro dwelling, subject to ZDB s.11 (1.7)",
+        "Live-work on Map 1A sites, street conditions (1.4)"
+      ]
+    },
+    "C3": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)",
+        "Live-work on Map 1A sites, street conditions (1.4)"
+      ]
+    },
+    "C4": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "G": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "H": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "J": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "O": {
+      "cl": "ODP 1.3",
+      "dwelling": "listed",
+      "uses": [
+        "Hotel",
+        "Light Industrial",
+        "Office Commercial",
+        "Other Commercial (incl. Body-Rub Parlour)",
+        "Parking Area and Parking Garage (s.6)",
+        "Parks and Open Space",
+        "Public and Institutional",
+        "Dwelling Uses",
+        "Retail Commercial",
+        "Social, Recreational and Cultural (incl. Casino - Class 1, Bingo Hall)"
+      ]
+    },
+    "K1": {
+      "cl": "ODP 1.10 + 1.11",
+      "dwelling": "not_listed",
+      "uses": [
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Garage (s.6)",
+        "Retail Uses (Vehicle Dealer limited to rental)",
+        "Service Uses (listed exceptions apply)",
+        "Cultural and Recreational Uses (incl. Casino - Class 1, Bingo Hall)",
+        "Rooming House existing as of October 7, 1997"
+      ]
+    },
+    "K2": {
+      "cl": "ODP 1.10 + 1.12",
+      "dwelling": "listed",
+      "uses": [
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Garage (s.6)",
+        "Retail Uses (Vehicle Dealer limited to rental)",
+        "Service Uses (listed exceptions apply)",
+        "Cultural and Recreational Uses (incl. Casino - Class 1, Bingo Hall)",
+        "Dwelling Uses"
+      ]
+    },
+    "K3": {
+      "cl": "ODP 1.10 + 1.13",
+      "dwelling": "listed",
+      "uses": [
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Garage (s.6)",
+        "Retail Uses (Vehicle Dealer limited to rental)",
+        "Service Uses (listed exceptions apply)",
+        "Cultural and Recreational Uses (excl. Casino - Class 1, Bingo Hall)",
+        "Dwelling Uses"
+      ]
+    },
+    "L1": {
+      "cl": "ODP 1.14",
+      "dwelling": "listed",
+      "uses": [
+        "Cultural and Recreational Uses (excl. Arcade, Casino - Class 1, Bingo Hall)",
+        "Dwelling Uses",
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Uses (s.6)",
+        "Retail Uses (Grocery or Drug Store, Retail Store only)",
+        "Service Uses (limited list incl. Hotel, Restaurant - Class 1)",
+        "Live-work on Map 1A sites, street conditions (1.8)"
+      ]
+    },
+    "N": {
+      "cl": "ODP 1.14",
+      "dwelling": "listed",
+      "uses": [
+        "Cultural and Recreational Uses (excl. Arcade, Casino - Class 1, Bingo Hall)",
+        "Dwelling Uses",
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Uses (s.6)",
+        "Retail Uses (Grocery or Drug Store, Retail Store only)",
+        "Service Uses (limited list incl. Hotel, Restaurant - Class 1)",
+        "Live-work on Map 1A sites, street conditions (1.8)"
+      ]
+    },
+    "L2": {
+      "cl": "ODP 1.15 + 1.16",
+      "dwelling": "listed",
+      "uses": [
+        "Cultural and Recreational Uses (excl. Arcade, Casino - Class 1 and 2, Bingo Hall)",
+        "Dwelling Uses",
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Uses (s.6)",
+        "Retail Uses (Grocery or Drug Store, Retail Store only)",
+        "Service Uses (limited list, no Hotel)",
+        "In buildings existing on December 11, 2001 only (no alteration, extension or new building): Retail (Furniture or Appliance Store, Secondhand Store, Vehicle Dealer) (1.16a)",
+        "Existing-building only: listed Service, Manufacturing, Transportation and Storage, Utility and Communication, Wholesale uses (1.16b-f)"
+      ]
+    },
+    "M": {
+      "cl": "ODP 1.17",
+      "dwelling": "listed",
+      "uses": [
+        "Cultural and Recreational Uses (excl. Arcade, Casino - Class 1, Bingo Hall)",
+        "Dwelling Uses",
+        "Institutional Uses",
+        "Office Uses",
+        "Parking Uses (s.6)",
+        "Retail Uses (except Furniture or Appliance Store, Vehicle Dealer)",
+        "Service Uses (listed exceptions apply)",
+        "Live-work on Map 1A sites, street conditions (1.8)"
+      ]
+    },
+    "_universal": {
+      "all": [
+        "Cannabis Store, subject to ZDB s.11 (1.18)"
+      ],
+      "where_dwelling": [
+        "Temporary Modular Housing, subject to ZDB s.11; exempt from the ODP use and design provisions (1.19)"
+      ]
+    }
+  },
+  "uncompiled": [
+    {
+      "scope": "ODP Maps 1/3/4, Figure 1 (graphics)",
+      "handling": "declared memberships and ceilings, per-row provenance chips; open-data ingestion is the replacement path"
+    },
+    {
+      "scope": "Higher Buildings Policy",
+      "handling": "declared as the process behind PVG 3.4 and view 3 encroachments"
+    },
+    {
+      "scope": "Transfer of Density Policy and Procedure",
+      "handling": "channel present; donor-site ledger is a declared input, never computed"
+    },
+    {
+      "scope": "Downtown Design Guidelines and area guidelines",
+      "handling": "advisory tier, live model call, never a verdict"
+    },
+    {
+      "scope": "Parking By-law, s.10/11 general regulations",
+      "handling": "declared"
+    },
+    {
+      "scope": "Provincial TOA minimums near stations",
+      "handling": "declared overlay, verify at compile time"
+    }
+  ]
+}

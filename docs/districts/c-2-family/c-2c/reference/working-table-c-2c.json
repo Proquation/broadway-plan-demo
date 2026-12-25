@@ -1,0 +1,1594 @@
+{
+  "district": "C-2C",
+  "edition": "May 2026",
+  "source_url": "https://bylaws.vancouver.ca/Zoning/zoning-by-law-district-schedule-c-2c.pdf",
+  "classification_vocabulary": [
+    "site",
+    "hard",
+    "declared",
+    "discretionary",
+    "relaxation",
+    "interp",
+    "scoped_out",
+    "contextual"
+  ],
+  "disposition_vocabulary": [
+    "compiled",
+    "routed",
+    "uncompiled"
+  ],
+  "rows": [
+    {
+      "clause_id": "1.1",
+      "page": 1,
+      "verbatim_snippet": "1.1 Intent The intent of this schedule is to provide for a wide range of goods and services, to maintain commercial uses that require central locations to serve larger neighbourhoods, districts or communities, and to encourage creation of a pedestrian-oriented district shopping area by allowing more residential floor area and limiting the floor area for office uses. In addition, this schedule encourages mixed-use residential buildings that contain secure rental housing by including provisions for residential rental tenure buildings. Without limitation, applicable Council policies and guidelines for consideration include the C-2B, C-2C and C-2C1 Guidelines, C-2C Broadway and Commercial Drive Guidelines, and C-2, C-2B, C-2C, and C-2C1 Guidelines for Residential Rental Tenure Buildings.",
+      "kind": "interp",
+      "applies_to": [
+        "all C-2C applications"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "C-2B, C-2C and C-2C1 Guidelines",
+        "C-2C Broadway and Commercial Drive Guidelines",
+        "C-2, C-2B, C-2C, and C-2C1 Guidelines for Residential Rental Tenure Buildings"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Intent and guideline conformance require planning interpretation and are advisory-tier inputs."
+    },
+    {
+      "clause_id": "1.2",
+      "page": 1,
+      "verbatim_snippet": "1.2 Overview The table below provides an overview of outright and conditional approval uses in the C-2C district, categorized by the minimum site area required, where applicable. Applicable density, form and placement regulations in section 3 of this schedule are cross-referenced in the third column. Density, Form Minimum Use and Placement Site Area Regulations Mixed-Use Residential Building that is a residential rental tenure 3.1 -- building Other uses in section 2.1 of this schedule 3.2",
+      "kind": "declared",
+      "applies_to": [
+        "all uses in section 2.1"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.1",
+        "3.2"
+      ],
+      "disposition": "routed"
+    },
+    {
+      "clause_id": "2.1",
+      "page": 1,
+      "verbatim_snippet": "2.1 Outright and Conditional Approval Uses All outright and conditional approval uses are subject to all other provisions of this by-law, including Section 2, Section 10 and Section 11, and compliance with the regulations of this schedule including section 2.2.",
+      "kind": "declared",
+      "applies_to": [
+        "every use listed in the section 2.1 use table"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "Section 2",
+        "Section 10",
+        "Section 11",
+        "2.2"
+      ],
+      "disposition": "routed",
+      "note": "Every use-table row remains enumerated in district-c-2c.json; this locator supports the schedule-wide routing and cross-reference obligation."
+    },
+    {
+      "clause_id": "2.2.1",
+      "page": 5,
+      "verbatim_snippet": "2.2.1 All commercial uses listed in section 2.1 of this schedule must be carried on wholly within a completely enclosed building, other than the following: (a) arts and culture event; (b) display of flowers, plants, fruits and vegetables; (c) farmers’ market; (d) gasoline station - full serve; (e) gasoline station - split island; (f) hydrotherapy, thermal therapy, or both; (g) neighbourhood public house; (h) outdoor eating area in combination with a club, grocery or drug store, or retail store, subject to any conditions that the Director of Planning considers necessary, having regard to the area and location of the eating area with respect to adjoining sites, the hours of operation and the intent of this schedule; (i) parking and loading facilities; (j) public bike share; (k) restaurant; (l) shared e-scooter system; and (m) urban farm - class B, except that the Director of Planning may vary this regulation to permit the outdoor display of retail goods and the Director of Planning may impose any conditions that the Director of Planning considers necessary, having regard to the types of merchandise, the area and location of the display with respect to adjoining sites, the hours of operation and the intent of this schedule.",
+      "kind": "discretionary",
+      "applies_to": [
+        "commercial uses listed in section 2.1"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "2.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Use-operation enclosure, listed exceptions, outdoor-display variation and conditions are not massing checks."
+    },
+    {
+      "clause_id": "2.2.2",
+      "page": 5,
+      "verbatim_snippet": "2.2.2 Any of the non-dwelling uses listed in section 2.1 of this schedule are permitted in a mixed-use residential building.",
+      "kind": "declared",
+      "applies_to": [
+        "mixed-use residential building"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "2.1"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "2.2.3",
+      "page": 5,
+      "verbatim_snippet": "2.2.3 No portion of the first storey of a mixed-use residential building, to a depth of 10.7 m from the front wall of the building and extending across its full width, may be used for residential purposes except for entrances to the residential portion.",
+      "kind": "hard",
+      "applies_to": [
+        "mixed-use residential building"
+      ],
+      "numbers+units": [
+        {
+          "value": 10.7,
+          "unit": "m depth from the front wall"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "2.2.4",
+      "rule_part": "mandatory base restriction",
+      "page": 5,
+      "verbatim_snippet": "2.2.4 Only dwelling uses are permitted on the third floor of any building",
+      "kind": "hard",
+      "applies_to": [
+        "all buildings"
+      ],
+      "numbers+units": [
+        {
+          "value": 3,
+          "unit": "storey index"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "2.2.4",
+      "rule_part": "Director variation",
+      "page": 5,
+      "verbatim_snippet": "except that the Director of Planning may vary this requirement if the Director of Planning is satisfied that dwelling use is inappropriate or impractical.",
+      "kind": "discretionary",
+      "applies_to": [
+        "all buildings seeking a variation from the mandatory base restriction"
+      ],
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The variation depends on a Director-of-Planning judgment about whether dwelling use is inappropriate or impractical."
+    },
+    {
+      "clause_id": "2.2.5(a)",
+      "page": 5,
+      "verbatim_snippet": "2.2.5 Development on any site consisting of 3 or more dwelling units that: (a) requires the demolition, or change of use or occupancy of a rental housing unit on that site; or",
+      "kind": "scoped_out",
+      "applies_to": [
+        "development with rental-housing demolition, use or occupancy history"
+      ],
+      "numbers+units": [
+        {
+          "value": 3,
+          "unit": "dwelling units (minimum)"
+        }
+      ],
+      "cross_refs": [
+        "Rental Housing Stock Official Development Plan"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The trigger continues on page 6 and the resulting obligations are governed by the Rental Housing Stock Official Development Plan."
+    },
+    {
+      "clause_id": "2.2.5(b)",
+      "page": 6,
+      "verbatim_snippet": "(b) would have required such demolition, or change of use or occupancy had a person, during the 3 years preceding the date of application for a development permit, not demolished 1 or more rental housing units or changed their use or occupancy, is subject to the Rental Housing Stock Official Development Plan.",
+      "kind": "scoped_out",
+      "applies_to": [
+        "development with rental-housing demolition, use or occupancy history"
+      ],
+      "numbers+units": [
+        {
+          "value": 3,
+          "unit": "years lookback"
+        },
+        {
+          "value": 1,
+          "unit": "rental housing unit (minimum)"
+        }
+      ],
+      "cross_refs": [
+        "Rental Housing Stock Official Development Plan"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Eligibility and replacement obligations are governed by the Rental Housing Stock Official Development Plan."
+    },
+    {
+      "clause_id": "2.2.6",
+      "page": 6,
+      "verbatim_snippet": "2.2.6 Multiple conversion dwelling, resulting from the conversion of a building existing prior to June 18, 1956, may be permitted if: (a) the Director of Planning considers: (i) the quality and liveability of the resulting units, (ii) the suitability of the building for conversion in terms of age and size, and (iii) the impact of the conversion on adjacent properties and the character of the area; (b) there are no additions to the building; and (c) no housekeeping or sleeping units are created.",
+      "kind": "discretionary",
+      "applies_to": [
+        "multiple conversion dwelling"
+      ],
+      "numbers+units": [
+        {
+          "value": "June 18, 1956",
+          "unit": "building-existence cutoff date"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Conversion approval depends on Director-of-Planning judgments and existing-building facts beyond parcel massing."
+    },
+    {
+      "clause_id": "2.2.7",
+      "page": 6,
+      "verbatim_snippet": "2.2.7 Principal dwelling unit with lock-off unit may be permitted only in a mixed-use residential building.",
+      "kind": "declared",
+      "applies_to": [
+        "principal dwelling unit with lock-off unit"
+      ],
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "compiled",
+      "predicate": {
+        "attr": "building_form",
+        "op": "==",
+        "value": "mixed-use-residential-building"
+      },
+      "unknown_result": "data-needed",
+      "compiled_mechanism": "Pathway eligibility predicate; an unknown building form never passes silently."
+    },
+    {
+      "clause_id": "2.2.8",
+      "page": 6,
+      "verbatim_snippet": "2.2.8 No portion of a storey having an elevation within 2.0 m of street grade on the fronting street, to a depth of 10.7 m of the front wall of the building and extending across its full width, may be used for general office except for: (a) an insurance or travel agency or real estate office; and (b) entrances to the general office portion, and in the case of a site abutting more than 1 street, the fronting street is to be determined by the Director of Planning.",
+      "kind": "contextual",
+      "applies_to": [
+        "general office"
+      ],
+      "numbers+units": [
+        {
+          "value": 2,
+          "unit": "m elevation from street grade"
+        },
+        {
+          "value": 10.7,
+          "unit": "m depth from the front wall"
+        },
+        {
+          "value": 1,
+          "unit": "street threshold"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "context_bundle": {
+        "required_facts": [
+          "storey_elevation_relative_to_street_grade_m",
+          "fronting_street_designation",
+          "site_street_abutment_count"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "in the case of a site abutting more than 1 street, the fronting street is to be determined by the Director of Planning"
+      },
+      "uncompiled_reason": "The measured office-depth restriction is captured, but multi-street front selection is a Director-of-Planning determination."
+    },
+    {
+      "clause_id": "2.2.9",
+      "page": 6,
+      "verbatim_snippet": "2.2.9 Farmers’ market may be permitted if the Director of Planning considers the appropriateness of the use with respect to compatibility with nearby sites, parking, traffic, noise, hours of operation, size of facility and pedestrian amenity.",
+      "kind": "discretionary",
+      "applies_to": [
+        "farmers’ market"
+      ],
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Approval is an enumerated Director-of-Planning judgment."
+    },
+    {
+      "clause_id": "2.2.10(a)",
+      "page": 6,
+      "verbatim_snippet": "2.2.10 Accessory buildings customarily ancillary to any uses listed in section 2.1 of this schedule are permitted as an outright approval use if: (a) no accessory building exceeds 3.7 m in height measured to: (i) the highest point of a flat roof, (ii) the deck line of a mansard roof, or (iii) the mean height between the eaves and the ridge of a gable, hip or gambrel roof, provided that no portion of an accessory building exceeds 4.6 m in building height;",
+      "kind": "hard",
+      "applies_to": [
+        "accessory buildings"
+      ],
+      "numbers+units": [
+        {
+          "value": 3.7,
+          "unit": "m roof-datum height"
+        },
+        {
+          "value": 4.6,
+          "unit": "m absolute building height"
+        }
+      ],
+      "cross_refs": [
+        "2.1"
+      ],
+      "disposition": "compiled",
+      "compiled_mechanism": "Roof-type datum is encoded for flat, mansard, gable, hip and gambrel roofs."
+    },
+    {
+      "clause_id": "2.2.10(b)-(c)",
+      "page": 7,
+      "verbatim_snippet": "(b) all accessory buildings are located in the rear yard; and (c) the total floor area of all accessory buildings, measured to the extreme outer limits of the building, does not exceed 15% of the total site area,",
+      "kind": "hard",
+      "applies_to": [
+        "accessory buildings"
+      ],
+      "numbers+units": [
+        {
+          "value": 15,
+          "unit": "% of total site area"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "2.2.10 variation",
+      "page": 7,
+      "verbatim_snippet": "except that the Director of Planning may vary the maximum building height, the location regulations, and the floor area regulations to a maximum total floor area not exceeding 33.3% of the gross floor area of the principal use.",
+      "kind": "discretionary",
+      "applies_to": [
+        "accessory buildings seeking height, location or floor-area variation"
+      ],
+      "numbers+units": [
+        {
+          "value": 33.3,
+          "unit": "% of principal-use gross floor area (maximum)"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The variation is expressly discretionary."
+    },
+    {
+      "clause_id": "2.2.11",
+      "page": 7,
+      "verbatim_snippet": "2.2.11 Accessory uses customarily ancillary to any use listed in section 2.1 of this schedule are permitted provided that the total floor area of all accessory uses does not exceed 25% of the gross floor area of the principal use, unless permitted as an outright approval use pursuant to section 2.1 of this schedule or the accessory use is a home-based business, except that the Director of Planning may vary the floor area regulations to a maximum total floor area not exceeding 33.3% of the gross floor area of the principal use.",
+      "kind": "hard",
+      "applies_to": [
+        "accessory uses"
+      ],
+      "numbers+units": [
+        {
+          "value": 25,
+          "unit": "% of principal-use gross floor area"
+        },
+        {
+          "value": 33.3,
+          "unit": "% of principal-use gross floor area"
+        }
+      ],
+      "cross_refs": [
+        "2.1"
+      ],
+      "disposition": "compiled",
+      "note": "Base limit and exceptions are declared; the Director-of-Planning variation is uncompiled."
+    },
+    {
+      "clause_id": "2.2.12",
+      "page": 7,
+      "verbatim_snippet": "2.2.12 Accessory uses customarily ancillary to any conditional approval use listed in section 2.1 of this schedule must comply with the provisions in section 2.2.11 above.",
+      "kind": "declared",
+      "applies_to": [
+        "accessory uses ancillary to conditional approval uses"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "2.1",
+        "2.2.11"
+      ],
+      "disposition": "routed"
+    },
+    {
+      "clause_id": "2.2.13",
+      "page": 7,
+      "verbatim_snippet": "2.2.13 Any other use that is not specifically listed and defined as a use in Section 2 of this by-law may be permitted if the Director of Planning considers the use to be comparable in nature to the uses listed in this schedule, having regard to the intent of this schedule.",
+      "kind": "discretionary",
+      "applies_to": [
+        "uncategorized use not listed and defined in Section 2"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "Section 2",
+        "1.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Comparability and intent are Director-of-Planning judgments."
+    },
+    {
+      "clause_id": "3",
+      "page": 8,
+      "verbatim_snippet": "3 DENSITY, FORM AND PLACEMENT REGULATIONS This section contains density, form and placement regulations organized by use.",
+      "kind": "declared",
+      "applies_to": [
+        "all section 2.1 uses"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.2",
+        "3.1",
+        "3.2"
+      ],
+      "disposition": "routed"
+    },
+    {
+      "clause_id": "3.1",
+      "page": 8,
+      "verbatim_snippet": "3.1 Mixed-Use Residential Building that is a Residential Rental Tenure Building Mixed-use residential building that is a residential rental tenure building is subject to the following regulations. For the purposes of this schedule, “residential rental tenure building” means a building: (a) that is located outside of sub-area A, which is illustrated in Map 1: Sub-Area A at the end of this schedule; (b) that is a mixed-use residential building and contains at least 3 dwelling units; (c) where all of the dwelling units are non-stratified and secured as residential rental tenure; (d) where at least 35% of the total dwelling units have 2 or more bedrooms; and (e) where the third storey and above, measured from the front property line, is limited to dwelling use only.",
+      "kind": "contextual",
+      "applies_to": [
+        "mixed-use residential building seeking section 3.1 routing"
+      ],
+      "numbers+units": [
+        {
+          "value": 3,
+          "unit": "dwelling units (minimum)"
+        },
+        {
+          "value": 35,
+          "unit": "% of total dwelling units"
+        },
+        {
+          "value": 2,
+          "unit": "bedrooms per qualifying unit (minimum)"
+        },
+        {
+          "value": 3,
+          "unit": "storey index"
+        }
+      ],
+      "cross_refs": [
+        "Map 1: Sub-Area A"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "in_subarea_a",
+          "mixed_use_residential_building",
+          "dwelling_unit_count",
+          "all_units_non_stratified",
+          "all_units_secured_residential_rental_tenure",
+          "two_or_more_bedroom_unit_share_percent",
+          "storey_three_and_above_use"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "located outside of sub-area A, which is illustrated in Map 1: Sub-Area A at the end of this schedule",
+        "fact_sources": {
+          "in_subarea_a": "official-map",
+          "mixed_use_residential_building": "application-declaration",
+          "dwelling_unit_count": "application-declaration",
+          "all_units_non_stratified": "application-declaration",
+          "all_units_secured_residential_rental_tenure": "application-declaration",
+          "two_or_more_bedroom_unit_share_percent": "application-declaration",
+          "storey_three_and_above_use": "application-declaration"
+        }
+      },
+      "derived_result": {
+        "attr": "qualifies_for_section_3_1",
+        "conditions_all_required": [
+          {
+            "attr": "in_subarea_a",
+            "op": "==",
+            "value": false,
+            "clause": "3.1(a)"
+          },
+          {
+            "attr": "mixed_use_residential_building",
+            "op": "==",
+            "value": true,
+            "clause": "3.1(b)"
+          },
+          {
+            "attr": "dwelling_unit_count",
+            "op": ">=",
+            "value": 3,
+            "clause": "3.1(b)"
+          },
+          {
+            "attr": "all_units_non_stratified",
+            "op": "==",
+            "value": true,
+            "clause": "3.1(c)"
+          },
+          {
+            "attr": "all_units_secured_residential_rental_tenure",
+            "op": "==",
+            "value": true,
+            "clause": "3.1(c)"
+          },
+          {
+            "attr": "two_or_more_bedroom_unit_share_percent",
+            "op": ">=",
+            "value": 35,
+            "clause": "3.1(d)"
+          },
+          {
+            "attr": "storey_three_and_above_use",
+            "op": "==",
+            "value": "dwelling-only",
+            "clause": "3.1(e)"
+          }
+        ],
+        "all_conditions_true": true,
+        "all_facts_known_and_any_condition_false": false,
+        "any_required_fact_unknown": "unknown",
+        "unknown_result": "data-needed",
+        "no_false_default": true
+      }
+    },
+    {
+      "clause_id": "3.1.1.1",
+      "page": 8,
+      "verbatim_snippet": "3.1.1.1 The maximum floor space ratio is 3.50 for all uses combined, provided that the floor space ratio for non- dwelling uses on the first storey facing the street is at least 0.35.",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.1 residential rental tenure building"
+      ],
+      "numbers+units": [
+        {
+          "value": 3.5,
+          "unit": "FSR maximum"
+        },
+        {
+          "value": 0.35,
+          "unit": "FSR minimum first-storey street-facing non-dwelling"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled",
+      "compiled_mechanism": {
+        "role": "shared-prerequisite-before-density-cap-resolution",
+        "predicate": {
+          "attr": "first_storey_street_facing_non_dwelling_fsr",
+          "op": ">=",
+          "value": 0.35
+        },
+        "when_satisfied": "continue-to-corner-qualifier-resolution",
+        "when_known_failed": {
+          "fsrCap": null,
+          "status": "failed-prerequisite"
+        },
+        "when_unknown": {
+          "fsrCap": 3.5,
+          "fsrCapRole": "placeholder",
+          "status": "data-needed"
+        }
+      }
+    },
+    {
+      "clause_id": "3.1.1.2",
+      "page": 8,
+      "verbatim_snippet": "3.1.1.2 Despite section 3.1.1.1 above, for a corner site, the maximum floor space ratio is 3.70 for all uses combined, provided that: (a) the floor space ratio for non-dwelling uses on the first storey facing the street is at least 0.35; (b) the length of the front property line facing the street is at least 45.7 m; and (c) the site has a minimum site area of 1,672 m2.",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.1 building on a qualifying corner site"
+      ],
+      "numbers+units": [
+        {
+          "value": 3.7,
+          "unit": "FSR maximum"
+        },
+        {
+          "value": 0.35,
+          "unit": "FSR minimum first-storey street-facing non-dwelling"
+        },
+        {
+          "value": 45.7,
+          "unit": "m front property line"
+        },
+        {
+          "value": 1672,
+          "unit": "m² site area"
+        }
+      ],
+      "cross_refs": [
+        "3.1.1.1"
+      ],
+      "disposition": "compiled",
+      "compiled_mechanism": {
+        "role": "corner-cap-resolution-after-shared-prerequisite-passes",
+        "required_facts": [
+          "is_corner",
+          "frontage",
+          "area"
+        ],
+        "when_all_conditions_true": {
+          "fsrCap": 3.7,
+          "status": "resolved"
+        },
+        "when_all_facts_known_and_any_condition_false": {
+          "fsrCap": 3.5,
+          "status": "resolved"
+        },
+        "when_any_required_fact_unknown": {
+          "fsrCap": 3.5,
+          "fsrCapRole": "placeholder",
+          "status": "data-needed"
+        }
+      }
+    },
+    {
+      "clause_id": "3.1.1.3",
+      "page": 8,
+      "verbatim_snippet": "3.1.1.3 Despite sections 3.1.1.1 and 3.1.1.2 above, the Director of Planning may increase the permitted floor space ratio by up to 0.05 for exterior circulation located above the first storey.",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.1 building with exterior circulation above the first storey"
+      ],
+      "numbers+units": [
+        {
+          "value": 0.05,
+          "unit": "FSR increase maximum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.1.1",
+        "3.1.1.2"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The increase is expressly discretionary."
+    },
+    {
+      "clause_id": "3.1.2.1",
+      "page": 9,
+      "verbatim_snippet": "3.1.2.1 Maximum unit frontage for any commercial use 15.3 m",
+      "kind": "hard",
+      "applies_to": [
+        "commercial use in a section 3.1 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 15.3,
+          "unit": "m commercial unit frontage maximum"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.2",
+      "page": 9,
+      "verbatim_snippet": "3.1.2.2 Maximum building height: (a) where the floor-to-floor height for non-dwelling uses located on the first storey, facing the street is: (i) 5.2 m or greater 22.0 m and 6 storeys (ii) less than 5.2 m 19.8 m and 6 storeys (b) for portions of a building located within 4.6 m of the ultimate 6.1 m rear property line",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 5.2,
+          "unit": "m first-storey floor-to-floor branch threshold"
+        },
+        {
+          "value": 22,
+          "unit": "m building height maximum"
+        },
+        {
+          "value": 6,
+          "unit": "storeys maximum"
+        },
+        {
+          "value": 5.2,
+          "unit": "m first-storey floor-to-floor branch threshold"
+        },
+        {
+          "value": 19.8,
+          "unit": "m building height maximum"
+        },
+        {
+          "value": 6,
+          "unit": "storeys maximum"
+        },
+        {
+          "value": 4.6,
+          "unit": "m rear-property-line band depth"
+        },
+        {
+          "value": 6.1,
+          "unit": "m rear-band height maximum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.6",
+        "3.1.2.7",
+        "3.1.2.8",
+        "3.1.2.9"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.3",
+      "page": 9,
+      "verbatim_snippet": "3.1.2.3 Minimum front yard depth 2.5 m",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 2.5,
+          "unit": "m front yard depth minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.10",
+        "3.1.2.12"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.4",
+      "page": 9,
+      "verbatim_snippet": "3.1.2.4 Minimum side yard width for a side yard that: (a) adjoins a site located in any RM district, without the 1.5 m intervention of a lane (b) adjoins a site located in any RA, R1 or RT district, without the 0.9 m intervention of a lane (c) does not adjoin a site located in an R district not required",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.1 side yard"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.5,
+          "unit": "m side yard minimum"
+        },
+        {
+          "value": 0.9,
+          "unit": "m side yard minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.11",
+        "3.1.2.12",
+        "3.1.2.14"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "edge_adjacent_district",
+          "lane_intervenes"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "adjoins a site located in any RM district, without the intervention of a lane; adjoins a site located in any RA, R1 or RT district, without the intervention of a lane; does not adjoin a site located in an R district"
+      }
+    },
+    {
+      "clause_id": "3.1.2.5",
+      "page": 9,
+      "verbatim_snippet": "3.1.2.5 Minimum rear yard depth and rear setback for portions of a building: (a) containing non-dwelling uses only, and less than 6.1 m in 1.5 m height (b) containing non-dwelling uses only, and 6.1 m or more in 4.6 m height (c) containing dwelling uses 4.6 m",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.1 rear building portions"
+      ],
+      "numbers+units": [
+        {
+          "value": 6.1,
+          "unit": "m height branch threshold"
+        },
+        {
+          "value": 1.5,
+          "unit": "m rear yard/setback minimum"
+        },
+        {
+          "value": 6.1,
+          "unit": "m height branch threshold"
+        },
+        {
+          "value": 4.6,
+          "unit": "m rear yard/setback minimum"
+        },
+        {
+          "value": 4.6,
+          "unit": "m rear yard/setback minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.15",
+        "3.1.2.16",
+        "3.1.2.17",
+        "3.1.2.18"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.6",
+      "page": 10,
+      "verbatim_snippet": "3.1.2.6 Building height in section 3.1.2.2(a) above Front Rear is measured from a plane formed by lines extending horizontally back from the officially 19.8 m measured established building grades at the front from 135° < 4.6 m property line. building grade at 15.3 m the front 6.1 m measured",
+      "kind": "interp",
+      "applies_to": [
+        "section 3.1 building height under 3.1.2.2(a)"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.1.2.2(a)"
+      ],
+      "disposition": "compiled",
+      "note": "The IR preserves the measurement basis; resolving officially established building grades requires source data."
+    },
+    {
+      "clause_id": "3.1.2.7",
+      "page": 10,
+      "verbatim_snippet": "3.1.2.7 The maximum building height in section property from base line 3.1.2.2(b) above does not apply to portions of surface a building where the rear yard has been Base surface decreased under section 3.1.2.16 below. Property line",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.1 rear portion using the corner rear-yard decrease"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.1.2.2(b)",
+        "3.1.2.16"
+      ],
+      "disposition": "uncompiled",
+      "context_bundle": {
+        "required_facts": [
+          "rear_yard_decrease_under_3_1_2_16_approved",
+          "is_corner",
+          "distance_from_adjoining_site_m",
+          "decreased_portion_width_m",
+          "rear_abuts_r_district",
+          "adjacent_site_yard_type",
+          "lane_intervenes"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "where the rear yard has been decreased under section 3.1.2.16 below"
+      },
+      "uncompiled_reason": "This height exception depends on the unresolved section 3.1.2.16 corner geometry and contextual prohibition."
+    },
+    {
+      "clause_id": "3.1.2.8",
+      "page": 10,
+      "verbatim_snippet": "3.1.2.8 Despite the maximum building height in Maximum building height sections 3.1.2.2 and 3.1.2.7 above, no Rear wall portion of the building may extend above an Building height envelope envelope formed by a vertical line measuring 15.3 m in height at the front property line and Diagram: Front yard, rear yard and rear setback a plane formed by an angle of 135 degrees for a building where the first floor contains measured from the vertical, except where: non-dwelling uses only Front Rear (a) the site frontage faces a street: (i) with a total width measuring 24.4 m or greater, measured from property line to property line or, 4.6 m where any building lines exist, Containing dwelling uses measured from the building line or 1.5 m lines, and Containing non-dwelling uses only (ii) generally running north-south; or Front yard depth (b) the site frontage faces a street with a total width measuring more than 27.5 m, Property line measured from property line to property line or, where any building lines exist, measured from the building line or lines.",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 15.3,
+          "unit": "m envelope vertex height"
+        },
+        {
+          "value": 135,
+          "unit": "degrees from vertical"
+        },
+        {
+          "value": 24.4,
+          "unit": "m street-width exemption minimum"
+        },
+        {
+          "value": 27.5,
+          "unit": "m street-width exemption threshold (strictly greater)"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.2",
+        "3.1.2.7"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "fronting_street_orientation",
+          "street_width_property_line_to_property_line_m",
+          "building_lines_exist",
+          "street_width_building_line_to_building_line_m"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "except where the site frontage faces a street with a total width measuring 24.4 m or greater ... and generally running north-south; or the site frontage faces a street with a total width measuring more than 27.5 m"
+      }
+    },
+    {
+      "clause_id": "3.1.2.9",
+      "page": 10,
+      "verbatim_snippet": "3.1.2.9 The Director of Planning or Development Permit Board may increase the maximum building height if the Director of Planning or Development Permit Board considers the intent of this schedule and all applicable Council policies and guidelines. Front Yard",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The increase is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.1.2.10",
+      "page": 10,
+      "verbatim_snippet": "3.1.2.10 The Director of Planning may decrease the minimum front yard depth if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.1 building"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1",
+        "3.1.2.3"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The decrease is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.1.2.11",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.11 Despite the minimum side yard width in section 3.1.2.4(c) above, where a side yard is provided, although not required, the minimum side yard width is 0.9 m.",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.1 voluntarily provided side yard"
+      ],
+      "numbers+units": [
+        {
+          "value": 0.9,
+          "unit": "m side yard minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.4(c)"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.12",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.12 Despite the minimum side yard width in sections 3.1.2.4 and 3.1.2.11 above, in the case of a corner site, the exterior side yard requirements are the same as the front yard requirements in section 3.1.2.4 above.",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.1 corner-site exterior side yard"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.1.2.4",
+        "3.1.2.11"
+      ],
+      "disposition": "uncompiled",
+      "context_bundle": {
+        "required_facts": [
+          "is_corner",
+          "exterior_side_edge"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "in the case of a corner site"
+      },
+      "uncompiled_reason": "The printed sentence says “front yard requirements” but cross-references section 3.1.2.4, which is the side-yard table rather than the front-yard rule in section 3.1.2.3. Card B or City clarification is needed before encoding the controlling setback."
+    },
+    {
+      "clause_id": "3.1.2.13",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.13 For any parking area on a corner site, a setback of 1.2 m from the side property line abutting the flanking street is required.",
+      "kind": "contextual",
+      "applies_to": [
+        "parking area on a section 3.1 corner site"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.2,
+          "unit": "m parking-area side setback"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "is_corner",
+          "flanking_street_edge",
+          "parking_area_geometry"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "on a corner site"
+      }
+    },
+    {
+      "clause_id": "3.1.2.14",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.14 The Director of Planning may decrease any minimum side yard width or side setback if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines. Rear Yard and Rear Setback",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.1 side yard or side setback"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The decrease is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.1.2.15",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.15 Despite the minimum rear yard depth and rear setback in section 3.1.2.5(a) above, if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the minimum rear yard depth and rear setback is 3.1 m.",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.1 rear portion containing only non-dwelling uses and less than the height threshold in 3.1.2.5(a)"
+      ],
+      "numbers+units": [
+        {
+          "value": 3.1,
+          "unit": "m rear yard/setback minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.5(a)"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "rear_abuts_r_district",
+          "adjacent_site_yard_type",
+          "lane_intervenes"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane"
+      }
+    },
+    {
+      "clause_id": "3.1.2.16",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.16 Despite the minimum rear yard depth and rear setback in sections 3.1.2.5(b) and 3.1.2.5(c) above, in the case of a corner site, the rear yard depth and rear setback may be decreased to a minimum of 1.5 m if the portion of the building for which the rear yard is decreased: (a) is located at least 22.8 m from an adjoining site; and (b) does not exceed 25.3 m in width, measured from the ultimate exterior side property line, except that if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the rear yard depth and rear setback may not be decreased.",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.1 corner-site rear portions otherwise governed by 3.1.2.5(b) or (c)"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.5,
+          "unit": "m decreased rear yard/setback minimum"
+        },
+        {
+          "value": 22.8,
+          "unit": "m minimum distance from an adjoining site"
+        },
+        {
+          "value": 25.3,
+          "unit": "m decreased-portion width maximum"
+        }
+      ],
+      "cross_refs": [
+        "3.1.2.5(b)",
+        "3.1.2.5(c)",
+        "3.1.2.7"
+      ],
+      "disposition": "uncompiled",
+      "context_bundle": {
+        "required_facts": [
+          "is_corner",
+          "distance_from_adjoining_site_m",
+          "decreased_portion_width_m",
+          "ultimate_exterior_side_property_line",
+          "rear_abuts_r_district",
+          "adjacent_site_yard_type",
+          "lane_intervenes"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "except that if the rear of the site adjoins the side yard of a site located in an R district, without the intervention of a lane, the rear yard depth and rear setback may not be decreased"
+      },
+      "uncompiled_reason": "The mandatory prohibition is clear, but the operative “may be decreased” geometry and the referenced adjoining-site distance require interpretation and Card B review before deterministic encoding."
+    },
+    {
+      "clause_id": "3.1.2.17",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.17 Despite the minimum rear yard depth and rear setback in section 3.1.2.5(c) above, roof decks and balconies may project into the setback.",
+      "kind": "declared",
+      "applies_to": [
+        "roof decks and balconies on section 3.1 dwelling portions"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.1.2.5(c)"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Projection geometry is not included in the Card A massing IR."
+    },
+    {
+      "clause_id": "3.1.2.18",
+      "page": 11,
+      "verbatim_snippet": "3.1.2.18 The Director of Planning may decrease the minimum rear yard depth or rear setback if the Director of Planning first considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.1 rear yard or rear setback"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The decrease is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.2",
+      "page": 12,
+      "verbatim_snippet": "3.2 Other Uses Uses not regulated by section 3.1 of this schedule are subject to the following regulations.",
+      "kind": "declared",
+      "applies_to": [
+        "all section 2.1 uses not routed to section 3.1"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.2",
+        "3.1"
+      ],
+      "disposition": "routed"
+    },
+    {
+      "clause_id": "3.2.1.1",
+      "page": 12,
+      "verbatim_snippet": "3.2.1.1 The maximum floor space ratio is: (a) 1.20 for office uses; (b) 1.50 for dwelling uses other than mixed-use residential building; and (c) 3.00 for all other uses, provided that the floor space ratio for non-dwelling uses on the first storey facing the street must be at least 0.35.",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.2 uses"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.2,
+          "unit": "FSR maximum for office uses"
+        },
+        {
+          "value": 1.5,
+          "unit": "FSR maximum for dwelling uses other than mixed-use residential building"
+        },
+        {
+          "value": 3,
+          "unit": "FSR maximum for all other uses"
+        },
+        {
+          "value": 0.35,
+          "unit": "FSR minimum first-storey street-facing non-dwelling"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.1.2",
+      "page": 12,
+      "verbatim_snippet": "3.2.1.2 For the purposes of section 3.2.1.1 above, where there is a residential unit associated with and forming an integral part of an artist studio, the artist studio is also considered a dwelling use.",
+      "kind": "declared",
+      "applies_to": [
+        "artist studio with an integral residential unit"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.2.1.1"
+      ],
+      "disposition": "routed"
+    },
+    {
+      "clause_id": "3.2.2.1",
+      "page": 12,
+      "verbatim_snippet": "3.2.2.1 Maximum unit frontage for any commercial use 15.3 m",
+      "kind": "hard",
+      "applies_to": [
+        "commercial use in section 3.2"
+      ],
+      "numbers+units": [
+        {
+          "value": 15.3,
+          "unit": "m commercial unit frontage maximum"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.2",
+      "page": 12,
+      "verbatim_snippet": "3.2.2.2 Maximum building height 10.7 m",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.2 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 10.7,
+          "unit": "m building height maximum"
+        }
+      ],
+      "cross_refs": [
+        "3.2.2.6",
+        "3.2.2.7"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.3",
+      "page": 12,
+      "verbatim_snippet": "3.2.2.3 Minimum front yard depth 2.5 m",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.2 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 2.5,
+          "unit": "m front yard depth minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.2.2.8",
+        "3.2.2.10"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.4",
+      "page": 12,
+      "verbatim_snippet": "3.2.2.4 Minimum side yard width for a side yard that: (a) adjoins a site located in any RM district, without the 1.5 m intervention of a lane (b) adjoins a site located in any RA, R1 or RT district, without the 0.9 m intervention of a lane (c) does not adjoin a site located in an R district not required",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.2 side yard"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.5,
+          "unit": "m side yard minimum"
+        },
+        {
+          "value": 0.9,
+          "unit": "m side yard minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.2.2.9",
+        "3.2.2.10",
+        "3.2.2.12"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "edge_adjacent_district",
+          "lane_intervenes"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "adjoins a site located in any RM district, without the intervention of a lane; adjoins a site located in any RA, R1 or RT district, without the intervention of a lane; does not adjoin a site located in an R district"
+      }
+    },
+    {
+      "clause_id": "3.2.2.5",
+      "page": 12,
+      "verbatim_snippet": "3.2.2.5 Minimum rear yard depth and rear setback for portions of a building: (a) containing non-dwelling uses only 1.5 m (b) containing dwelling uses 4.6 m",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.2 rear building portions"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.5,
+          "unit": "m rear yard/setback minimum"
+        },
+        {
+          "value": 4.6,
+          "unit": "m rear yard/setback minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.2.2.13",
+        "3.2.2.14"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.6",
+      "page": 13,
+      "verbatim_snippet": "3.2.2.6 Despite the maximum building height in section 3.2.2.2 above, in the case of a site fronting a street generally running east-west, no portion of a building may extend above the envelope formed by a vertical line measuring 7.3 m in height at the north property line and 0° 12 Building height a plane formed by an angle of 120 degrees measured from the vertical and having its 7.3 m vertex at the maximum building height permitted at the north property line. Base surface",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.2 site fronting a generally east-west street"
+      ],
+      "numbers+units": [
+        {
+          "value": 7.3,
+          "unit": "m envelope vertex height at north property line"
+        },
+        {
+          "value": 120,
+          "unit": "degrees from vertical"
+        }
+      ],
+      "cross_refs": [
+        "3.2.2.2",
+        "3.2.2.7"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "fronting_street_orientation",
+          "north_property_line_edge"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "in the case of a site fronting a street generally running east-west"
+      }
+    },
+    {
+      "clause_id": "3.2.2.7",
+      "page": 13,
+      "verbatim_snippet": "3.2.2.7 The Director of Planning or Development Permit Board may increase the maximum building height to a height not exceeding North property line 15.3 m and may permit a building that Building height envelope exceeds the required envelope if the Director Maximum building height of Planning or Development Permit Board considers: (a) the height, bulk and location of the Diagram: Front yard, rear yard and rear setback for a building where the first floor contains building and its impact on the site, non-dwelling uses only surrounding buildings and streets, and existing views; Front Rear (b) the amount of open space, including plazas, and the impact of overall design on the general amenity of the area; 4.6 m Containing dwelling uses (c) the relationship of the development with 1.5 m nearby residential areas; and Containing non-dwelling uses only (d) the intent of this schedule, all applicable Council policies and guidelines, and Front yard depth the submission of any advisory group, property owner or tenant. Property line Front Yard",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.2 building"
+      ],
+      "numbers+units": [
+        {
+          "value": 15.3,
+          "unit": "m discretionary height ceiling"
+        }
+      ],
+      "cross_refs": [
+        "1.1",
+        "3.2.2.2",
+        "3.2.2.6"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The increase and envelope override are expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.2.2.8",
+      "page": 13,
+      "verbatim_snippet": "3.2.2.8 The Director of Planning may decrease the minimum front yard depth if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines. Side Yard and Side Setback",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.2 building"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1",
+        "3.2.2.3"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The decrease is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.2.2.9",
+      "page": 13,
+      "verbatim_snippet": "3.2.2.9 Despite the minimum side yard width in section 3.2.2.4(c) above, where a side yard is provided, although not required, the minimum side yard width is 0.9 m.",
+      "kind": "hard",
+      "applies_to": [
+        "section 3.2 voluntarily provided side yard"
+      ],
+      "numbers+units": [
+        {
+          "value": 0.9,
+          "unit": "m side yard minimum"
+        }
+      ],
+      "cross_refs": [
+        "3.2.2.4(c)"
+      ],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.10",
+      "page": 14,
+      "verbatim_snippet": "3.2.2.10 Despite the minimum side yard width in sections 3.2.2.4 and 3.2.2.9 above, in the case of a corner site, the exterior side yard requirements are the same as the front yard requirements in sections 3.2.2.3 and 3.2.2.8 above.",
+      "kind": "contextual",
+      "applies_to": [
+        "section 3.2 corner-site exterior side yard"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.2.2.3",
+        "3.2.2.4",
+        "3.2.2.8",
+        "3.2.2.9"
+      ],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "is_corner",
+          "exterior_side_edge"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "in the case of a corner site"
+      }
+    },
+    {
+      "clause_id": "3.2.2.11",
+      "page": 14,
+      "verbatim_snippet": "3.2.2.11 For any parking area on a corner site, a side setback of 1.2 m from the side property line abutting the flanking street is required.",
+      "kind": "contextual",
+      "applies_to": [
+        "parking area on a section 3.2 corner site"
+      ],
+      "numbers+units": [
+        {
+          "value": 1.2,
+          "unit": "m parking-area side setback"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "compiled",
+      "context_bundle": {
+        "required_facts": [
+          "is_corner",
+          "flanking_street_edge",
+          "parking_area_geometry"
+        ],
+        "unknown_result": "data-needed",
+        "trigger_snippet": "on a corner site"
+      }
+    },
+    {
+      "clause_id": "3.2.2.12",
+      "page": 14,
+      "verbatim_snippet": "3.2.2.12 The Director of Planning may decrease any minimum side yard depth or side setback if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines. Rear Yard and Rear Setback",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.2 side yard or side setback"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The decrease is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "3.2.2.13",
+      "page": 14,
+      "verbatim_snippet": "3.2.2.13 Despite the minimum rear yard depth and rear setback in section 3.2.2.5(b) above, roof decks and balconies may project into the setback.",
+      "kind": "declared",
+      "applies_to": [
+        "roof decks and balconies on section 3.2 dwelling portions"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.2.2.5(b)"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Projection geometry is not included in the Card A massing IR."
+    },
+    {
+      "clause_id": "3.2.2.14",
+      "page": 14,
+      "verbatim_snippet": "3.2.2.14 The Director of Planning may decrease the minimum rear yard depth or rear setback if the Director of Planning first considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "kind": "discretionary",
+      "applies_to": [
+        "section 3.2 rear yard or rear setback"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The decrease is expressly discretionary and guideline-dependent."
+    },
+    {
+      "clause_id": "4",
+      "page": 15,
+      "verbatim_snippet": "4 GENERAL REGULATIONS All uses in this district are subject to the following regulations.",
+      "kind": "declared",
+      "applies_to": [
+        "all C-2C uses"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "4.1",
+        "4.2"
+      ],
+      "disposition": "routed"
+    },
+    {
+      "clause_id": "4.1.1",
+      "page": 15,
+      "verbatim_snippet": "4.1.1 Computation of floor area must include all floors of all buildings, including accessory buildings, both above and below ground level, measured to the extreme outer limits of the building.",
+      "kind": "hard",
+      "applies_to": [
+        "all C-2C buildings"
+      ],
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "4.1.2",
+      "page": 15,
+      "verbatim_snippet": "4.1.2 Computation of floor area must exclude: (a) balconies and decks, and any other appurtenances that the Director of Planning considers similar to the foregoing, provided that the total area of these exclusions does not exceed 8% of the permitted floor area; (b) patios and roof decks, if the Director of Planning considers the impact on privacy and overlook; (c) where floors are used for off-street parking and loading, the taking on or discharging of passengers, bicycle storage, heating and mechanical equipment or uses that the Director of Planning considers similar to the foregoing, those floors or portions thereof, which are located: (i) at or below the base surface, provided that the maximum exclusion for a parking space does not exceed 7.3 m in length, or (ii) above the base surface and where developed as off-street parking are located in an accessory building situated in the rear yard, provided the maximum exclusion for parking space does not exceed 7.3 m in length; (d) amenity areas, including child day care facilities, recreation facilities and meeting rooms accessory to a dwelling use, to a maximum floor area of 10% of the total permitted floor area; and (e) all residential storage area above or below base surface, except that if the residential storage area above base surface exceeds 3.7 m² per dwelling unit, there will be no exclusion for any of the residential storage area above base surface for that unit.",
+      "kind": "hard",
+      "applies_to": [
+        "all C-2C buildings"
+      ],
+      "numbers+units": [
+        {
+          "value": 8,
+          "unit": "% of permitted floor area"
+        },
+        {
+          "value": 7.3,
+          "unit": "m parking-space exclusion length maximum"
+        },
+        {
+          "value": 10,
+          "unit": "% of total permitted floor area"
+        },
+        {
+          "value": 3.7,
+          "unit": "m² storage per dwelling unit threshold"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Exclusions require program-level floor classification and include Director-of-Planning similarity, privacy and overlook judgments; Card A preserves gross floor computation only."
+    },
+    {
+      "clause_id": "4.1.3",
+      "page": 15,
+      "verbatim_snippet": "4.1.3 For a building other than a residential rental tenure building, the Director of Planning may permit enclosed residential balconies to be excluded in the computation of floor area, if the Director of Planning considers all applicable Council policies and guidelines and approves the design of any balcony enclosure, except that: (a) the total area of all open and enclosed balcony or deck exclusions may not exceed 8% of the permitted residential floor area; and (b) no more than 50% of the excluded balcony floor area may be enclosed.",
+      "kind": "discretionary",
+      "applies_to": [
+        "building other than a residential rental tenure building"
+      ],
+      "numbers+units": [
+        {
+          "value": 8,
+          "unit": "% of permitted residential floor area"
+        },
+        {
+          "value": 50,
+          "unit": "% of excluded balcony floor area"
+        }
+      ],
+      "cross_refs": [],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "The exclusion requires Director-of-Planning approval and design review."
+    },
+    {
+      "clause_id": "4.2.1",
+      "page": 15,
+      "verbatim_snippet": "4.2.1 Each habitable room must have at least 1 window on an exterior wall of a building.",
+      "kind": "hard",
+      "applies_to": [
+        "habitable rooms"
+      ],
+      "numbers+units": [
+        {
+          "value": 1,
+          "unit": "exterior-wall window minimum"
+        }
+      ],
+      "cross_refs": [
+        "4.2.2"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Requires room-level plan geometry not present in the district massing IR."
+    },
+    {
+      "clause_id": "4.2.2",
+      "page": 16,
+      "verbatim_snippet": "4.2.2 For the purposes of section 4.2.1 above, habitable room means any room except a bathroom or kitchen.",
+      "kind": "declared",
+      "applies_to": [
+        "rooms evaluated under 4.2.1"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "4.2.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Definition is preserved, but the associated room-level check is not compiled."
+    },
+    {
+      "clause_id": "5.1",
+      "page": 16,
+      "verbatim_snippet": "5.1 The Director of Planning may relax the maximum unit frontage regulation in sections 3.1.2.1 and 3.2.2.1 of this schedule if: (a) a pedestrian amenity area such as a courtyard or resting area is provided, or pedestrian interest is otherwise maintained; and (b) the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "kind": "relaxation",
+      "applies_to": [
+        "commercial unit frontage in sections 3.1 and 3.2"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "1.1",
+        "3.1.2.1",
+        "3.2.2.1"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Relaxation is expressly discretionary and depends on pedestrian-amenity and guideline judgments."
+    },
+    {
+      "clause_id": "Map 1 / Map 1A / Map 1B",
+      "page": 17,
+      "verbatim_snippet": "Sub-area A, as shown in Map 1 below, is further illustrated by Maps 1A and 1B.",
+      "kind": "site",
+      "applies_to": [
+        "section 3.1 routing"
+      ],
+      "numbers+units": [],
+      "cross_refs": [
+        "3.1(a)"
+      ],
+      "disposition": "uncompiled",
+      "uncompiled_reason": "Official map geometry is not digitized in Card A; the parcel context bundle must supply in_subarea_a with provenance or return Data needed."
+    }
+  ],
+  "review_status": {
+    "implementation_status": "card-a-fix-round-1",
+    "independent_review": "card-b-fix-list-resolved-pending-independent-recheck",
+    "not_for_permitting": true
+  }
+}

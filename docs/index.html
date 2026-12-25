@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="static-shim.js"></script>
+<meta charset="utf-8">
+<title>Decoding Urban Form — Vancouver zoning explorer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div id="map"></div>
+
+<div class="brand glass">
+  <span class="logo">Decoding Urban Form</span>
+  <span class="tag">Vancouver</span>
+  <div class="modeSw">
+    <button id="mSite" class="on">Parcel</button>
+    <button id="mPlan">Plan <span class="wipBadge">BETA</span></button>
+  </div>
+  <details class="protoMenu" id="engineMenu">
+    <summary title="each district engine's standalone workbench — the rule model behind the map, opened in a new tab">Engines ▾</summary>
+    <div id="protoList" class="glass"></div>
+  </details>
+  <div class="searchWrap">
+    <input id="searchIn" placeholder="search address or district" autocomplete="off" spellcheck="false">
+    <button id="searchClr" title="clear search" hidden>×</button>
+    <div id="searchMsg" class="glass" hidden></div>
+  </div>
+  <div class="mapToggles">
+    <label class="edKeep"><input type="checkbox" id="tgEnvelope" checked> envelope</label>
+    <label class="edKeep"><input type="checkbox" id="tgDims" checked> dimensions</label>
+    <label title="Equinox sun test window per the Solar Access Guidelines (Sept 22, 10:00–16:00)">
+      <input type="checkbox" id="tgShadow"> shadow</label>
+    <input type="range" id="shadowHour" min="10" max="16" step="0.5" value="13" hidden
+      style="width:80px" title="solar hour (equinox)">
+    <span id="shadowLbl" class="dim" hidden style="font-size:11px">13:00</span>
+    <!-- the isometric drawing's second version (app.js isoUseKey): shown while the drawing is open, where the
+         map's own two options stand otherwise — so the bar is no wider for it — and in the building editor -->
+    <label class="isoOnly edKeep" title="the isometric drawing with a pale colour per use on the massing — dwelling, non-dwelling, industrial — as each district's model names it; white where a model names no use. Off: the white drawing"><input type="checkbox" id="tgUse"> use colours</label>
+    <label class="mapOnly"><input type="checkbox" id="tgToa"> TOA rings</label>
+    <label class="mapOnly"><input type="checkbox" id="tgZoning" checked> zoning colours</label>
+    <details class="protoMenu featMenu" id="nearMenu">
+      <summary title="what is drawn around the open site (parcel mode) or the study area (plan mode)">Nearby features ▾</summary>
+      <div class="glass featList">
+        <label title="existing buildings around the site or the study area: 2015 outlines · 2009 LiDAR heights — estimate. Pale with dashed edges: height not in the 2009 survey (default). A new-building or demolition permit since the surveys is named in the tip"><input type="checkbox" id="tgContext"> buildings <span class="dim">2015 outlines · 2009 LiDAR</span></label>
+        <label title="public trees around the site or the study area, at their recorded heights: City open data — estimate; private trees are not included. Drawn as elevation silhouettes, so they hide in the plan view and in near-top-down views"><input type="checkbox" id="tgTrees"> trees <span class="dim">public trees · open data</span></label>
+      </div>
+    </details>
+    <details class="protoMenu featMenu" id="cityMenu">
+      <summary title="what is drawn everywhere in view, in parcel and plan mode (zoom in to street level); loaded in 400 m tiles around the view">Citywide features ▾</summary>
+      <div class="glass featList">
+        <label title="existing buildings everywhere in view: 2015 outlines · 2009 LiDAR heights — estimate. Pale with dashed edges: height not in the 2009 survey (default). A new-building or demolition permit since the surveys is named in the tip. The open site and a plan's own lots keep their models."><input type="checkbox" id="tgAllExisting"> buildings <span class="dim" id="allBuildingsState">2015 outlines · 2009 LiDAR</span></label>
+        <label title="public trees everywhere in view, at their recorded heights: City open data — estimate; private trees are not included. Hidden in the plan view and in near-top-down views"><input type="checkbox" id="tgAllTrees"> trees <span class="dim" id="allTreesState">public trees · open data</span></label>
+      </div>
+    </details>
+    <button id="tgCloseSite" class="isoBtn" title="close the open site so another parcel can be picked" hidden>✕ close site</button>
+    <button id="tgPlan" class="isoBtn" title="top-down plan view — no 3D parallax">plan</button>
+    <button id="tgIso" class="isoBtn" title="the open site (parcel mode) or the study area (plan mode) as an isometric drawing">isometric</button>
+    <button id="tgReport" class="isoBtn reportBtn" hidden title="plan mode: a short before / after report of the study area — isometric views of the baseline and the scenario, and what the plan's operations change, in bullet points"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M4 1.5h5.2L12.5 4.8V14a.5.5 0 0 1-.5.5H4a.5.5 0 0 1-.5-.5V2a.5.5 0 0 1 .5-.5z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M9 1.7V5h3.3M5.6 8h4.8M5.6 10.2h4.8M5.6 12.4h3" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>export report</button>
+  </div>
+</div>
+
+<div id="iso" hidden>
+  <canvas id="isoCanvas"></canvas>
+  <!-- the building editor: a yard's figure in the drawing is typed over in this box (editor.js typeAt) -->
+  <input id="edType" class="edType" type="number" step="0.1" min="0" hidden title="type the yard in metres, Enter to apply">
+  <div class="isoHead">
+    <div class="ihL"><div id="ihAddress">—</div><div id="ihDistrict" class="dim">—</div></div>
+    <div class="ihR">ZONING ANALYSIS<br><span id="ihScenario" class="dim">—</span>
+      <!-- the drawing's use-colour version ("use colours" in the top bar; app.js isoUseKey): while it is on, the key of the uses the drawing shows -->
+      <div class="ihUse"><span id="ihKey" class="ihKey" hidden></span></div></div>
+  </div>
+</div>
+
+<aside id="panel" class="glass" hidden>
+  <div id="planLotBar" class="planLotBar" hidden>
+    <button id="planLotBack" title="back to the plan panel (Esc)">◂ Back to plan</button>
+    <span id="planLotMeta" class="dim"></span>
+    <button id="planLotPick" title="add this lot to the picked set and open the manual operation on it">⌖ use in op</button>
+  </div>
+  <div class="siteHead">
+    <span id="districtBadge" class="badge"></span>
+    <div class="siteMeta">
+      <div id="address"></div>
+      <div id="mergePremise" class="mergePremise" hidden></div>
+      <div id="lotMeta" class="dim"></div>
+      <button id="mergeBtn" class="mergeBtn" hidden>Merge adjacent lot</button>
+    </div>
+    <button id="closePanel" title="close">×</button>
+  </div>
+  <div id="ruleNote" class="note"></div>
+  <div id="toaRow"></div>
+  <div id="r11zone" hidden></div>
+
+  <section id="scnSec">
+    <h3>Scenarios <span class="dim">— pick a massing strategy</span></h3>
+    <div id="scenarios" class="scnRow"></div>
+  </section>
+
+  <section id="ctrlSec">
+    <h3 class="acc" data-t="controls">Design controls <span class="chev">▾</span></h3>
+    <div id="controls" class="accBody">
+      <div id="sliders"></div>
+      <label class="flip"><input type="checkbox" id="flipFront"> flip front / rear</label>
+    </div>
+  </section>
+
+  <section id="resultSec" hidden>
+    <h3>Selected scenario</h3>
+    <div id="stack"></div>
+    <div id="stats" class="stats"></div>
+    <div id="r11editor"></div>
+    <div id="compliance" class="chips"></div>
+    <div class="exportRow">
+      <button id="btnEditBuilding" title="move and resize this building against the district's checks, then its roof and openings — also: double-click the lot">✎ Edit building</button>
+    </div>
+    <div class="exportRow">
+      <button id="btnObj">⬇ Export OBJ</button>
+      <button id="btnRhino">→ Send to Rhino</button>
+    </div>
+  </section>
+
+  <div class="foot">interpretation with citations, not legal advice · estimate-grade values are labelled</div>
+</aside>
+
+<!-- building editor (editor.js): the open site's building worked on as an architect models it —
+     the volume first (moved and push-pulled in the drawing, the district's checks re-run at every
+     step), then the roof, then the openings; Confirm returns it to the parcel -->
+<aside id="editPanel" class="glass" hidden>
+  <div class="siteHead">
+    <span class="badge edBadge">EDIT</span>
+    <div class="siteMeta">
+      <div id="edAddress"></div>
+      <div id="edScenario" class="dim"></div>
+    </div>
+    <button id="edClose" title="cancel and return to the parcel (Esc)">×</button>
+  </div>
+  <div id="edBuildings" class="edSeg edBuildings"></div>
+  <button id="edVerdict" class="edVerdict" type="button" title="the district's clause checks, re-run on every change — click to see them"></button>
+
+  <section>
+    <h3 class="edHead"><span><span class="edStep">1</span>Volume <span class="dim">— drag a wall or the roof, or type a size</span></span>
+      <span class="edUndo"><button id="edPlan" type="button" class="edPlanBtn" title="the lot from straight above, the street at the foot of the view: yards and sizes read true (again: back to the axonometric)">plan</button><button id="edUndo" type="button" title="undo the last change (Ctrl+Z)">↶</button><button id="edRedo" type="button" title="redo (Ctrl+Shift+Z)">↷</button></span></h3>
+    <div id="edVolume"></div>
+  </section>
+
+  <section>
+    <h3><span class="edStep">2</span>Roof <span class="dim">— over the volume's eave</span></h3>
+    <div id="edRoof" class="edSeg edRoof"></div>
+    <div class="sl" id="edPitchRow">
+      <label>Pitch <b id="edPitchVal"></b></label>
+      <input type="range" id="edPitch">
+    </div>
+    <div id="edRoofNote" class="edLine"></div>
+  </section>
+
+  <section>
+    <h3><span class="edStep">3</span>Openings <span class="dim">— windows per floor by facade, entrance</span></h3>
+    <div id="edWindows"></div>
+    <div class="sl"><label>Sill height <b id="edSillVal"></b></label><input type="range" id="edSill"></div>
+    <div class="edFacade"><span class="nm">Door</span><div id="edDoor" class="edSeg"></div></div>
+    <div id="edOpenings" class="edLine"></div>
+  </section>
+
+  <section id="edChecksSec">
+    <h3>Checks <span class="dim">— the district's clauses, re-run on every change</span></h3>
+    <div id="edChecks"></div>
+  </section>
+
+  <div class="note" id="edNote">Moving, push-pulling and adding storeys go through the district's own engine: the checks are its clause verdicts, measured from the geometry. A yard in the drawing is the wall's distance to the lot line it faces; "min" is what the buildable region asks there. The roof is held to the height limit; roof-form and glazing rules are not checked, and the roof and opening options are a basic vocabulary pending a survey of Vancouver building typologies.</div>
+
+  <div class="edActions">
+    <button id="edReset" class="ghost" title="this building back to the engine's massing: its place, its size, its roof, no openings">Reset</button>
+    <button id="edCancel" class="ghost">Cancel</button>
+    <button id="edConfirm" class="primary">✓ Confirm</button>
+  </div>
+</aside>
+
+<!-- the pointer controls: one set for the map and the isometric drawing, in every mode (app.js) -->
+<div id="mouseKey" class="mouseKey" title="The same in Parcel, Plan and the building editor, on the map and in the isometric view. Drag a gumball handle to move a building or push-pull a wall.">
+  <span><b>drag</b> pan</span><span><b>right-drag</b> / <b>Ctrl-drag</b> rotate</span><span><b>scroll</b> zoom</span>
+  <span><b>click</b> select</span><span><b>Shift-click</b> add</span><span><b>double-click</b> edit</span>
+</div>
+<!-- the same line while a building is edited: what the pointer does on the building (editor.js, gizmo.js) -->
+<div id="editKey" class="mouseKey editKey" title="The building editor: the building's walls, roof and windows are its handles. The camera is as everywhere: drag the ground to pan, right-drag or Ctrl-drag to rotate, scroll to zoom.">
+  <span><b>drag a wall</b> push-pull</span><span class="flOnly"><b>drag the roof</b> storeys</span><span class="cutOnly"><b>click a storey</b> then drag its wall: step back</span>
+  <span class="cutOnly"><b>Shift-click a wall</b> split it</span><span><b>drag a window</b> move it on its wall</span><span><b>double-click</b> to the limit</span>
+  <span><b>Alt</b> no snap</span><span><b>Ctrl+Z</b> undo</span><span><b>drag the ground</b> pan</span><span><b>right-drag</b> rotate</span>
+</div>
+
+<div id="hintCard" class="glass hint">Click any parcel in Vancouver.<br>
+  <span class="dim">Zoning colours show district categories. Compiled districts carry
+  clause-cited deterministic rules; other districts load labelled estimate-grade controls.</span></div>
+
+<aside id="plannerPanel" class="glass" hidden>
+  <div class="siteHead">
+    <span class="badge" style="background:#2a5d8f">PLAN <span class="wipBadge">BETA</span></span>
+    <div class="siteMeta">
+      <div id="planTitle">Planning mode</div>
+      <div id="planMeta" class="dim">draw a study area to begin</div>
+    </div>
+    <button id="planClose" title="close this plan" hidden>×</button>
+  </div>
+
+  <div id="planIntro" class="note">Click the map to place the corners of a study
+    area — any polygon. <b>Double-click / Enter</b> closes it, <b>Esc</b> restarts.
+    The area loads with a baseline of what current regulations allow on each parcel.</div>
+
+  <section id="planBaseSec" hidden>
+    <h3>Capacity <span class="dim">— regulatory envelopes, schematic</span></h3>
+    <div id="planStats" class="stats"></div>
+    <div id="planTiers" class="chips"></div>
+    <label class="flip" id="planShowBaseWrap" hidden>
+      <input type="checkbox" id="planShowBase"> view baseline only (ops ignored)</label>
+    <label class="flip" title="the study area's own lots as they stand instead of their plan models: 2015 outlines · 2009 LiDAR heights — estimate">
+      <input type="checkbox" id="planShowExisting"> view existing fabric
+      <span class="dim">(2015 outlines · 2009 LiDAR heights — est.)</span></label>
+    <div class="exportRow"><button id="planCsv">⬇ Export CSV</button></div>
+  </section>
+
+  <section id="planIntentSec" hidden>
+    <h3>Describe a move</h3>
+    <div class="planSubRow">
+      <button id="planSubBtn" type="button">✏ draw sub-area</button>
+      <span id="planSubState" class="dim"></span>
+    </div>
+    <form id="planIntentForm">
+      <textarea id="planIntent" rows="2"
+        placeholder="e.g. make this a commercial street · rezone to RM-8A but hold heights · widen the avenue 3 m"></textarea>
+      <button id="planIntentGo">Propose operations</button>
+    </form>
+    <div id="planProposals"></div>
+    <h3 class="acc" id="planManualToggle">Manual operation <span class="chev">▾</span></h3>
+    <div id="planManual" hidden></div>
+  </section>
+
+  <section id="planLedgerSec" hidden>
+    <h3>Plan ledger <span class="dim">— every move, replayable</span></h3>
+    <div id="planOps"></div>
+  </section>
+
+  <section id="planListSec">
+    <h3>Saved plans</h3>
+    <div id="planList" class="dim">loading…</div>
+  </section>
+
+  <div class="foot">baseline = current regulations, provenance labelled per parcel ·
+    envelopes are capacity diagrams, not building design · units are estimates</div>
+</aside>
+
+<!-- plan report (report.js): the before / after page, shown over the app -->
+<div id="reportView" hidden>
+  <div class="reportBar glass">
+    <span class="reportTitle">Plan report</span>
+    <span id="reportState" class="dim"></span>
+    <button id="reportDownload" title="the report as one self-contained .html file">⬇ Download HTML</button>
+    <button id="reportPrint" title="print, or save as PDF from the print dialog">Print / PDF</button>
+    <button id="reportClose" title="close (Esc)">✕ Close</button>
+  </div>
+  <iframe id="reportFrame" title="Plan report"></iframe>
+</div>
+
+<aside id="chat" class="glass collapsed">
+  <div class="chatHead" id="chatToggle">
+    <span>Zoning assistant</span><span class="chev">▴</span>
+  </div>
+  <div id="msgs"></div>
+  <form id="chatForm">
+    <input id="chatIn" placeholder="ask about this site's zoning…" autocomplete="off">
+    <button aria-label="send">➤</button>
+  </form>
+</aside>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/deck.gl@9.0.38/dist.min.js"></script>
+<script src="vendor/core6.js"></script>
+<script src="vendor/geo7.js"></script>
+<script src="vendor/c2c-core.js"></script>
+<script src="vendor/c2c1-core.js"></script>
+<script src="vendor/c2b-core.js"></script>
+<script src="vendor/c2a-core.js"></script>
+<script src="vendor/c2-core.js"></script>
+<script src="vendor/i2-core.js"></script>
+<script src="palette.js"></script>
+<script src="labels.js"></script>
+<script src="carve.js"></script>
+<script src="r11.js"></script>
+<script src="plate.js"></script>
+<script src="c2c.js"></script>
+<script src="lotframe.js"></script>
+<script src="c2a.js"></script>
+<script src="c2.js"></script>
+<script src="i2.js"></script>
+<script src="atlas/massing.js"></script>
+<script src="atlas/atlas-data.js"></script>
+<script src="atlas.js"></script>
+<script src="models.js"></script>
+<script src="axon.js"></script>
+<script src="fabric.js"></script>
+<script src="trees.js"></script>
+<script src="gauge.js"></script>
+<script src="gizmo.js"></script>
+<script src="arch.js"></script>
+<script src="app.js"></script>
+<script src="plan.js"></script>
+<script src="report.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>

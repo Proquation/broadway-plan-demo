@@ -1,0 +1,647 @@
+{
+  "district": "I-2",
+  "edition": "June 2026",
+  "source_url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-i-2.pdf",
+  "implementation_status": "fix-round-2-draft",
+  "context_contract_ref": "../model/district-i-2.json#context_contract",
+  "context_unknown_contract": "A known(...) data guard or trigger.bind.from edge source that receives null, unknown, or missing evaluates unknown and returns Data needed; it does not become false/not-applicable.",
+  "allocation_ledger_ref": "../model/district-i-2.json#allocation_ledgers",
+  "regression_scenarios_ref": "../model/district-i-2.json#scenarios",
+  "rows": [
+    {
+      "clause_id": "1.1",
+      "page": 1,
+      "verbatim_snippet": "Within the False Creek Flats, the area bounded by Prior Street, Clark Drive, Great Northern Way and Main Street includes 2 sub-areas identified as \u201csub-area A\u201d and \u201csub-area B\u201d",
+      "kind": "contextual",
+      "applies_to": "I-2 sites in the False Creek Flats mapped area",
+      "numbers+units": ["2 sub-areas"],
+      "cross_refs": ["Map 1", "False Creek Flats Urban Design Policies and Guidelines for I-2 and I-3", "Non-Industrial Uses (I-2 and M-2) Policies and Guidelines"],
+      "context_bundle": ["subarea"],
+      "trigger": {"predicate": {"op": "known", "path": "context.subarea"}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled as a required routing context; map geometry is not digitized in Card A"
+    },
+    {
+      "clause_id": "1.2",
+      "page": 2,
+      "verbatim_snippet": "All uses in areas other than sub-area B\nAll uses in sub-area B",
+      "kind": "declared",
+      "applies_to": "all I-2 uses",
+      "numbers+units": [],
+      "cross_refs": ["3.1", "3.2"],
+      "disposition": "compiled as the source-of-truth regime router"
+    },
+    {
+      "clause_id": "2.1",
+      "page": 2,
+      "verbatim_snippet": "All outright and conditional approval uses are subject to all other provisions of this by-law, including Section 2, Section 10 and Section 11, and compliance with the regulations of this schedule including section 2.2.",
+      "kind": "declared",
+      "applies_to": "every use row listed on printed pages 2 through 6, including accessory and uncategorized rows",
+      "numbers+units": [],
+      "cross_refs": ["By-law Section 2", "By-law Section 10", "By-law Section 11", "2.2"],
+      "channel_selector_audit": {
+        "compiled_refs": ["artist-studio-class-b-companion-selector", "public-utility-companion-selector", "accessory-building-companion-selector", "accessory-use-companion-selector", "outright-operational-selector"],
+        "outcome_contract": ["on_true", "on_false", "on_unknown: Data needed"],
+        "accessory_use_exception": "An accessory use independently listed as Outright under section 2.1 bypasses only the 2.2.12(a) 33.3% test and retains the outright channel; unknown independent-listing state is Data needed.",
+        "non_complementary_row": "The conditional Photofinishing or Photography Studio row lacks 'not permitted as an outright approval use'; no inverse beyond its own printed scope was inferred."
+      },
+      "disposition": "all 114 listed use rows are enumerated as pathways; external sections are uncompiled"
+    },
+    {
+      "clause_id": "2.2.1",
+      "page": 6,
+      "verbatim_snippet": "Conditional approval uses listed in section 2.1 of this schedule: (a) except for transportation and storage uses listed in section 2.1 of this schedule, must not involve the bulk storage, pending ultimate distribution off-site, of: ammunition, explosives, fireworks, flares or matches; coal tar products or derivatives; compressed gas or petroleum, except for gasoline station - split island; or radioactive material;",
+      "kind": "declared",
+      "applies_to": "conditional approval uses",
+      "numbers+units": [],
+      "cross_refs": ["2.1"],
+      "source_locators": [
+        {"page": 6, "snippet": "Conditional approval uses listed in section 2.1 of this schedule: (a) except for transportation and storage uses listed in section 2.1 of this schedule, must not involve the bulk storage, pending ultimate distribution off-site, of: ammunition, explosives, fireworks, flares or matches; coal tar products or derivatives; compressed gas or petroleum, except for gasoline station - split island; or radioactive material;"},
+        {"page": 7, "snippet": "(b) must not involve the keeping of live animals, except for retail store;"},
+        {"page": 7, "snippet": "(c) may involve the bulk storage of the following only if they are wholly within a completely enclosed building or suitably contained for distribution off-site: animal oil or fat, fish, fish oil or meal, or vegetable oil; fertilizer; flammable liquids or solids; fungicides, herbicides or pesticides; grain, hops or sugar; lime; paint, varnish, oil shellac or turpentine; rags or cotton waste; or toxic or corrosive chemicals or acids; and"},
+        {"page": 7, "snippet": "(d) may involve the storage of goods or materials only if they are wholly within a completely enclosed building, unless the yard or portion of the yard containing the goods or materials is enclosed by a suitable fence or wall restricting public access."}
+      ],
+      "disposition": "compiled as operational declarations; locator bundle covers parts (a)-(d) on printed pages 6-7"
+    },
+    {
+      "clause_id": "2.2.2",
+      "page": 7,
+      "verbatim_snippet": "Outright approval uses listed in section 2.1 of this schedule: (a) must not involve the bulk storage, pending ultimate distribution off-site, of: coal tar products or derivatives; compressed gas or petroleum, except for gasoline station - full serve; explosives, fireworks, ammunition, matches, or flares; or radioactive material;",
+      "kind": "declared",
+      "applies_to": "outright approval uses",
+      "numbers+units": [],
+      "cross_refs": ["2.1"],
+      "source_locators": [
+        {"page": 7, "snippet": "Outright approval uses listed in section 2.1 of this schedule: (a) must not involve the bulk storage, pending ultimate distribution off-site, of: coal tar products or derivatives; compressed gas or petroleum, except for gasoline station - full serve; explosives, fireworks, ammunition, matches, or flares; or radioactive material;"},
+        {"page": 7, "snippet": "(b) must not involve the keeping of live animals, live poultry or other fowl, except for animal clinic or shelter, animal services, or laboratory;"},
+        {"page": 7, "snippet": "(c) may involve the bulk storage of the following only if they are wholly within a completely enclosed building: fertilizer; fish, fish oil or meal, animal oil or fat, or vegetable oil; flammable liquids or solids; fungicides, herbicides or pesticides; grain, hops or sugar; lime; paint, varnish, oil shellac or turpentine; rags or cotton waste; scrap or junk; or toxic or corrosive chemicals or acids; and"},
+        {"page": 7, "snippet": "(d) except for gasoline station - full serve, may involve the storage of goods or materials only if they are wholly within a completely enclosed building."}
+      ],
+      "disposition": "compiled as operational declarations; locator bundle covers parts (a)-(d); inverse noncompliance routes through outright-operational-selector"
+    },
+    {
+      "clause_id": "2.2.3",
+      "page": 7,
+      "verbatim_snippet": "Dwelling unit may be permitted in combination with any use listed in section 2.1 of this schedule if: (a) it is for a caretaker or other person similarly employed; and (b) such dwelling unit is considered to be essential to the operation of the business or establishment.",
+      "kind": "discretionary",
+      "applies_to": "Dwelling Unit outside sub-areas A and B",
+      "numbers+units": [],
+      "cross_refs": ["2.1"],
+      "disposition": "channel and declarations compiled; essentiality decision uncompiled"
+    },
+    {
+      "clause_id": "2.2.4",
+      "page": 7,
+      "verbatim_snippet": "Residential unit associated with and forming an integral part of an artist studio, limited to artist studio - class B, may be permitted if: (a) the change of use applies to floor area existing as of February 26, 2013; and (b) additions are limited to a maximum of 10% of the existing floor area.",
+      "kind": "measured",
+      "applies_to": "Residential Unit associated with Artist Studio - Class B outside sub-areas A and B",
+      "numbers+units": ["February 26, 2013 date", "10% of existing floor area maximum addition"],
+      "cross_refs": [],
+      "disposition": "compiled as use-specific predicates"
+    },
+    {
+      "clause_id": "2.2.5",
+      "page": 7,
+      "verbatim_snippet": "Farmers\u2019 market may be permitted if the Director of Planning considers the appropriateness of the use with respect to compatibility with nearby sites, parking, traffic, noise, hours of operation, size of facility and pedestrian amenity.",
+      "kind": "discretionary",
+      "applies_to": "Farmers\u2019 Market",
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "approval criteria uncompiled; advisory only"
+    },
+    {
+      "clause_id": "2.2.6",
+      "page": 8,
+      "verbatim_snippet": "retail store for the renting of merchandise in which the exclusive use of at least 50% of the floor area is for the storage of inventory; and (c) limited service food establishment, which means the use of premises for the primary purpose of selling, or selling and serving, prepared food to the public during all hours of operation, where: (i) the premises include not more than 16 indoor or outdoor seats for customers consuming food purchased on the premises, (ii) customers may also purchase food for take-out, and (iii) live entertainment is not available.",
+      "kind": "measured",
+      "applies_to": "Retail Store",
+      "numbers+units": ["50% of floor area minimum inventory storage", "16 seats maximum"],
+      "cross_refs": [],
+      "disposition": "compiled as retail subtype declarations and measured predicates; convenience-store branch is also retained"
+    },
+    {
+      "clause_id": "2.2.7",
+      "page": 8,
+      "verbatim_snippet": "Bulk data storage is not permitted at the ground floor, except for entrances.",
+      "kind": "declared",
+      "applies_to": "Bulk Data Storage",
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "compiled as a ground-floor use exclusion"
+    },
+    {
+      "clause_id": "2.2.8",
+      "page": 8,
+      "verbatim_snippet": "Public utility is permitted as an outright approval use if it is located on a site that is at least 61.0 m from any R district.",
+      "kind": "contextual",
+      "applies_to": "Public Utility paired outright and conditional channels",
+      "numbers+units": ["61.0 m minimum distance"],
+      "cross_refs": [],
+      "context_bundle": ["distance_to_any_r_district_m"],
+      "trigger": {"predicate": {"op": "gte", "path": "context.distance_to_any_r_district_m", "value": 61.0}, "on_true": {"status": "outright", "pathway_id": "public-utility-outright"}, "on_false": {"status": "conditional", "pathway_id": "public-utility-conditional"}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled; unknown distance returns Data needed and routes neither channel permissively"
+    },
+    {
+      "clause_id": "2.2.9",
+      "page": 8,
+      "verbatim_snippet": "Waste disposal facility is limited to the transfer, sorting or recycling of refuse or garbage.",
+      "kind": "declared",
+      "applies_to": "Waste Disposal Facility",
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "compiled as a use declaration"
+    },
+    {
+      "clause_id": "2.2.10",
+      "page": 8,
+      "verbatim_snippet": "Beauty and Wellness Centre is limited to hydrotherapy and thermal therapy.",
+      "kind": "declared",
+      "applies_to": "Beauty and Wellness Centre",
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "compiled as a use declaration"
+    },
+    {
+      "clause_id": "2.2.11",
+      "page": 8,
+      "verbatim_snippet": "no accessory building exceeds 3.7 m in height, measured to: (i) the highest point of a flat roof, (ii) the deck line of a mansard roof, or (iii) the mean height between the eaves and the ridge of a gable, hip or gambrel roof, provided that no portion of an accessory building exceeds 4.6 m in building height; and (b) the total floor area of an accessory building, measured to the extreme outer limits of the building, does not exceed 10% of the total site area.",
+      "kind": "measured",
+      "applies_to": "Accessory Buildings using the outright channel",
+      "numbers+units": ["3.7 m maximum measured roof height", "4.6 m maximum any-portion height", "10% of total site area maximum floor area"],
+      "cross_refs": ["2.1"],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "2.2.12",
+      "page": 8,
+      "verbatim_snippet": "the total floor area of all accessory uses does not exceed 33.3% of the gross floor area of the principal and accessory uses combined, unless the accessory use is permitted as an outright approval use pursuant to section 2.1 of this schedule; and (b) the floor area in accessory retail use, other than accessory retail use associated with an artist studio, is separated from the floor area of all other uses by a wall, and the other uses are not accessible to the public.",
+      "kind": "measured",
+      "applies_to": "Accessory Uses using the outright channel, except accessory retail with outright wholesale uses",
+      "numbers+units": ["33.3% of combined gross floor area maximum"],
+      "cross_refs": ["2.1"],
+      "context_bundle": ["accessory_use_independently_listed_outright"],
+      "exception": {"when": {"op": "eq", "path": "context.accessory_use_independently_listed_outright", "value": true}, "effect": "The 33.3% test is not applicable and the independently listed use keeps the Outright channel.", "on_unknown": {"status": "Data needed"}},
+      "channel_selector_ref": "approval_channel_selectors.selectors[id=accessory-use-companion-selector]",
+      "disposition": "compiled as an accessory-area allocation and plan declaration with the independently-Outright exception; unknown independent-listing state returns Data needed"
+    },
+    {
+      "clause_id": "2.2.13",
+      "page": 9,
+      "verbatim_snippet": "Any other use that is not specifically listed and defined as a use in Section 2 of this by-law may be permitted as a conditional approval use if the Director of Planning considers the use to be comparable in nature to the uses listed in section 2.1 of this schedule, having regard to the intent of this schedule.",
+      "kind": "discretionary",
+      "applies_to": "unlisted and undefined uses",
+      "numbers+units": [],
+      "cross_refs": ["By-law Section 2", "2.1", "1.1"],
+      "disposition": "comparability decision uncompiled"
+    },
+    {
+      "clause_id": "3.1",
+      "page": 10,
+      "verbatim_snippet": "All uses in all areas of this district, other than sub-area B, are subject to the following regulations.",
+      "kind": "declared",
+      "applies_to": "all uses where subarea is A or none",
+      "numbers+units": [],
+      "cross_refs": ["1.2"],
+      "disposition": "compiled regime scope"
+    },
+    {
+      "clause_id": "3.1.1.1",
+      "page": 10,
+      "verbatim_snippet": "The maximum floor space ratio is 3.00, subject to the following allocations: (a) the maximum floor space ratio is 3.00 for: (i) artist studio - class B, (ii) manufacturing uses, (iii) service uses, limited to: animal clinic or shelter, catering establishment, laboratory, laundry or cleaning plant, motor vehicle repair shop, photofinishing or photography laboratory, production or rehearsal studio, repair shop - class A, sign painting shop, and work shop, (iv) transportation and storage uses, (v) utility and communication uses, and (vi) wholesale uses; and (b) the maximum floor space ratio is 1.00 for all other uses combined, except that the floor area for: (i) retail uses, including accessory retail use but not including vehicle dealer, must not exceed 1,000 m\u00b2, except that in sub-area A the floor area for accessory retail must not exceed 500 m2, (ii) general office and health care office combined must not exceed the greater of 235 m\u00b2 or 33.3% of the total gross floor area of all principal and accessory uses combined, (iii) convenience store in combination with a gasoline station - full serve or gasoline station - split island must not exceed 200 m\u00b2 per site, (iv) restaurant - class 1 must not exceed 300 m\u00b2, and (v) a lounge use accessory to brewing or distilling must not exceed: (A) 80 m2 for any portion of the lounge use located within the principal building, and (B) 80 m2 for any portion of the lounge use located outside the principal building.",
+      "kind": "measured",
+      "applies_to": "all section 3.1 uses, with allocation groups specified in the clause",
+      "numbers+units": ["3.00 total maximum FSR", "3.00 core industrial-group maximum FSR", "1.00 all-other-uses combined maximum FSR", "1,000 m\u00b2 retail maximum", "500 m\u00b2 sub-area A accessory retail maximum", "greater of 235 m\u00b2 or 33.3% combined GFA for general and health care office", "200 m\u00b2 convenience store maximum per site", "300 m\u00b2 restaurant - class 1 maximum", "80 m\u00b2 inside-building accessory lounge maximum", "80 m\u00b2 outside-building accessory lounge maximum"],
+      "cross_refs": [],
+      "compiled_ref": "allocation_ledgers.ledgers.s31-base",
+      "aggregation": {"primary_bucket_cardinality": "exactly-one", "total_rollup": "sum-primary-buckets", "subcaps": "non-additive-views"},
+      "disposition": "compiled as a non-additive use-allocation ledger"
+    },
+    {
+      "clause_id": "3.1.2.1",
+      "page": 11,
+      "verbatim_snippet": "Maximum building height 18.3 m",
+      "kind": "measured",
+      "applies_to": "section 3.1",
+      "numbers+units": ["18.3 m maximum building height"],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.2",
+      "page": 11,
+      "verbatim_snippet": "Minimum side yard width for a side yard that: (a) adjoins a site located in any RM district, without the intervention of a lane 1.5 m (b) adjoins a site located in any R1, RT or RA district, without the intervention of a lane 0.9 m (c) does not adjoin a site located in an R district not required",
+      "kind": "contextual",
+      "applies_to": "section 3.1 side edges",
+      "numbers+units": ["1.5 m minimum beside RM without a lane", "0.9 m minimum beside R1, RT or RA without a lane", "no required side yard where the site does not adjoin an R district"],
+      "cross_refs": [],
+      "context_bundle": ["side_edge_indices", "edge_adjacent_district", "edge_adjacent_district_class", "lane_intervenes"],
+      "triggers": [
+        {"rule_ref": "s31-side-yard-rm", "bind": "$edge", "predicate": {"op": "all", "args": [{"op": "eq", "path": "context.edge_adjacent_district_class[$edge]", "value": "RM"}, {"op": "eq", "path": "context.lane_intervenes[$edge]", "value": false}]}},
+        {"rule_ref": "s31-side-yard-r1-rt-ra", "bind": "$edge", "predicate": {"op": "all", "args": [{"op": "in", "path": "context.edge_adjacent_district_class[$edge]", "values": ["R1", "RT", "RA"]}, {"op": "eq", "path": "context.lane_intervenes[$edge]", "value": false}]}},
+        {"rule_ref": "s31-side-yard-no-r-adjacency", "bind": "$edge", "predicate": {"op": "in", "path": "context.edge_adjacent_district_class[$edge]", "values": ["non-R", "none"]}}
+      ],
+      "unknown_result": {"status": "Data needed"},
+      "disposition": "compiled; unknown adjacency or lane context returns Data needed"
+    },
+    {
+      "clause_id": "3.1.2.3",
+      "page": 11,
+      "verbatim_snippet": "Minimum rear yard depth 3.1 m",
+      "kind": "measured",
+      "applies_to": "section 3.1",
+      "numbers+units": ["3.1 m minimum rear yard depth"],
+      "cross_refs": [],
+      "disposition": "compiled subject to 3.1.2.8 and 3.1.2.9"
+    },
+    {
+      "clause_id": "3.1.2.4",
+      "page": 11,
+      "verbatim_snippet": "In sub-area A, except for buildings existing as of October 31, 2017: (a) the floor-to-floor height of the first floor of a building must measure at least 6.1 m; and (b) the floor-to-floor height of any floor above the first floor of a building must measure at least 4.0 m.",
+      "kind": "contextual",
+      "applies_to": "newer buildings in sub-area A",
+      "numbers+units": ["October 31, 2017 existing-building cutoff", "6.1 m first-floor minimum floor-to-floor height", "4.0 m upper-floor minimum floor-to-floor height"],
+      "cross_refs": ["Map 1"],
+      "context_bundle": ["subarea", "building_existed_on_2017_10_31"],
+      "trigger": {"predicate": {"op": "all", "args": [{"op": "eq", "path": "context.subarea", "value": "A"}, {"op": "eq", "path": "context.building_existed_on_2017_10_31", "value": false}]}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled; unknown existing-building date returns Data needed"
+    },
+    {
+      "clause_id": "3.1.2.5",
+      "page": 11,
+      "verbatim_snippet": "The Director of Planning or Development Permit Board, may increase the maximum building height to a height not exceeding 30.5 m if the Director of Planning or Development Permit Board considers: (a) the relationship of the development with nearby residential districts; (b) the impact of the height, bulk and siting of the building on daylight access and visual privacy of developments in nearby residential districts; and (c) the intent of this schedule, all applicable Council policies and guidelines, and the submission of any advisory group, property owner or tenant.",
+      "kind": "discretionary",
+      "applies_to": "section 3.1 conditional height channel",
+      "numbers+units": ["30.5 m discretionary height ceiling"],
+      "cross_refs": ["4.4.1"],
+      "disposition": "ceiling encoded; approval verdict uncompiled"
+    },
+    {
+      "clause_id": "3.1.2.6",
+      "page": 12,
+      "verbatim_snippet": "Despite sections 3.1.2.1 and 3.1.2.5 above, the Director of Planning or Development Permit Board may increase the maximum building height to a height not exceeding 36.5 m if the permitted floor space ratio is increased pursuant to section 3.1.1.2 above",
+      "kind": "uncompiled",
+      "applies_to": "purported section 3.1 density-increase pathway",
+      "numbers+units": ["36.5 m discretionary height ceiling"],
+      "cross_refs": ["3.1.2.1", "3.1.2.5", "3.1.1.2 (absent from the locked schedule)"],
+      "disposition": "uncompiled because the triggering section 3.1.1.2 does not exist in the June 2026 locked schedule"
+    },
+    {
+      "clause_id": "3.1.2.7",
+      "page": 12,
+      "verbatim_snippet": "Despite the minimum side yard width in section 3.1.2.2(c) above, where a side yard is provided, although not required, the minimum side yard width is 0.9 m.",
+      "kind": "measured",
+      "applies_to": "section 3.1 voluntarily provided side yards where 3.1.2.2(c) applies",
+      "numbers+units": ["0.9 m minimum provided side yard width"],
+      "cross_refs": ["3.1.2.2(c)"],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.1.2.8",
+      "page": 12,
+      "verbatim_snippet": "Despite the minimum rear yard depth in section 3.1.2.3 above, where the rear of a site abuts a lane, the required minimum rear yard depth will be decreased by the distance between the rear property line and the ultimate centre line of the lane.",
+      "kind": "contextual",
+      "applies_to": "section 3.1 sites whose rear abuts a lane",
+      "numbers+units": [],
+      "cross_refs": ["3.1.2.3"],
+      "context_bundle": ["rear_abuts_lane", "rear_property_line_to_lane_ultimate_centreline_m"],
+      "trigger": {"predicate": {"op": "all", "args": [{"op": "eq", "path": "context.rear_abuts_lane", "value": true}, {"op": "known", "path": "context.rear_property_line_to_lane_ultimate_centreline_m"}]}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled as a contextual formula; unknown lane geometry returns Data needed"
+    },
+    {
+      "clause_id": "3.1.2.9",
+      "page": 12,
+      "verbatim_snippet": "The Director of Planning may waive the requirement to provide a rear yard if the Director of Planning is satisfied that: (a) the site is located within an area where rear access to the site and adjacent sites is not likely to be required; and (b) the site is sufficiently large to provide adequate open space.",
+      "kind": "discretionary",
+      "applies_to": "section 3.1 rear-yard waiver requests",
+      "numbers+units": [],
+      "cross_refs": ["3.1.2.3"],
+      "disposition": "uncompiled discretionary waiver; base rear yard remains the measured rule"
+    },
+    {
+      "clause_id": "3.2",
+      "page": 13,
+      "verbatim_snippet": "All uses in sub-area B of this district are subject to the following regulations.",
+      "kind": "declared",
+      "applies_to": "all uses where subarea is B",
+      "numbers+units": [],
+      "cross_refs": ["1.2"],
+      "disposition": "compiled regime scope"
+    },
+    {
+      "clause_id": "3.2.1.1(a)-(c)",
+      "page": 13,
+      "verbatim_snippet": "The maximum floor space ratio is 3.00, subject to the following allocations: (a) the maximum floor space ratio is 3.00 for: (i) artist studio - class B, (ii) manufacturing uses, except for creative products manufacturing, (iii) service uses, limited to: animal clinic or shelter, catering establishment, laboratory, laundry or cleaning plant, motor vehicle repair shop, photofinishing or photography laboratory, production or rehearsal studio, repair shop - class A, sign painting shop, and work shop, (iv) transportation and storage uses, (v) utility and communication uses, and (vi) wholesale uses; (b) the maximum floor space ratio is 1.00 for creative products manufacturing; (c) the maximum floor space ratio is 1.00 for vehicle dealer, subject to the provision of a minimum floor space ratio of 2.00 of uses listed in section 3.2.1.1(a), which must include a minimum floor space ratio of 1.00 for any of the following uses combined:",
+      "kind": "measured",
+      "applies_to": "all section 3.2 uses, with allocation groups and qualifying-use subset specified in the clause",
+      "numbers+units": ["3.00 total maximum FSR", "3.00 core industrial-group maximum FSR", "1.00 creative products manufacturing maximum FSR", "1.00 vehicle dealer maximum FSR", "2.00 minimum core-use FSR with vehicle dealer", "1.00 minimum expressly listed qualifying-use FSR with vehicle dealer"],
+      "cross_refs": ["3.2.1.1(a)", "3.2.1.1(c)"],
+      "compiled_ref": "allocation_ledgers.ledgers.s32-base",
+      "qualifying_use_names_verbatim": ["artist studio - class B", "bakery products manufacturing", "brewing or distilling", "chemicals or chemical products manufacturing - class B", "clothing manufacturing", "dairy products manufacturing", "food or beverage products manufacturing - class B", "furniture or fixtures manufacturing", "jewellery manufacturing", "leather products manufacturing", "metal products manufacturing - class B", "miscellaneous products manufacturing - class A", "miscellaneous products manufacturing - class B", "non-metallic mineral products manufacturing - class B", "paper products manufacturing", "plastic products manufacturing", "printing or publishing", "rubber products manufacturing", "shoes or boots manufacturing", "textiles or knit goods manufacturing", "wood products manufacturing - class B", "catering establishment", "motor vehicle repair shop", "print shop", "repair shop - class A", "repair shop - class B", "sign painting shop", "accessory uses customarily ancillary to any use permitted in this section 3.2.1.1(c)"],
+      "aggregation": {"primary_bucket_cardinality": "exactly-one", "total_rollup": "sum-primary-buckets", "qualifying_use_view": {"id": "s32-vehicle-qualifying-uses", "source_set_ref": "allocation_groups.vehicle-dealer-qualifying-uses-subarea-b", "candidate_scope": "all-proposal-components", "primary_bucket_filter": null, "additional_total_allocation": false}, "vehicle_requirements": ["core FSR >= 2.00", "express qualifying-use view FSR >= 1.00"]},
+      "disposition": "compiled as a non-additive allocation ledger; the qualifying view is bound directly to the express source list across primary buckets, including Print Shop and Repair Shop - Class B"
+    },
+    {
+      "clause_id": "3.2.1.1(d)",
+      "page": 14,
+      "verbatim_snippet": "the maximum floor space ratio is 1.00 for all other uses combined: (i) the floor area for all retail uses, including accessory retail but not including vehicle dealer, must not exceed 1,000 m\u00b2, except that the floor area for accessory retail must not exceed 500 m2, (ii) the floor area for general office and health care office combined must not exceed the greater of 235 m\u00b2 or 33.3% of the total gross floor area of all principal and accessory uses combined, (iii) the floor area for convenience store in combination with a gasoline station - full serve or gasoline station - split island must not exceed 200 m\u00b2 per site, (iv) the floor area for restaurant - class 1 must not exceed 300 m\u00b2, and (v) the floor area for a lounge use accessory to brewing or distilling must not exceed, (A) 80 m2 for any portion of the lounge use located within the principal building, and (B) 80 m2 for any portion of the lounge use located outside the principal building.",
+      "kind": "measured",
+      "applies_to": "all section 3.2 uses assigned to the all-other-uses allocation, with use-specific subcaps",
+      "numbers+units": ["1.00 all-other-uses combined maximum FSR", "1,000 m\u00b2 retail maximum", "500 m\u00b2 accessory retail maximum", "greater of 235 m\u00b2 or 33.3% combined GFA for general and health care office", "200 m\u00b2 convenience store maximum per site", "300 m\u00b2 restaurant - class 1 maximum", "80 m\u00b2 inside-building accessory lounge maximum", "80 m\u00b2 outside-building accessory lounge maximum"],
+      "cross_refs": ["3.2.1.1", "2.2.12"],
+      "compiled_ref": "allocation_ledgers.ledgers.s32-base.subcaps",
+      "disposition": "compiled as the all-other-uses allocation and use-specific floor-area subcaps"
+    },
+    {
+      "clause_id": "3.2.1.2",
+      "page": 15,
+      "verbatim_snippet": "The Director of Planning or Development Permit Board, may increase the total maximum floor space ratio to 4.00, which may not include more than 3.00 floor space ratio of creative products manufacturing, if the Director of Planning or Development Permit Board considers: (a) the provision of a minimum floor space ratio of 1.00 combined for any uses listed in section 3.2.1.1(c) above;",
+      "kind": "discretionary",
+      "applies_to": "sub-area B discretionary density-increase pathway",
+      "numbers+units": ["4.00 discretionary total maximum FSR", "3.00 creative products manufacturing maximum FSR within 4.00", "1.00 minimum qualifying-use combined FSR"],
+      "cross_refs": ["3.2.1.1(c)"],
+      "disposition": "allocation ceiling and prerequisites encoded; approval verdict uncompiled"
+    },
+    {
+      "clause_id": "3.2.2.1",
+      "page": 15,
+      "verbatim_snippet": "Maximum building height 18.3 m",
+      "kind": "measured",
+      "applies_to": "section 3.2",
+      "numbers+units": ["18.3 m maximum building height"],
+      "cross_refs": [],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.2",
+      "page": 15,
+      "verbatim_snippet": "Minimum front yard depth 0.6 m",
+      "kind": "measured",
+      "applies_to": "section 3.2",
+      "numbers+units": ["0.6 m minimum front yard depth"],
+      "cross_refs": [],
+      "disposition": "compiled subject to 3.2.2.12"
+    },
+    {
+      "clause_id": "3.2.2.3",
+      "page": 15,
+      "verbatim_snippet": "Minimum front setback for portions of buildings with a height: (a) exceeding 18.3 m and not exceeding 30.5 m 3.7 m (b) exceeding 30.5 m 6.1 m",
+      "kind": "measured",
+      "applies_to": "section 3.2 building portions by height band",
+      "numbers+units": ["above 18.3 m through 30.5 m height band", "3.7 m minimum front setback", "above 30.5 m height band", "6.1 m minimum front setback"],
+      "cross_refs": ["3.2.2.11", "3.2.2.12"],
+      "disposition": "compiled as stepped large-plate massing"
+    },
+    {
+      "clause_id": "3.2.2.4",
+      "page": 15,
+      "verbatim_snippet": "Minimum side yard width 7.6 m",
+      "kind": "measured",
+      "applies_to": "section 3.2 interior side yard",
+      "numbers+units": ["7.6 m minimum side yard width"],
+      "cross_refs": ["3.2.2.13", "3.2.2.14"],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.5",
+      "page": 15,
+      "verbatim_snippet": "Minimum side setback for portions of buildings with a height: (a) exceeding 18.3 m and not exceeding 30.5 m 10.7 m (b) exceeding 30.5 m 12.2 m",
+      "kind": "measured",
+      "applies_to": "section 3.2 building portions by height band",
+      "numbers+units": ["above 18.3 m through 30.5 m height band", "10.7 m minimum side setback", "above 30.5 m height band", "12.2 m minimum side setback"],
+      "cross_refs": ["3.2.2.13", "3.2.2.14"],
+      "disposition": "compiled as stepped large-plate massing"
+    },
+    {
+      "clause_id": "3.2.2.6",
+      "page": 15,
+      "verbatim_snippet": "Minimum rear yard depth 3.1 m",
+      "kind": "measured",
+      "applies_to": "section 3.2",
+      "numbers+units": ["3.1 m minimum rear yard depth"],
+      "cross_refs": ["3.2.2.15", "3.2.2.16"],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.7",
+      "page": 15,
+      "verbatim_snippet": "Maximum building depth 61.0 m",
+      "kind": "measured",
+      "applies_to": "section 3.2",
+      "numbers+units": ["61.0 m maximum building depth"],
+      "cross_refs": ["3.2.2.17", "4.3.1"],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.8",
+      "page": 15,
+      "verbatim_snippet": "Maximum building width 61.0 m",
+      "kind": "measured",
+      "applies_to": "section 3.2",
+      "numbers+units": ["61.0 m maximum building width"],
+      "cross_refs": ["3.2.2.17", "4.3.2"],
+      "disposition": "compiled"
+    },
+    {
+      "clause_id": "3.2.2.9",
+      "page": 16,
+      "verbatim_snippet": "Except for buildings existing as of October 31, 2017: (a) the floor-to-floor height of the first floor of a building must measure at least 6.1 m; and (b) the floor-to-floor height of any floor above the first floor of a building must measure at least 4.0 m.",
+      "kind": "contextual",
+      "applies_to": "newer buildings in sub-area B",
+      "numbers+units": ["October 31, 2017 existing-building cutoff", "6.1 m first-floor minimum floor-to-floor height", "4.0 m upper-floor minimum floor-to-floor height"],
+      "cross_refs": [],
+      "context_bundle": ["subarea", "building_existed_on_2017_10_31"],
+      "trigger": {"predicate": {"op": "all", "args": [{"op": "eq", "path": "context.subarea", "value": "B"}, {"op": "eq", "path": "context.building_existed_on_2017_10_31", "value": false}]}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled; unknown existing-building date returns Data needed"
+    },
+    {
+      "clause_id": "3.2.2.10",
+      "page": 16,
+      "verbatim_snippet": "The Director of Planning or Development Permit Board may increase the maximum building height to a height not exceeding 36.5 m if the Director of Planning or Development Permit Board considers: (a) the provision of a minimum floor space ratio of 1.00 combined for any uses listed in section 3.2.1.1(c) above;",
+      "kind": "discretionary",
+      "applies_to": "section 3.2 conditional height channel",
+      "numbers+units": ["36.5 m discretionary height ceiling", "1.00 minimum qualifying-use combined FSR"],
+      "cross_refs": ["3.2.1.1(c)"],
+      "disposition": "ceiling and prerequisite encoded; approval verdict uncompiled"
+    },
+    {
+      "clause_id": "3.2.2.11",
+      "page": 16,
+      "verbatim_snippet": "Despite the minimum front setback in section 3.2.2.3 above: (a) the minimum front setback, measured from the front property line, of any parking area is 1.2 m; and (b) open roof decks may intrude into the setback.",
+      "kind": "measured",
+      "applies_to": "section 3.2 parking areas and open roof decks",
+      "numbers+units": ["1.2 m minimum parking-area front setback"],
+      "cross_refs": ["3.2.2.3", "By-law Section 10"],
+      "disposition": "setback encoded; parking and loading supply rules remain uncompiled under Section 10"
+    },
+    {
+      "clause_id": "3.2.2.12",
+      "page": 16,
+      "verbatim_snippet": "The Director of Planning may decrease: (a) the minimum front yard depth for portions of the building; or (b) the minimum front setback for portions of the building, if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "kind": "discretionary",
+      "applies_to": "section 3.2 front-yard or front-setback decrease requests",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.2", "3.2.2.3"],
+      "source_locators": [
+        {"page": 16, "snippet": "The Director of Planning may decrease: (a) the minimum front yard depth for portions of the building; or"},
+        {"page": 17, "snippet": "(b) the minimum front setback for portions of the building, if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines."}
+      ],
+      "disposition": "uncompiled discretionary decrease; locator bundle covers part (a) on page 16 and part (b) plus the decision test on page 17"
+    },
+    {
+      "clause_id": "3.2.2.13",
+      "page": 17,
+      "verbatim_snippet": "Despite the minimum side yard width in section 3.2.2.4 above and the minimum side setback in section 3.2.2.5 above, on a corner site, the exterior side yard and side setback requirements are the same as the front yard and front setback requirements in this section 3.2.",
+      "kind": "contextual",
+      "applies_to": "section 3.2 corner-site exterior side",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.2", "3.2.2.3", "3.2.2.4", "3.2.2.5"],
+      "context_bundle": ["is_corner", "exterior_side_edge"],
+      "trigger": {"bind": {"var": "$edge", "from": "context.exterior_side_edge"}, "predicate": {"op": "all", "args": [{"op": "eq", "path": "context.is_corner", "value": true}, {"op": "known", "path": "context.exterior_side_edge"}]}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled; unknown corner or edge classification returns Data needed"
+    },
+    {
+      "clause_id": "3.2.2.14",
+      "page": 17,
+      "verbatim_snippet": "The Director of Planning may decrease: (a) the minimum side yard width; or (b) the minimum side setback, if the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines.",
+      "kind": "discretionary",
+      "applies_to": "section 3.2 side-yard or side-setback decrease requests",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.4", "3.2.2.5"],
+      "disposition": "uncompiled discretionary decrease"
+    },
+    {
+      "clause_id": "3.2.2.15",
+      "page": 17,
+      "verbatim_snippet": "Despite the minimum rear yard depth in section 3.2.2.6 above, where the rear of a site abuts a lane, the required minimum rear yard depth will be decreased by the distance between the rear property line and the ultimate centre line of the lane.",
+      "kind": "contextual",
+      "applies_to": "section 3.2 sites whose rear abuts a lane",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.6"],
+      "context_bundle": ["rear_abuts_lane", "rear_property_line_to_lane_ultimate_centreline_m"],
+      "trigger": {"predicate": {"op": "all", "args": [{"op": "eq", "path": "context.rear_abuts_lane", "value": true}, {"op": "known", "path": "context.rear_property_line_to_lane_ultimate_centreline_m"}]}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "compiled as a contextual formula; unknown lane geometry returns Data needed"
+    },
+    {
+      "clause_id": "3.2.2.16",
+      "page": 17,
+      "verbatim_snippet": "The Director of Planning may waive the requirement to provide a rear yard if the Director of Planning is satisfied that: (a) the site is located within an area where rear access to the site and adjacent sites is not likely to be required; and (b) the site is sufficiently large to provide adequate open space.",
+      "kind": "discretionary",
+      "applies_to": "section 3.2 rear-yard waiver requests",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.6"],
+      "disposition": "uncompiled discretionary waiver; base rear yard remains the measured rule"
+    },
+    {
+      "clause_id": "3.2.2.17",
+      "page": 17,
+      "verbatim_snippet": "If the Director of Planning considers the intent of this schedule and all applicable Council policies and guidelines, the Director of Planning may increase: (a) the maximum building depth where a functional need is demonstrated; or (b) the maximum building width where a functional need is demonstrated.",
+      "kind": "discretionary",
+      "applies_to": "section 3.2 depth or width increase requests",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.7", "3.2.2.8"],
+      "disposition": "uncompiled discretionary increase"
+    },
+    {
+      "clause_id": "4",
+      "page": 18,
+      "verbatim_snippet": "All uses in this district are subject to the following regulations.",
+      "kind": "declared",
+      "applies_to": "all I-2 uses",
+      "numbers+units": [],
+      "cross_refs": ["4.1", "4.2", "4.3", "4.4"],
+      "disposition": "compiled scope declaration"
+    },
+    {
+      "clause_id": "4.1.1",
+      "page": 18,
+      "verbatim_snippet": "Computation of floor area must include all floors of all buildings including accessory buildings, both above and below ground level, measured to the extreme outer limits of the building.",
+      "kind": "measured",
+      "applies_to": "all I-2 floor-area calculations",
+      "numbers+units": [],
+      "cross_refs": [],
+      "disposition": "compiled as gross floor area before exclusions"
+    },
+    {
+      "clause_id": "4.1.2",
+      "page": 18,
+      "verbatim_snippet": "Computation of floor area must exclude: (a) balconies and decks, and any other appurtenances that the Director of Planning considers similar to the foregoing, provided that the total area of these exclusions does not exceed 12% of the permitted floor area; (b) patios and roof decks, if the Director of Planning considers the impact on privacy and overlook; (c) where floors are used for off-street parking and loading, the taking on or discharging of passengers, bicycle storage, heating and mechanical equipment, or uses that the Director of Planning considers similar to the foregoing, those floors or portions thereof, which are located: (i) at or below base surface, provided that the maximum exclusion for a parking space does not exceed 7.3 m in length, or (ii) above base surface and where developed as off-street parking are contained in an accessory building located in the rear yard, provided that the maximum exclusion for a parking space does not exceed 7.3 m in length; (d) amenity areas for the social and recreational enjoyment of residents and employees, or providing a service to the public, including facilities for general fitness, general recreation and child day care, provided that: (i) the total area being excluded does not exceed the lesser of 20% of the permitted floor space or 100 m\u00b2, and (ii) in the case of a child day care facility, the Director of Planning is satisfied that there is a need for a child day care facility in the building or in the immediate neighbourhood; and (e) storage area associated with an artist studio - class B where the area is provided below the base surface, to a maximum exclusion of 20 m\u00b2 for each artist studio - class B.",
+      "kind": "uncompiled",
+      "applies_to": "all I-2 floor-area calculations",
+      "numbers+units": ["12% of permitted floor area maximum balcony/deck exclusion", "7.3 m maximum parking-space length for each parking exclusion branch", "lesser of 20% of permitted floor space or 100 m\u00b2 amenity exclusion", "20 m\u00b2 maximum below-base-surface storage exclusion per Artist Studio - Class B"],
+      "cross_refs": ["4.1.1"],
+      "declared_entries": [
+        {"clause_id": "4.1.2(a)", "kind": "uncompiled", "model_rule_ref": "floor-area-exclusion-balconies-decks", "cap": {"op": "<=", "value": 12, "unit": "% permitted floor area"}, "source_locator": {"page": 18, "snippet": "balconies and decks, and any other appurtenances that the Director of Planning considers similar to the foregoing, provided that the total area of these exclusions does not exceed 12% of the permitted floor area"}},
+        {"clause_id": "4.1.2(b)", "kind": "declared", "compilation_status": "uncompiled", "model_rule_ref": "floor-area-exclusion-patios-roof-decks", "source_locator": {"page": 18, "snippet": "patios and roof decks, if the Director of Planning considers the impact on privacy and overlook"}},
+        {"clause_id": "4.1.2(c)", "kind": "uncompiled", "model_rule_ref": "floor-area-exclusion-parking-loading-equipment", "branch_caps": [{"clause_id": "4.1.2(c)(i)", "op": "<=", "value": 7.3, "unit": "m parking-space length"}, {"clause_id": "4.1.2(c)(ii)", "op": "<=", "value": 7.3, "unit": "m parking-space length"}], "source_locators": [{"page": 18, "snippet": "at or below base surface, provided that the maximum exclusion for a parking space does not exceed 7.3 m in length"}, {"page": 18, "snippet": "above base surface and where developed as off-street parking are contained in an accessory building located in the rear yard, provided that the maximum exclusion for a parking space does not exceed 7.3 m in length"}]},
+        {"clause_id": "4.1.2(d)", "kind": "uncompiled", "model_rule_ref": "floor-area-exclusion-amenity", "cap": {"op": "<=", "limit": {"op": "lesser_of", "options": [{"value": 20, "unit": "% permitted floor space"}, {"value": 100, "unit": "m2"}]}}, "source_locator": {"page": 18, "snippet": "the total area being excluded does not exceed the lesser of 20% of the permitted floor space or 100 m²"}},
+        {"clause_id": "4.1.2(e)", "kind": "uncompiled", "model_rule_ref": "floor-area-exclusion-artist-studio-storage", "cap": {"op": "<=", "value": 20, "unit": "m2 per Artist Studio - Class B"}, "source_locator": {"page": 18, "snippet": "storage area associated with an artist studio - class B where the area is provided below the base surface, to a maximum exclusion of 20 m² for each artist studio - class B"}}
+      ],
+      "disposition": "all exclusions and numeric ceilings are declared in the IR; the checker remains conservative-gross because plan classification and Director determinations are uncompiled"
+    },
+    {
+      "clause_id": "4.2.1",
+      "page": 18,
+      "verbatim_snippet": "For the purposes of calculating the minimum front setback, the height of portions of buildings will be measured from a plane formed by the lines extending horizontally back from the property line at grade.",
+      "kind": "interpretive",
+      "applies_to": "section 3.2 height-banded front setbacks",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.3"],
+      "disposition": "measurement rule encoded; irregular or incomplete grade data returns Data needed"
+    },
+    {
+      "clause_id": "4.2.2",
+      "page": 18,
+      "verbatim_snippet": "Despite Section 10 of this by-law, eaves and gutters or other projections, which the Director of Planning considers similar to the foregoing, may project into the minimum side yards to a maximum of 1.0 m measured horizontally.",
+      "kind": "discretionary",
+      "applies_to": "all minimum side yards",
+      "numbers+units": ["1.0 m maximum horizontal projection"],
+      "cross_refs": ["By-law Section 10"],
+      "disposition": "eaves and gutters limit encoded; similar-projection determination uncompiled"
+    },
+    {
+      "clause_id": "4.3.1",
+      "page": 19,
+      "verbatim_snippet": "Building depth is measured in a straight line parallel to the side property line, from the front exterior wall to the rear exterior wall at street grade.",
+      "kind": "interpretive",
+      "applies_to": "section 3.2 maximum building depth",
+      "numbers+units": [],
+      "cross_refs": ["3.2.2.7"],
+      "disposition": "compiled measurement method; ambiguous non-parallel or irregular sites require interpretation"
+    },
+    {
+      "clause_id": "4.3.2",
+      "page": 19,
+      "verbatim_snippet": "Building width is measured in a straight line parallel to the front property line, from the 2 side exterior walls at grade.",
+      "kind": "interpretive",
+      "applies_to": "section 3.2 maximum building width",
+      "numbers+units": ["2 side exterior walls as measurement endpoints"],
+      "cross_refs": ["3.2.2.8"],
+      "disposition": "compiled measurement method; ambiguous frontage geometry requires interpretation"
+    },
+    {
+      "clause_id": "4.4.1",
+      "page": 19,
+      "verbatim_snippet": "For the purposes of section 3.1.2.5(b) of this schedule: (a) daylight access can be adequately maintained if there is no shadow impact at 10 a.m., noon and 2 p.m. on September 21 and March 21; and (b) visual privacy can be achieved by separating building facades by 24.4 m.",
+      "kind": "contextual",
+      "applies_to": "section 3.1 discretionary height review under 3.1.2.5(b)",
+      "numbers+units": ["10 a.m., noon and 2 p.m. shadow checks", "September 21 and March 21 shadow dates", "24.4 m building-facade separation"],
+      "cross_refs": ["3.1.2.5(b)"],
+      "context_bundle": ["requested_discretionary_rule_ids", "neighbour_building_geometry", "solar_shadow_model", "building_facade_separation_m"],
+      "trigger": {"predicate": {"op": "contains", "path": "context.requested_discretionary_rule_ids", "value": "s31-height-discretionary"}, "on_unknown": {"status": "Data needed"}},
+      "disposition": "criteria preserved; neighbour and solar analysis uncompiled in Card A"
+    },
+    {
+      "clause_id": "5.1",
+      "page": 19,
+      "verbatim_snippet": "The Director of Planning may relax the maximum building height regulations in sections 3.1.2.1, 3.1.2.5, and 3.1.2.6 of this schedule by permitting an additional 3.5 m of building height for sites located in the Still Creek flood plain area illustrated in Map 2 at the end of this schedule, as the literal enforcement of the maximum building height regulations for sites in that area would result in unnecessary hardship.",
+      "kind": "discretionary",
+      "applies_to": "sites in the Map 2 Still Creek flood plain height-relaxation area",
+      "numbers+units": ["3.5 m additional discretionary height"],
+      "cross_refs": ["3.1.2.1", "3.1.2.5", "3.1.2.6", "Map 2"],
+      "context_bundle": ["in_still_creek_flood_plain_schedule_map_2"],
+      "trigger": {"predicate": {"op": "eq", "path": "context.in_still_creek_flood_plain_schedule_map_2", "value": true}, "on_false": {"status": "not-applicable"}, "on_unknown": {"status": "Data needed"}},
+      "compiled_ref": "relaxations[id=still-creek-flood-plain-additional-height]",
+      "typed_relaxation": {"kind": "discretionary", "channel": "relax", "register": "advisory", "ceiling": {"value": 3.5, "unit": "m"}, "decision": {"authority": "Director of Planning", "required_finding": "unnecessary hardship", "deterministic_entitlement": false}},
+      "disposition": "typed advisory relaxation encoded; unknown Map 2 membership returns Data needed; hardship and Director decision remain discretionary"
+    }
+  ]
+}

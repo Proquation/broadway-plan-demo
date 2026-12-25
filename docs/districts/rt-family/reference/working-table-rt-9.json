@@ -1,0 +1,619 @@
+{
+  "district": "RT-9",
+  "edition": "June 2026",
+  "source": {
+    "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rt-9.pdf",
+    "retrieved": "2026-07-14",
+    "pdf_sha256": "1172e26b664d70813d16cab4ec3f31ac903264a49b757e58032b4e808c47e5bb",
+    "text_lock": "source-rt-9.txt",
+    "extracted": "pdftotext -layout"
+  },
+  "compiler_note": "Fix round 1 working table. Aligned kind vocabulary only: measured | declared | interpretive | discretionary | delegated | contextual | uncompiled. Legal routing is independent of geometry availability.",
+  "rows": [
+    {
+      "clause": "1.2",
+      "page": 1,
+      "kind": "measured",
+      "applies_to": "routing",
+      "numbers": {
+        "u78_min_site_m2": 557,
+        "u456_min_site_m2": 280,
+        "u3_min_site": null
+      },
+      "snippet": "The table below provides an overview of the outright and conditional approval uses",
+      "cross_refs": [
+        "3.1",
+        "3.2"
+      ],
+      "note": "Multiple dwelling, Infill and MCD route to §3.1 at 3+ total units; other uses route to §3.2. No frontage gates."
+    },
+    {
+      "clause": "2.1",
+      "page": 2,
+      "kind": "declared",
+      "applies_to": "all",
+      "numbers": {
+        "schedule_pathways": 39
+      },
+      "snippet": "The uses identified in the table below as outright approval uses are permitted in this district",
+      "cross_refs": [
+        "2.2"
+      ],
+      "note": "Each current use row is represented separately in the model; four accessory approval rows are not collapsed."
+    },
+    {
+      "clause": "2.2.1",
+      "page": 4,
+      "kind": "discretionary",
+      "applies_to": "club",
+      "numbers": {},
+      "snippet": "Club may be permitted if no commercial activities are carried on and the use does not adversely impact",
+      "cross_refs": [],
+      "note": "Conditional RT-9-only pathway."
+    },
+    {
+      "clause": "2.2.2",
+      "page": 4,
+      "kind": "measured",
+      "applies_to": "duplex-suite",
+      "numbers": {
+        "max_suites_per_unit": 1
+      },
+      "snippet": "Duplex with secondary suite must have no more than 1 secondary suite for each dwelling unit.",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "2.2.3",
+      "page": 4,
+      "kind": "declared",
+      "applies_to": "r31 + duplex-suite",
+      "numbers": {
+        "width_threshold_m": 15.1,
+        "trees_narrow": 1,
+        "trees_wide": 2
+      },
+      "snippet": "A new multiple dwelling, infill on a site containing a combined total of at least 3 dwelling units",
+      "cross_refs": [
+        "2.2.4"
+      ],
+      "note": "Tree retention/planting declaration; lane-less variation is discretionary."
+    },
+    {
+      "clause": "2.2.4",
+      "page": 4,
+      "kind": "declared",
+      "applies_to": "r31 + duplex-suite",
+      "numbers": {
+        "trunk_diameter_cm": 20,
+        "measured_at_m": 1.4
+      },
+      "snippet": "existing trees that are retained must have a trunk or stem the diameter of which",
+      "cross_refs": [],
+      "note": "Tree specification supporting the preceding clause."
+    },
+    {
+      "clause": "2.2.5",
+      "page": 5,
+      "kind": "measured",
+      "applies_to": "mixed",
+      "numbers": {},
+      "snippet": "The only non-dwelling use permitted in a mixed-use residential building is neighbourhood grocery store.",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "2.2.6",
+      "page": 5,
+      "kind": "declared",
+      "applies_to": "mcd2",
+      "numbers": {
+        "units": 2
+      },
+      "snippet": "Multiple conversion dwelling containing 2",
+      "cross_refs": [],
+      "note": "All three conditions typed in model: no additions, no housekeeping/sleeping units, requisite other permits issuable."
+    },
+    {
+      "clause": "2.2.7",
+      "page": 5,
+      "kind": "discretionary",
+      "applies_to": "mcd conditional",
+      "numbers": {},
+      "snippet": "Multiple conversion dwelling may be",
+      "cross_refs": [],
+      "note": "Conditional alternative; no housekeeping or sleeping units."
+    },
+    {
+      "clause": "2.2.8",
+      "page": 5,
+      "kind": "discretionary",
+      "applies_to": "multiple dwelling",
+      "numbers": {},
+      "snippet": "For multiple dwelling, the Director of Planning",
+      "cross_refs": [],
+      "note": "More than one principal building is Director-may, never a measured entitlement."
+    },
+    {
+      "clause": "2.2.9",
+      "page": 5,
+      "kind": "delegated",
+      "applies_to": "care-a",
+      "numbers": {},
+      "snippet": "Community care or assisted living facility - class A must comply with the regulations that apply to this use",
+      "cross_refs": [],
+      "note": "Delegated to R1-1; RT-7 channel conditional, RT-9 channel outright."
+    },
+    {
+      "clause": "2.2.10",
+      "page": 5,
+      "kind": "discretionary",
+      "applies_to": "farmers-market",
+      "numbers": {},
+      "snippet": "Farmers’ market may be permitted if the Director of Planning considers the appropriateness of the use",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "2.2.11",
+      "page": 5,
+      "kind": "measured",
+      "applies_to": "accessory buildings",
+      "numbers": {
+        "h_flat_m": 3.1,
+        "h_pitched_mean_m": 3.7,
+        "h_absolute_m": 4.6,
+        "rear_zone_m": 6.7,
+        "lane_centreline_m": 3.1,
+        "flanking_m": 1.5,
+        "floor_area_max_m2": 48,
+        "rear_width_ratio": 0.8,
+        "deck_depth_threshold_m": 30.5
+      },
+      "snippet": "Accessory buildings customarily ancillary to",
+      "cross_refs": [],
+      "note": "Typed executable envelope; four accessory use-table rows remain distinct."
+    },
+    {
+      "clause": "2.2.12",
+      "page": 6,
+      "kind": "discretionary",
+      "applies_to": "accessory buildings",
+      "numbers": {
+        "site_depth_lt_m": 36.6
+      },
+      "snippet": "The Director of Planning may vary the floor area and site coverage regulations for accessory buildings",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "2.2.13",
+      "page": 6,
+      "kind": "delegated",
+      "applies_to": "child-day-care-conversion",
+      "numbers": {},
+      "snippet": "Child day care facility conversion dwelling is subject to the regulations, variations and relaxations that",
+      "cross_refs": [],
+      "note": "Routes through SDH or SDH-with-suite regulations according to the source building."
+    },
+    {
+      "clause": "3.1.1.1",
+      "page": 7,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "fsr": 1
+      },
+      "snippet": "The maximum floor space ratio is 1.00.",
+      "cross_refs": [],
+      "note": "Flat June 2026 cap; the old 317 m² tier and Director-may lifts are removed."
+    },
+    {
+      "clause": "3.1.1.2",
+      "page": 7,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "rental_max_units": 8,
+        "other_tenure_max_units": 6
+      },
+      "snippet": "If the form of tenure for the residential floor area:",
+      "cross_refs": [],
+      "note": "100% residential rental permits up to 8; any other tenure permits up to 6."
+    },
+    {
+      "clause": "3.1.1.3",
+      "page": 7,
+      "kind": "measured",
+      "applies_to": "r31 rental",
+      "numbers": {
+        "registered_owner_units_max": 1
+      },
+      "snippet": "1 of the dwelling units may be occupied by a registered owner of the site.",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.1",
+      "page": 7,
+      "kind": "measured",
+      "applies_to": "r31 3 units",
+      "numbers": {
+        "max_site_area_m2": 463
+      },
+      "snippet": "Maximum site area for a site containing a combined total of 3",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.2",
+      "page": 7,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "u78_min_m2": 557,
+        "u456_min_m2": 280,
+        "u3_min": null
+      },
+      "snippet": "Minimum site area for a site containing a combined total of:",
+      "cross_refs": [],
+      "note": "No frontage gate; tenure provenance is §3.1.1.2."
+    },
+    {
+      "clause": "3.1.2.3",
+      "page": 7,
+      "kind": "measured",
+      "applies_to": "r31 courtyard",
+      "numbers": {
+        "min_site_depth_m": 33.5
+      },
+      "snippet": "Minimum site depth for:",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.4",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "rear_h_m": 8.5,
+        "rear_storeys": 2,
+        "other_h_m": 11.5,
+        "other_storeys": 3
+      },
+      "snippet": "(a) rear buildings 8.5 m and 2 storeys (b) all other buildings 11.5 m and 3 storeys",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.5",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "front_yard_m": 4.9
+      },
+      "snippet": "Minimum front yard depth",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.6",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "side_yard_m": 1.2
+      },
+      "snippet": "Minimum side yard width",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.7",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "rear_yard_courtyard_m": 0.9,
+        "rear_yard_other_m": 10.7
+      },
+      "snippet": "Minimum rear yard depth for:",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.8",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "building_depth_max_m": 19.8
+      },
+      "snippet": "Maximum building depth",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.9",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "building_width_max_m": 17.4
+      },
+      "snippet": "Maximum building width",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.1.2.10",
+      "page": 8,
+      "kind": "measured",
+      "applies_to": "r31",
+      "numbers": {
+        "frontage_pair_m": 2.4,
+        "rear_pair_m": 2.4,
+        "cross_pair_m": 6.1
+      },
+      "snippet": "Minimum separation between:",
+      "cross_refs": [],
+      "note": "Cross pair executed; same-band pair checks explicitly uncompiled for current scenario vocabulary."
+    },
+    {
+      "clause": "3.1.2.11",
+      "page": 8,
+      "kind": "contextual",
+      "applies_to": "r31 rear building",
+      "numbers": {
+        "site_area_lt_m2": 306,
+        "lift_h_m": 11.5,
+        "lift_storeys": 3
+      },
+      "snippet": "no developed secondary access",
+      "base_clause_quote": "(a) rear buildings 8.5 m and 2 storeys",
+      "lift_clause_quote": "Despite section 3.1.2.4(a) above, for a site with an area less than 306 m2 or where a site has no developed secondary access, the maximum building height for the rear building is 11.5 m and 3 storeys.",
+      "access_predicate": {
+        "input": "has_developed_secondary_access",
+        "false": "lift",
+        "true": "base",
+        "unknown": "data_needed"
+      },
+      "cross_refs": [],
+      "note": "Dedicated developed-secondary-access input; unknown gives Data needed."
+    },
+    {
+      "clause": "3.1.2.12",
+      "page": 8,
+      "kind": "discretionary",
+      "applies_to": "r31 corner",
+      "numbers": {},
+      "snippet": "For corner sites, the Director of Planning may",
+      "cross_refs": [],
+      "note": "Sibling numbering differs in June 2026."
+    },
+    {
+      "clause": "3.1.2.13",
+      "page": 9,
+      "kind": "interpretive",
+      "applies_to": "r31",
+      "numbers": {},
+      "snippet": "Minimum separation between buildings must be",
+      "cross_refs": [],
+      "note": "Closest exterior-wall measurement."
+    },
+    {
+      "clause": "3.1.2.14",
+      "page": 9,
+      "kind": "discretionary",
+      "applies_to": "r31 MCD 3+ or site <306 m²",
+      "numbers": {
+        "site_area_lt_m2": 306
+      },
+      "snippet": "For multiple conversion dwelling containing 3 or",
+      "cross_refs": [],
+      "note": "Director may vary yards/depth; never measured PASS."
+    },
+    {
+      "clause": "3.2.1.1",
+      "page": 11,
+      "kind": "measured",
+      "applies_to": "r32",
+      "numbers": {
+        "fsr": 0.75
+      },
+      "snippet": "The maximum floor space ratio is 0.75.",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.2.2.1",
+      "page": 11,
+      "kind": "measured",
+      "applies_to": "r32",
+      "numbers": {
+        "height_m": 10.7,
+        "storeys": 3
+      },
+      "snippet": "Maximum building height 10.7 m and 3 storeys",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.2.2.2",
+      "page": 11,
+      "kind": "contextual",
+      "applies_to": "r32",
+      "numbers": {},
+      "snippet": "the average of the minimum front yard",
+      "cross_refs": [],
+      "note": "Requires adjacent-site context; missing value is Data needed."
+    },
+    {
+      "clause": "3.2.2.3",
+      "page": 11,
+      "kind": "measured",
+      "applies_to": "r32",
+      "numbers": {
+        "width_threshold_m": 15,
+        "pct_at_or_below": 0.1,
+        "fixed_above_m": 1.5
+      },
+      "snippet": "Minimum side yard width where the site width:",
+      "cross_refs": [],
+      "note": "Legal basis is site width, not frontage."
+    },
+    {
+      "clause": "3.2.2.4",
+      "page": 11,
+      "kind": "measured",
+      "applies_to": "r32",
+      "numbers": {
+        "coverage": 0.45
+      },
+      "snippet": "Maximum site coverage for all buildings",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.2.2.5",
+      "page": 11,
+      "kind": "measured",
+      "applies_to": "r32",
+      "numbers": {
+        "depth_ratio": 0.5
+      },
+      "snippet": "Maximum building depth 50% of the site depth",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "3.2.2.6",
+      "page": 11,
+      "kind": "contextual",
+      "applies_to": "r32",
+      "numbers": {},
+      "snippet": "Despite the minimum front yard depth in",
+      "cross_refs": [],
+      "note": "Vacant/next-vacant, different street, street/lane intervention and flanking branches retained; RT-7 also has Director-accepted anomaly exclusion."
+    },
+    {
+      "clause": "3.2.2.7",
+      "page": 12,
+      "kind": "discretionary",
+      "applies_to": "r32 shallow site",
+      "numbers": {
+        "site_depth_lt_m": 36.6
+      },
+      "snippet": "the Director of Planning may decrease the minimum front yard",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "4.1.1",
+      "page": 13,
+      "kind": "interpretive",
+      "applies_to": "all",
+      "numbers": {},
+      "snippet": "Computation of floor area must include:",
+      "cross_refs": [],
+      "note": "Gross-floor inclusion basis."
+    },
+    {
+      "clause": "4.1.2",
+      "page": 13,
+      "kind": "uncompiled",
+      "applies_to": "all",
+      "numbers": {
+        "balcony_r31": 0.12,
+        "balcony_other": 0.08,
+        "porch_combo_r31": 0.16,
+        "porch_combo_other": 0.13
+      },
+      "snippet": "Computation of floor area must exclude:",
+      "cross_refs": [],
+      "note": "Detailed exclusions remain explicit uncompiled; June numbering moved from §4.2."
+    },
+    {
+      "clause": "4.2.1",
+      "page": 15,
+      "kind": "uncompiled",
+      "applies_to": "all",
+      "numbers": {
+        "parking_coverage": 0.3
+      },
+      "snippet": "The maximum site coverage for any portion of the site used as parking area is 30%.",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "4.3.1",
+      "page": 15,
+      "kind": "interpretive",
+      "applies_to": "r31",
+      "numbers": {},
+      "snippet": "building depth means the maximum distance from the front exterior wall to the rear exterior wall",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "4.4.1",
+      "page": 15,
+      "kind": "uncompiled",
+      "applies_to": "r31",
+      "numbers": {
+        "exterior_stair_max_m": 2.4
+      },
+      "snippet": "no exterior stairway can exceed the length of 2.4",
+      "cross_refs": [],
+      "note": ""
+    },
+    {
+      "clause": "4.4.2",
+      "page": 15,
+      "kind": "declared",
+      "applies_to": "r31",
+      "numbers": {
+        "outdoor_m2_per_unit": 7.4
+      },
+      "snippet": "a minimum area of 7.4 m2 per dwelling unit must",
+      "cross_refs": [],
+      "note": ""
+    }
+  ],
+  "regime_scoping_summary": {
+    "r31": "Multiple dwelling, Infill with 3+ site-total units, and MCD with 3+ units.",
+    "r32": "All other §2.1 uses, including Infill/MCD below 3 site-total units.",
+    "leak_checks": "§3.2 has 0.75 FSR and no permitted-floor-area floor; regression requires no floorAreaFloorM2 or §3.2.1.2."
+  },
+  "section_3_1_comparison": {
+    "claim": "not verbatim-identical",
+    "differences": [
+      "463 and 557 area-unit glyphs are swapped between siblings.",
+      "RT-7 uses §§3.1.3/3.1.3.1/3.1.3.2 where RT-9 uses §§3.1.2.12/.13/.14."
+    ],
+    "effect": "Same measured numeric controls and tenure caps."
+  },
+  "negative_retests": {
+    "frontage_gate": "absent in full June 2026 lock",
+    "section_3_2_rear_yard_minimum": "absent; unlabeled numeric value is not supplied by the diagram"
+  },
+  "uncompiled_candidates": [
+    {
+      "scope": "Detailed exclusions remain explicit uncompiled; June numbering moved from §4.2.",
+      "governed_by": "4.1.2",
+      "handling": "explicit uncompiled"
+    },
+    {
+      "scope": "4.2.1",
+      "governed_by": "4.2.1",
+      "handling": "explicit uncompiled"
+    },
+    {
+      "scope": "4.4.1",
+      "governed_by": "4.4.1",
+      "handling": "explicit uncompiled"
+    }
+  ]
+}

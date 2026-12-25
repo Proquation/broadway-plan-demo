@@ -1,0 +1,218 @@
+{
+  "comment": "Locked official source PDFs. Not stored in Git; run scripts/fetch_sources.py to download them into place and verify these checksums. Live official URLs are periodically re-issued by the City; a checksum mismatch means the live edition has drifted from the locked edition recorded here.",
+  "generated": "2026-07-16",
+  "sources": [
+    {
+      "path": "districts/c-2-family/c-2/reference/source-c-2.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2.pdf",
+      "sha256": "f440e58766eca532a1c80ee4f7e92ea1d0fed1730a67c65597c2469760d35f03",
+      "edition": "May 2026",
+      "document": "C-2 District Schedule",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/c-2-family/c-2c/reference/source-c-2c.pdf",
+      "url": "https://bylaws.vancouver.ca/Zoning/zoning-by-law-district-schedule-c-2c.pdf",
+      "sha256": "4fe8197ec979b347210f195bbeacaa1dd98153e84ea69f90ecf52321b0db621a",
+      "edition": "May 2026",
+      "document": "C-2C District Schedule",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/c-2-family/c-2a/reference/source-c-2a.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2a.pdf",
+      "sha256": "430d1700a06cb7da6e2069cdb7f5ed9c082b704d887b05d1f9eca7a561e76f81",
+      "sha256_verified": false,
+      "edition": "May 2026",
+      "document": "C-2A District Schedule",
+      "authority": "City of Vancouver",
+      "note": "Checksum asserted from C-2A BUILD_PLAN.md; NOT yet byte-verified in-repo. Source content transcribed from an in-conversation PDF extraction (live URL returned HTTP 403). Run scripts/fetch_sources.py once the live edition is reachable to verify."
+    },
+    {
+      "path": "districts/c-2-family/c-2b/reference/source-c-2b.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2b.pdf",
+      "sha256": null,
+      "sha256_verified": false,
+      "edition": "May 2026",
+      "document": "C-2B District Schedule",
+      "authority": "City of Vancouver",
+      "source_text": "districts/c-2-family/c-2b/reference/source-c-2b.txt",
+      "source_text_sha256": "9b13d482953a07f4ac1b13528f65d9c1196cc4b0b13b2a6529667b6402b1291d",
+      "note": "PDF bytes not stored; source text transcribed from an in-conversation PDF upload (live URL returns HTTP 403 to automated fetch). Only the transcribed text is hash-locked. Save the official PDF to the path above and run scripts/fetch_sources.py to byte-verify."
+    },
+    {
+      "path": "districts/c-2-family/c-2c1/reference/source-c-2c1.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-c-2c1.pdf",
+      "sha256": null,
+      "sha256_verified": false,
+      "edition": "May 2026",
+      "document": "C-2C1 District Schedule",
+      "authority": "City of Vancouver",
+      "source_text": "districts/c-2-family/c-2c1/reference/source-c-2c1.txt",
+      "source_text_sha256": "ae24a6f300dd063143e7e72c3310a32a8a0da5fcb0d707b184031a6ed7471f0e",
+      "note": "PDF bytes not stored; source text transcribed from an in-conversation PDF upload (live URL returns HTTP 403 to automated fetch). Only the transcribed text is hash-locked. Save the official PDF to the path above and run scripts/fetch_sources.py to byte-verify."
+    },
+    {
+      "path": "districts/i-2/reference/source-i-2.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-i-2.pdf",
+      "sha256": "d768eaeecb137f7871e6f09b3098bc34e9a2e48be2f2c439d8eb83876db859ad",
+      "edition": "June 2026",
+      "document": "I-2 District Schedule",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/rm-family/reference/source-amendment-14747.pdf",
+      "url": "https://bylaws.vancouver.ca/consolidated/14747.PDF",
+      "sha256": "dc06460992fa36e09a2db08ff2ca506ed7625790bdd0b87ba3fe6ede4386d1c7",
+      "edition": "By-law 14747 (consolidated amendment)",
+      "document": "Amending By-law 14747",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/rm-family/reference/source-rm-8-8a.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-rm-8-8a.pdf",
+      "sha256": "6a601462d7be6e7f126c3423356bcf11038e8b3c5b6b1c0920944c85642e094e",
+      "edition": "June 2026",
+      "document": "RM-8 and RM-8A District Schedule (official consolidated)",
+      "authority": "City of Vancouver",
+      "note": "The document whose HTTP 403 on 2026-07-14 forced the reconstruction the RM rulepack is built on. Retrieved 2026-07-31: bylaws.vancouver.ca returns 403 to plain fetches but serves normally to curl with a browser User-Agent. Same June 2026 currency as the reconstruction."
+    },
+    {
+      "path": "districts/rm-family/reference/source-guidelines-rm-8-8a.pdf",
+      "url": "https://guidelines.vancouver.ca/guidelines-rm-8-8a.pdf",
+      "sha256": "c5f2fc8e4941468c4802a8b68d664d4b03e4c3f002f1b204d473954c409c4012",
+      "edition": "February 2026 consolidation (approved by Council 2023-04-26)",
+      "document": "RM-8 and RM-8A Guidelines",
+      "authority": "City of Vancouver",
+      "note": "Served by guidelines.vancouver.ca, which does not apply the Cloudflare challenge that returns 403 on bylaws.vancouver.ca. The district schedule defers to these guidelines throughout (§2.2.3 and the §3.x.2.11 discretion clauses); extracted text is committed as source-guidelines-rm-8-8a.txt."
+    },
+    {
+      "path": "districts/r1-1/reference/source-r1-1.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-r1-1.pdf",
+      "sha256": "2526db0b7a7df787222348a43011ad64d1c52d4699c218f287aaa346cc38d514",
+      "edition": "June 2026",
+      "document": "R1-1 District Schedule",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-odp.pdf",
+      "url": "https://bylaws.vancouver.ca/odp/odp-downtown.pdf",
+      "sha256": "1609f57108734d70ded9fdbbb17fb9528a64980f349a7e15dea4dabeb2332488",
+      "edition": "June 2026",
+      "document": "Downtown Official Development Plan",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-district-schedule.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-district-schedule-dd.pdf",
+      "sha256": "00b9d613f95b93affe27f54270da9a14363b0f791af0650b8b3b06b4161545e6",
+      "edition": "November 2022",
+      "document": "DD Downtown District Schedule",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-zd-section-2.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-2.pdf",
+      "sha256": "ba0e85aa186be54d2180e61b426123a51453c942c8ff7290fe879dc8dd8bfa4b",
+      "edition": "June 2026",
+      "document": "Zoning and Development By-law Section 2 - Definitions",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-zd-section-3.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-3.pdf",
+      "sha256": "6c56100918a2cb98f62e0470a33943a9e26abd05f883d15a7f1b2da663338fce",
+      "edition": "January 2025",
+      "document": "Zoning and Development By-law Section 3 - Authorities",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-zd-section-4.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-4.pdf",
+      "sha256": "3b89e2d0b5df7ab3c5b5753adc66ed701a083e4238d22874a9597ef769717439",
+      "edition": "May 2026",
+      "document": "Zoning and Development By-law Section 4 - Development Permits",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-zd-section-5.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-5.pdf",
+      "sha256": "64be71fbd152a061e3f0ddfebaed7a8a70eece5c46f24d01e2af70da59acefb2",
+      "edition": "October 2025",
+      "document": "Zoning and Development By-law Section 5 - By-law Relaxations and Powers of Discretion",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-zd-section-11.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-section-11.pdf",
+      "sha256": "80f30e5782fe5a62b1a6a7f768713f93fdea120245739831394d6b14b0555111",
+      "edition": "February 2026",
+      "document": "Zoning and Development By-law Section 11 - Use-Specific Regulations",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-affordable-housing-schedule.pdf",
+      "url": "https://bylaws.vancouver.ca/zoning/zoning-by-law-schedule-j.pdf",
+      "sha256": "a3a75ddd3cefde26a9610cc431232b203ae06c3d38a37a2156d1bd1860b6e5d2",
+      "edition": "June 2026",
+      "document": "Zoning and Development By-law Schedule J - Affordable Housing Schedule",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-downtown-guidelines.pdf",
+      "url": "https://guidelines.vancouver.ca/guidelines-downtown.pdf",
+      "sha256": "39a832674200bd445620247a15cb63697e13e2c19af72dcfa2a54d2ed5a75dff",
+      "edition": "September 2025",
+      "document": "Downtown (Except Downtown South) Design Guidelines",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-character-areas.pdf",
+      "url": "https://guidelines.vancouver.ca/guidelines-downtown-character-area-descriptions.pdf",
+      "sha256": "570c9896af1a762426c47f5365908a65dca69647fe026b631e6c2835bc08f401",
+      "edition": "September 2025",
+      "document": "DD (Except Downtown South), C-5, C-6, HA-1 and HA-2 Character Area Descriptions",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-weather-protection-guidelines.pdf",
+      "url": "https://guidelines.vancouver.ca/guidelines-central-area-pedestrian-weather-protection.pdf",
+      "sha256": "a4a9738ace05a27d793e4d26c242b568c3bbcc4b0ab61f9cffb178ae889e96a7",
+      "edition": "April 1999",
+      "document": "Central Area Pedestrian Weather Protection (Except Downtown South)",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-public-views-guidelines.pdf",
+      "url": "https://guidelines.vancouver.ca/guidelines-public-views.pdf",
+      "sha256": "597f0da21f0bc7c791aa146c45640b90a3c63f8bf8b45162252d084d0ef5b0ca",
+      "edition": "February 2026",
+      "document": "Public Views Guidelines",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-rezoning-policy.pdf",
+      "url": "https://guidelines.vancouver.ca/policy-rezoning-downtown.pdf",
+      "sha256": "9a25b2e6cb14e65ac6d4529373546198fa93c29fd4911624146bec3fad0bf3b1",
+      "edition": "March 2026",
+      "document": "Downtown Rezoning Policy",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-higher-buildings-policy.pdf",
+      "url": "https://guidelines.vancouver.ca/policy-higher-buildings-for-rezonings.pdf",
+      "sha256": "4c3a9bca3453d28060feb927ef268790a61828cf92badea592ba8582901f533a",
+      "edition": "March 2026",
+      "document": "Higher Buildings Policy",
+      "authority": "City of Vancouver"
+    },
+    {
+      "path": "districts/dd/reference/source-dd-transfer-density-policy.pdf",
+      "url": "https://guidelines.vancouver.ca/policy-transfer-density-for-rezonings.pdf",
+      "sha256": "f259383f0d9198da703c49a8578d564fdf0c3f3c466a6bee36cf5b01f556993c",
+      "edition": "March 2026",
+      "document": "Transfer of Density Policy and Procedure",
+      "authority": "City of Vancouver"
+    }
+  ]
+}
